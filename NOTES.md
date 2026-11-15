@@ -1083,8 +1083,31 @@ is weight-dependent and non-lattice, so by KO it is **not** an alignment change.
 This is awkward: BN's theorem is stated for sizes `kℓN`, which are even. So
 the case the theorem covers is the one that doesn't match. The likeliest
 explanations are that our `n` is offset from BN's size by one, or that the
-even-`n` measurement frame has a defect the odd one doesn't. Neither has been
-checked. Code: `divisor_t.py`, `shift_constant.py`.
+even-`n` measurement frame has a defect the odd one doesn't.  Code: `divisor_t.py`, `shift_constant.py`.
+
+*Follow-up: the size is not off by one (BN Fig. 4: a size-4 diamond has 20
+black vertices, i.e. order 4), and the even-`n` measurement is not broken. What
+the parity really is: a colour swap.* At fixed `n = 96`, translating the weight
+pattern (`shift_translate.py`, K = 4000 each) gives
+
+| translation | colour | `Δe` measured | KO prediction |
+|---|---|---|---|
+| (0,2) | kept | (0.495, −0.012, 0.482) | (1/2, 0, 1/2) |
+| (1,1) | kept | (0.748, 0.474, 0.217) | (3/4, 1/2, 1/4) |
+| (1,0) | swapped | (0.769, 0.190, 0.737) | — |
+| (1,0) − (0,1) | kept | (0.241, 0.489, 0.740) | (1/4, 1/2, 3/4) |
+
+So colour-preserving translations move `e` by exactly the torsion vectors
+`divisor_t.py` predicts, which validates the even-`n` pipeline at a BN size.
+A colour-swapping translation moves it by a non-lattice amount. That amount
+equals `o_even − o_odd`, so `n → n+1` acts on `e` as a colour swap, which is
+what `σ = −1` on odd `n` already said. The facet-average `e` is also unchanged
+when only the facet core or either half of the faces is used. Of the two
+colour classes, the one containing odd `n` is `S0 − A/2`. The other matches no
+image of the white or black divisor, of either reflected weight pattern, or of
+`±2S0`, under any sign, permutation or added lattice element (joint A+C, best
+> 6σ). Open: which class BN's `w₀,₀` convention selects, and what the second
+class is.
 
 ### 7.3 RESOLVED, by discovering the premise was false
 
