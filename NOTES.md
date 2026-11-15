@@ -1044,6 +1044,48 @@ coincidence, not a pattern.) The three `d` differ in sign and magnitude, so
 they are not a universal constant either. Predicting `c` and `d` from the
 divisor is the remaining gap, now 6 numbers rather than a free function.
 
+**Update: odd `n` is predicted from the spectral data; even `n` is not.**
+Rather than `c` and `d`, the cleaner targets are the two per-parity offsets
+`o_p = ⟨e(n) − (n/2)v⟩` over `n ≡ p (mod 2)`, with `v` from the curve.
+`divisor_t.py` computes the Kenyon–Okounkov divisor `D_v` (common zeros of a
+column of `adj K(z,w)`, one point per compact oval) for every vertex of the
+fundamental domain.
+
+*Internal check, passed.* KO says `u(D_v) − u(D_{v'})` is an angle combination.
+Here every angle lies over `z = 0` or `∞`, so the differences must be torsion,
+and they are: `(1/2, 0, 1/2)`, `(1/4, 1/2, 3/4)`, `(3/4, 1/2, 1/4)` to `1e−8` on
+both configurations. This passes for exactly one sign convention out of
+sixteen, which fixes it. Black-vertex divisors are the hyperelliptic
+involutions of the white ones.
+
+*Odd `n`.* With `S0 = Σ_k s_k J_k` over white vertex 0's divisor (`J_k` the
+normalised oval integral from the lower branch point, `s_k` the sheet):
+
+| | `S0 − A/2 (mod 1)` | measured `o_odd` | |
+|---|---|---|---|
+| A | `(0.1178, 0.2055, 0.7896)` | `(0.1169, 0.2056, 0.7923)` | −0.5σ / 0.1σ / 2.4σ |
+| C | `(0.1926, 0.1810, 0.7683)` | `(0.1901, 0.1788, 0.7704)` | −1.0σ / −0.6σ / 0.6σ |
+
+The continuous part is computed outright. The discrete part (`−A/2`, i.e.
+Riemann constant, Weierstrass base and angle terms, all in `½A + ¼Z³` here) was
+**found by a lattice scan on A** (best of ~4×10⁵ candidates, so A on its own
+proves nothing) and **then applied to C with nothing refitted**. A different
+curve and a different divisor give ≤1σ on all three components; A and C's
+predictions differ by up to 30σ of C's error, so this is not a constant that
+fits everything. Read: `e_ours = −e_BN`, which is the known height sign flip,
+with `t = Δ − u(D) − d(v)` as in BN (20). Not yet derived: the `−A/2` from BN's
+own angle labelling.
+
+*Even `n`: unexplained, and not by any convention tried.* `o_even` matches no
+image of the divisor under sign, component permutation, black-vs-white vertex,
+or added lattice/torsion, jointly across A and C (best 21σ). `o_even − o_odd`
+is weight-dependent and non-lattice, so by KO it is **not** an alignment change.
+This is awkward: BN's theorem is stated for sizes `kℓN`, which are even. So
+the case the theorem covers is the one that doesn't match. The likeliest
+explanations are that our `n` is offset from BN's size by one, or that the
+even-`n` measurement frame has a defect the odd one doesn't. Neither has been
+checked. Code: `divisor_t.py`, `shift_constant.py`.
+
 ### 7.3 RESOLVED, by discovering the premise was false
 
 The item was: no configuration has three healthy facets *and* `B₁₂ ≠ B₂₃` by
