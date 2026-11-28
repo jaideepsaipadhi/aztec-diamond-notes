@@ -46,10 +46,14 @@ def kz(z, w, wu, wv, mu, mv):
 
 
 class Curve:
-    def __init__(self, wu, wv, mu, mv, Nf=32):
+    def __init__(self, wu, wv, mu, mv, Nf=32, kfun=None):
+        """kfun(z, w) -> Kasteleyn matrix overrides the diagonal-coordinate
+        square-lattice model (used for Berggren-Nicoletti's own frame)."""
         self.wu, self.wv, self.mu, self.mv = wu, wv, mu, mv
+        if kfun is None:
+            kfun = lambda z, w: kz(z, w, wu, wv, mu, mv)
         a = 2 * np.pi * np.arange(Nf) / Nf
-        Pv = np.array([[np.linalg.det(kz(np.exp(1j * s), np.exp(1j * t), wu, wv, mu, mv))
+        Pv = np.array([[np.linalg.det(kfun(np.exp(1j * s), np.exp(1j * t)))
                         for t in a] for s in a])
         C = np.fft.fft2(Pv) / Nf ** 2          # C[i,j] = coeff of z^i w^j
         self.mon = {}
@@ -173,7 +177,10 @@ class Curve:
             holes = self.holes()
         assert len(holes) == self.g, f"found {len(holes)} holes for genus {self.g}"
         if x0 is None:
-            x0 = (holes[0][0], holes[0][1] + 8.0)
+            # a corner region far from every tentacle (NOT a fixed direction:
+            # for a square Newton polygon (0, +8) runs along a tentacle)
+            _, reps = unbounded_reps(self)
+            x0 = next(x for s_, x in reps if s_ is None)
         OA = np.array([self.A_periods(c, N) for c in holes])            # [cycle, form]
         m0 = self.torus_mean(x0)
         # int_{T_x} eta = (2 pi i)^2 * mean ;  divided by 2 pi i  ->  B-period

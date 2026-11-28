@@ -1585,3 +1585,38 @@ is genuinely covered.
    period lattice that is rectangular in BN's frame (rotated 45° from ours).
    That means implementing the curve in BN's coordinates (their K, eq. (9)).
    The sampler already accepts any superlattice weight array.
+
+### 9.4 A model inside Theorem 1.2's hypotheses: BN-generic 2×3, genus 2 (Nov 28)
+
+`code/bn_frame.py` builds BN's own torus Kasteleyn matrix (their eq. (9):
+γ, α, β, −1 at each white vertex; z wraps a, w wraps b) and writes the same
+weights into the sampler's diagonal coordinates on a rectangular 12×12
+superlattice. Checks:
+* on the §4.6 weights the polynomial is coefficient-for-coefficient their
+  (101), and B = 0.7727376617;
+* the sampler matches exact Kasteleyn probabilities (rms z = 1.08).
+
+**Bug fixed** in `gen_curve.period_matrix`: the outside reference point was
+hard-wired at (0, +8) in log coordinates, which for a rectangular Newton
+polygon lies on a tentacle, so §4.6 came out 0.7576. It now uses a certified
+corner region. Earlier models (rhombus polygons) were unaffected; config A
+re-verified.
+
+Weights: `code/bn23_t20_weights.npy` (seed 7, draw 20). Genus 2, both facets
+visible. `Im B = [[0.7095, 0.1968], [0.1968, 0.6920]]`. Newton polygon: the
+2×3 rectangle. Velocity from BN (19), `N(k Σu(q0) − ℓ Σu(p0))` with sides
+matched by point count: `v₆ = (0.97687, 0.97693)` per 6 sizes.
+
+Sizes 90–113, K = 3000 each, 2-D fits with `Im B`:
+
+* **Velocity:** `e(n+12) − e(n)` is the same for all 12 residues (R ≥ 0.99):
+  mean `(0.0508, 0.0443)` against `−2v₆ = (0.0463, 0.0461)`. So the
+  theorem's velocity holds in a model that satisfies its hypotheses, up to an
+  overall sign convention.
+* **Alignment classes:** after removing the drift, the shift depends on
+  n mod 12, which is the alignment period of the sampler's centred diamond
+  against BN's lattice, not 6. All 12 class offsets reproduce across the two
+  cycles to 0.00–0.05. In BN's frame each of our sizes is a BN diamond with
+  the weights translated by an n-dependent vector, so these offsets are the
+  translation (Fock) terms. Testing them against zig-zag crossings, including
+  the colour-changing odd steps, is the next step.
