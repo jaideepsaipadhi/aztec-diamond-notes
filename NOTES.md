@@ -1555,3 +1555,33 @@ reproducible, weight-dependent amount that standard spectral data (as tested)
 does not produce.** Either the black-corner case brings in an ingredient
 beyond (curve, divisor, angles), or our map from his conventions to the
 sampler's colours is off in a way none of these tests sees.
+
+### 9.3 Correction: our genus-3 and genus-5 models are outside Theorem 1.2's hypotheses (Nov 28)
+
+BN index weights by `(a, b)` with black `b_{a,b}` joined to white
+`w_{a,b}, w_{a−1,b}, w_{a,b−1}, w_{a−1,b−1}`. In the sampler's diagonal
+coordinates this is `(u, v) = (a + b, b − a)` (checked edge by edge: γ ↔ u-edge
+at `(a+b, b−a)`, β ↔ u-edge at `(a+b+1, b−a)`, α ↔ v-edge at `(a+b+1, b−a)`,
+and the "−1" ↔ v-edge below, to be gauged to 1). BN's periods `a → a+ℓ`,
+`b → b+k` are the diagonal vectors `(ℓ, −ℓ)` and `(k, k)`. So weights with
+rectangular diagonal periods (2, 4), like configs A and C, need k = ℓ = 4 in
+BN's frame, where Assumption 2.4 demands genus (k−1)(ℓ−1) = 9. Our curve has
+genus 3: viewed in BN's frame it is a degenerate cover (an 8×8 diagonal domain
+gives nominal genus 18 against a true genus of 3). Same for the 4×4 model
+(nominal 9, true 5). Only Johansson's 2×2 (BN's §4.6, genus 1 = (2−1)(2−1))
+is genuinely covered.
+
+**Consequences.**
+1. Earlier wording ("even n are the sizes his theorem covers", §7.2 and the
+   drafted emails) is wrong: neither class of our genus-3 model satisfies his
+   hypotheses.
+2. A mechanism for the colour-class offset suggests itself. In BN's frame the
+   spectral curve is a cover, with components exchanged by the characters of
+   (true period lattice)/(BN lattice). A colour-swapping translation is one of
+   those characters, so it can move the shift by an amount that the true
+   curve's spectral data alone, all we tested, cannot produce. This is a
+   hypothesis, not checked.
+3. The clean test of Theorem 1.2 itself needs BN-generic weights, i.e. a
+   period lattice that is rectangular in BN's frame (rotated 45° from ours).
+   That means implementing the curve in BN's coordinates (their K, eq. (9)).
+   The sampler already accepts any superlattice weight array.
