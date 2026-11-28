@@ -54,10 +54,10 @@ def weight(e, wu=None, wv=None):
     wu = WU if wu is None else wu
     wv = WV if wv is None else wv
     (x1, y1), (x2, y2) = e
-    L = len(wu[0])                      # period in y (4 for the genus-3 model)
+    Mx, L = len(wu), len(wu[0])         # periods in x and y (2 x 4 for genus 3)
     if x2 == x1 + 1:                    # u-edge
-        return wu[x1 % 2][y1 % L]
-    return wv[x1 % 2][y1 % L]           # v-edge
+        return wu[x1 % Mx][y1 % L]
+    return wv[x1 % Mx][y1 % L]          # v-edge
 
 
 def descend(n, w):

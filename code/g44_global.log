@@ -1,0 +1,25 @@
+v/2 -logL 54416.2
+v/2+1/2 -logL 48088.4
+v -logL 52464.8
+-v/2 -logL 39592.3
+zero -logL 52284.2
+Traceback (most recent call last):
+  File "/home/claude/aztec-diamond-notes/code/g44_global.py", line 17, in <module>
+    r=minimize(lambda x: total(x,vel),c0,method='Nelder-Mead',options=dict(maxiter=3000,xatol=1e-4,fatol=1e-3))
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_minimize.py", line 772, in minimize
+    res = _minimize_neldermead(fun, x0, args, callback, bounds=bounds,
+                               **options)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 852, in _minimize_neldermead
+    fsim[k] = func(sim[k])
+              ~~~~^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_optimize.py", line 561, in function_wrapper
+    fx = function(np.copy(x), *(wrapper_args + args))
+  File "/home/claude/aztec-diamond-notes/code/g44_global.py", line 17, in <lambda>
+    r=minimize(lambda x: total(x,vel),c0,method='Nelder-Mead',options=dict(maxiter=3000,xatol=1e-4,fatol=1e-3))
+                         ~~~~~^^^^^^^
+  File "/home/claude/aztec-diamond-notes/code/g44_global.py", line 12, in total
+    return sum(nll_n(((c0+(n-ns[0])/2*vel)+0.5)%1-0.5,u,c) for n,(u,c) in zip(ns,data))
+  File "/home/claude/aztec-diamond-notes/code/g44_global.py", line 12, in <genexpr>
+    return sum(nll_n(((c0+(n-ns[0])/2*vel)+0.5)%1-0.5,u,c) for n,(u,c) in zip(ns,data))
+                          ~~~~~~~~~~~^~~~
+TypeError: unsupported operand type(s) for *: 'float' and 'NoneType'

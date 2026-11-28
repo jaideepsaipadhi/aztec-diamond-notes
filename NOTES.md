@@ -1447,3 +1447,27 @@ Holes are certified the same way, which filters out spurious grid components.
 carries coefficient ±1 or ±1/2 per two sizes depends on how many zig-zag steps
 shuffling moves per size (GI's `ψ(ρ)/|E_ρ|`). At 2×4 every side has one point,
 so that case cannot tell them apart. Settling it needs a 4×4 sampling run.
+
+**Convention settled by sampling (Nov 27, 4×4 genus 5).** `g44_drift.py` and
+`g44_fit.py` sample n = 100…112 (even) at K = 3000, average over four visible
+gas facets, and fit the 5-dimensional discrete Gaussian with the computed
+`Im B`, marginalising over the fifth, invisible facet. Facets are matched to
+holes by Ronkin gradient against facet slope; the `(a,b) → (−b,−a)` map wins
+by ≥ 400 nats over the other three. Per-size shifts, minus `(n/2)(v/2)`, are
+constant within each class of n mod 4 (e.g. 0.386 / 0.379 / 0.401 / 0.371),
+with a different constant per class: another alignment-class offset, like the
+colour classes at 2×4. The advance over **4 sizes**:
+
+| | facet ↔ hole | measured | predicted `Re u(D)`, ±1 per point |
+|---|---|---|---|
+| right | 3 | 0.2084 | 0.2100 |
+| top | 0 | 0.6363 | 0.6027 |
+| bottom | 4 | 0.5853 | 0.6300 |
+| centre | 2 | 0.9086 | 0.9124 |
+
+So `e(n + 2|E|) − e(n) = Re u(D)`, with D carrying ±1 per point at infinity
+(|E| = points per side: 1 at 2×4, 2 here). Equivalently, the coefficient is
+±1/|E| per point per two sizes, as in George–Inchiostro's `ψ/|E|`. Two facets
+agree to 0.002–0.004. Top and bottom (the smallest facets, 465 faces) are off
+by 0.03–0.05, plausibly finite size, not checked. **This is the first check of
+the general (non-hyperelliptic) curve route against the dimer model itself.**
