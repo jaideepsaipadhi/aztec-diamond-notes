@@ -1652,3 +1652,16 @@ discrete-Abel / angle-label bookkeeping of where w₀₀ sits. No anomaly surviv
 that we can't attribute to alignment. Remaining work: derive the label shift
 from BN's (18) instead of selecting it, then redo the odd sizes (colour-swapped
 corners), which lie outside his theorem (sizes ≠ kℓN) anyway.
+
+**Deriving the label shift (Nov 28, partial).** From (18) and (20): for weights
+translated so that w₀₀ lands on the original vertex v,
+`t' − t = −(u(D_v) − u(D_{w₀₀})) − Δ[u(p₀,ₖ)] + Δ[u(q₀,₁)] + Δ[u(p∞,₁)]`,
+where only the labels that shift under the translation contribute (the base
+change of p∞,₁ cancels; t is base-point free). Shifting b by one should
+relabel the k = 2 points (my 2-point sides, B lines). That version misses by
+≥ 0.08 for every sign choice. Relabelling one step along a 3-point side (A
+lines c → c+2) instead fits to 0.019 / 0.023, the best 2 of 72 candidates.
+So the KO part is solid, but which angle labels move under a translation in
+BN's indexing (BB23 Prop. 5.4's mod-k / mod-ℓ conventions) is not pinned down
+here. With only two sizes of the shifted class, 0.03 apart, the data cannot
+force it either.
