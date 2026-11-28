@@ -1355,3 +1355,14 @@ real condition `m·v ∈ Z` is not algebraic, so it would need an analytic
 argument). To check before claiming anything: the exact identification of BN's
 (19) divisor with the toric `D` for their polygon, including merged-angle
 cases, where sides have lattice length > 1.
+
+**Density (Nov 27, numerical).** At configuration A, the Jacobian of `v` with
+respect to the 16 weights (`code/velocity_jacobian.py`; 6 random directions,
+step 1e−4) has singular values 0.379, 0.048, 0.025, so it has full rank 3.
+Since `v` is real-analytic on a connected parameter set, each condition
+`m·v ≡ m₀` with `(m₀, m) ≠ 0` fails on an open set and so holds only on a null
+set. Hence for a.e. weights in this family, `{N v}` is equidistributed in
+`(R/Z)³`, not merely non-periodic. The rank is certified only numerically and
+only at one point. A proof for all k×ℓ would need KAM-type
+(Rüssmann) non-degeneracy of the frequency map, which I don't have.
+`v` is NOT an affine function of the hole Ronkin constants (fit residual 0.08).
