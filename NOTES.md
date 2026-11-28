@@ -1390,3 +1390,32 @@ point actually zeroes the adjugate column.
 Genus 1 reproduces his own Corollary 4.17 value with nothing tuned. Genus 5
 passes the internal checks but has **not** been compared with samples: the
 sampler and facet detector are hard-coded to 2×4 with three facets.
+
+### 8.1 General k×ℓ period matrix (`code/gen_curve.py`, Nov 27)
+
+This works for any mu × mv weights, not just the hyperelliptic 2×L case. It
+uses only that the curve is Harnack.
+* **A-periods:** the compact real ovals are the real lifts of the amoeba-hole
+  boundaries, parametrised by the polar angle about the hole centre. The
+  integrand is periodic, so the trapezoid rule is spectral.
+* **B-periods** via Leray: `∫_{T_x} η − ∫_{T_x0} η = 2πi ∫_{B_j} Res η` for x in
+  hole j and x0 in an unbounded component. Torus integrals are spectral too.
+* `B = Ω_B Ω_A⁻¹`.
+* The amoeba hole finder uses all w-roots (the old `hole_tune2.components`
+  assumed a w-quadratic).
+
+| case | check | result |
+|---|---|---|
+| config A (2×4, genus 3) | vs real-axis quadrature (`hyper_g3`) | identical to 6 printed digits, off-diagonals included |
+| random 4×4 (genus 5, **not hyperelliptic**) | symmetry of B | `7e−14` |
+| | Re B | `1e−17` |
+| | Im B | positive definite, eigenvalues 0.31–1.03 |
+| | moved hole centres, other x0, N = 256 → 512 | `3e−13` |
+
+Symmetry is a genuine test: A and B come from unrelated integrals (real oval
+traces against torus averages), and nothing forces their quotient to be
+symmetric unless both are right. Weights: `code/g44_weights.npy`.
+
+Next for the general calculator: Abel images of the angles (velocity), by
+integrating along the outer real arcs between tentacles, and the KO divisor
+via the adjugate on the real ovals.
