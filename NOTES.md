@@ -1319,3 +1319,39 @@ genus-1 identity does not carry over as "each class is a self-difference of a
 reflect the facet's overall fluctuation scale. A subtler form (marginals of
 the 3D theta law, correlated classes) cannot be tested without more
 structure: three ratios per class against three free shift parameters.
+
+### Genericity of quasi-periodicity (Nov 27): proof sketch
+
+**Claim.** Let k, ℓ ≥ 2. For Lebesgue-a.e. positive k×ℓ-periodic weights, the
+Berggren–Nicoletti shift `e^{(kN)}` (their (19)) is not eventually periodic in
+N. Equivalently, the velocity `v = u(D|_C)`, with
+`D = k·D_{q0} − ℓ·D_{p0}` (toric boundary divisors of the sides `w = 0` and
+`z = 0`), has infinite order in `J(C)`.
+
+1. *D is non-torsion in Cl(X_N).* Principal toric divisors are
+   `Σ_ρ ⟨m, u_ρ⟩ D_ρ`. Since D has zero coefficient on `D_{p∞}` and `D_{q∞}`,
+   `nD` principal forces `⟨m, u_{p∞}⟩ = ⟨m, u_{q∞}⟩ = 0`, so `m = 0` (the two
+   rays are independent), so `nD = 0`, impossible. Some multiple `n₀D` is
+   Cartier; set `L = O(n₀D)`.
+2. *Restriction to a generic curve.* Since N has an interior point
+   (`(k−1)(ℓ−1) ≥ 1`), George–Inchiostro Thm 4.7 (arXiv:1909.12896) gives: every
+   non-trivial line bundle on X_N restricts non-trivially to a generic spectral
+   curve. Apply it to `L^m` for each m ≥ 1. `deg L^m|_C = 0`, so
+   `L^m|_C ≅ O_C ⇔ h⁰(L^m|_C) ≥ 1`, a Zariski-closed condition by
+   semicontinuity, and proper by Thm 4.7. So `Z_m = {C : L^m|_C ≅ O_C}` is a
+   proper Zariski-closed subset of the linear system.
+3. *From complex-generic to almost every positive weight.* The map from
+   weights to the coefficients of `P = det K(z,w)` is polynomial. Its image on
+   positive weights is the set of Harnack curves with polygon N
+   (Kenyon–Okounkov 2006), which has non-empty interior in the real coefficient
+   space (modulo the torus action). So the preimage of each `Z_m` is a proper
+   real-algebraic subset of weight space, hence Lebesgue-null. The countable
+   union over m is null. Off it, `u(D|_C)` has infinite order, so `N·v` never
+   repeats mod `Z^g`.
+
+*Status.* A short corollary of George–Inchiostro plus KO surjectivity. Likely
+folklore, not a headline. Not covered: density of the orbit in `(R/Z)^g` (the
+real condition `m·v ∈ Z` is not algebraic, so it would need an analytic
+argument). To check before claiming anything: the exact identification of BN's
+(19) divisor with the toric `D` for their polygon, including merged-angle
+cases, where sides have lattice length > 1.
