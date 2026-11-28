@@ -1665,3 +1665,32 @@ So the KO part is solid, but which angle labels move under a translation in
 BN's indexing (BB23 Prop. 5.4's mod-k / mod-ℓ conventions) is not pinned down
 here. With only two sizes of the shifted class, 0.03 apart, the data cannot
 force it either.
+
+### 9.6 Deliberate translations at BN sizes (Nov 28)
+
+The genus-2 weights were shifted by BN lattice steps
+(Δa, Δb) = (1,0), (2,0), (0,1), (1,1), (2,1), at n = 96 and 102, K = 3000
+(`bn23_aligned.py` extra args, `bn23_shiftfit.py`). Measured
+`T = e(shifted) − e(aligned)`:
+(0.606, 0.301), (0.166, 0.598), (0.278, 0.518), (0.014, 0.866), (0.552, 0.220).
+Size-to-size spread is 0.004–0.03, except (0,1) and (2,1) in the first
+component (0.09, 0.18).
+
+Theory implemented from BB23 §5.4, exactly as written there: train-tracks are
+the zig-zag lines, oriented with black on the right; crossing a track from its
+left to its right adds `u(a_T)`. Under a weight translation, t moves by the
+discrete Abel map of BN's base **face**, `d(f₀ + τ) − d(f₀)`
+(`code/bn23_fock.py`). Internal checks pass: the result is path-independent,
+and BN periods give 0.
+
+**Result: partial.** No choice of base face, sign, or translation direction
+(576 hypotheses) fits all five. Best rms is 0.095. (1,0) and (1,1) fit to
+0.02–0.06, but (2,0), (0,1), (2,1) are off by about (−0.12 to −0.18,
+−0.03 to −0.09). The vertex version (KO divisor difference alone) shows the
+same split: (1,0) and (1,1) to ≤ 0.06, the other three off by roughly a common
+`c* ≈ (−0.18, −0.08)`. Second component ≈ −u of the 2-point-side pair
+(0.077), first component off by 0.04. Not explained. Candidates: a convention
+slip in how the sampler translation maps to BN's (a, b), whether BN's (18)
+labels move under a-steps as well as b-steps, or measurement systematics in
+the multi-modal fits (the two noisy cases). The velocity result (§9.5) does
+not depend on any of this.
