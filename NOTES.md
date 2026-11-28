@@ -1288,3 +1288,34 @@ from the Schottky data and never checked. This needs a genus-2 Fock-weighted
 sampling run and a profile comparison; it is the one item here I have not
 started. (An earlier version of this bullet denied the facet check too,
 contradicting §4; that was my error, not a second result.)
+
+### Genus-3 local gas laws, exact (Nov 27)
+
+`gas_g3.py`: full-plane gas Gibbs measure of the (2,4) model, one per bounded
+amoeba hole. The inverse is the torus Fourier coefficient of `K(z,w)⁻¹`, with
+`K K⁻¹ = I` on the plane to `1e−15`, edge probabilities summing to 1 at a
+vertex, and the genus-1 class ratios reproduced (0.034287413 / 0.130972461 /
+0.500293948 against 0.034287415 / 0.130972494 / 0.500294179). Same-class
+height-difference laws are computed exactly with the determinant method
+(`gas_g3_laws.pkl`). They are symmetric to `1e−16`, agree between x- and
+y-paths to `1e−6`, and saturate in the separation.
+
+**Question tested:** is the local law in facet k built from the period matrix,
+as at genus 1 (class laws = self-differences of `DG(b, s)` with `b = Im B`)?
+**Answer: not in that form.** Fitting each of the 8 class laws per hole as a
+self-difference of `DG(b, s)` gives `b` near `Im B_kk` (hole↔oval
+0↔2, 1↔1, 2↔0):
+
+| hole | `Im B_kk` | fitted `b` over the 8 classes |
+|---|---|---|
+| 0 | 0.640 | 0.607 – 0.673 |
+| 1 | 0.834 | 0.733 – 0.990 |
+| 2 | 0.634 | 0.607 – 0.671 |
+
+But the fit is not exact (the third ratio misses by factors 0.36–2.9), the
+shifts are not simple fractions, and `b` varies across classes. So the clean
+genus-1 identity does not carry over as "each class is a self-difference of a
+1D `DG(Im B_kk, s)`". The clustering near `Im B_kk` is real but may only
+reflect the facet's overall fluctuation scale. A subtler form (marginals of
+the 3D theta law, correlated classes) cannot be tested without more
+structure: three ratios per class against three free shift parameters.
