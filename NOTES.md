@@ -1366,3 +1366,27 @@ set. Hence for a.e. weights in this family, `{N v}` is equidistributed in
 only at one point. A proof for all k×ℓ would need KAM-type
 (Rüssmann) non-degeneracy of the frequency map, which I don't have.
 `v` is NOT an affine function of the hole Ronkin constants (fit residual 0.08).
+
+## 8. The calculator (`code/bn_calc.py`, Nov 27)
+
+`compute(WU, WV)` takes 2×L periodic weights (L even: odd L breaks the bipartite
+colouring of the torus) and returns the genus, branch points, `Im B`, the
+velocity `v`, the KO divisor image `S_j` of every white vertex, and the shift
+constant, with `shift(out, n)` giving e(n) for the validated colour class.
+Branch points come from the polynomial roots of the discriminant, read off by
+FFT. The grid scan in `hyper_curve` misses roots at genus 5. Divisor points
+are found on each compact oval, parametrised as a closed loop.
+
+Every call runs self-checks: the KO lattice residual (divisor differences
+between white vertices must be angle combinations), and how well each divisor
+point actually zeroes the adjugate column.
+
+| case | genus | result | KO residual |
+|---|---|---|---|
+| Johansson a = 0.7 (2×2) | 1 | `Im B = 0.77273766`, `v = 1/2` per 2 sizes, e(4N) = 1/4 = BN Cor. 4.17 | 2e−9 |
+| config A (2×4) | 3 | reproduces §7.2: shift `(0.1178, 0.2055, 0.7896)` | 3e−9 |
+| random 2×6 | 5 | `diag Im B = (0.526, 0.620, 0.893, 0.669, 0.368)` | 7e−9 |
+
+Genus 1 reproduces his own Corollary 4.17 value with nothing tuned. Genus 5
+passes the internal checks but has **not** been compared with samples: the
+sampler and facet detector are hard-coded to 2×4 with three facets.
