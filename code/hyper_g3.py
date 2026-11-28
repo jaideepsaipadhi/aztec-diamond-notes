@@ -44,7 +44,7 @@ def _abs_D(e):
 
 
 def _seg(e, lo, hi, j, Dabs):
-    f = lambda z: z ** j / mp.sqrt(Dabs(z))
+    f = lambda z: z ** j / mp.sqrt(Dabs(z)) if Dabs(z) > 0 else mp.mpf(0)
     return 2 * mp.quad(f, [lo, (lo + hi) / 2, hi])
 
 

@@ -97,7 +97,7 @@ def _partial(e, k, z, Ainv, absD, g):
     lo = e[2 * k + 1]
     if abs(z - lo) < mp.mpf('1e-25'):
         return np.zeros(g)
-    I = [mp.quad(lambda t: t ** jj / mp.sqrt(absD(t)), [lo, z]) for jj in range(g)]
+    I = [mp.quad(lambda t: t ** jj / mp.sqrt(absD(t)) if absD(t) > 0 else mp.mpf(0), [lo, z]) for jj in range(g)]
     return np.array([float(sum(I[a] * Ainv[a, b] for a in range(g))) for b in range(g)])
 
 
