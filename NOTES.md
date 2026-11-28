@@ -1471,3 +1471,26 @@ So `e(n + 2|E|) − e(n) = Re u(D)`, with D carrying ±1 per point at infinity
 agree to 0.002–0.004. Top and bottom (the smallest facets, 465 faces) are off
 by 0.03–0.05, plausibly finite size, not checked. **This is the first check of
 the general (non-hyperelliptic) curve route against the dimer model itself.**
+
+## 9. Alignment offsets: one table (Nov 28)
+
+`code/bn_tool.py` is the single entry point: `theorem12(WU, WV)` returns the
+genus, holes with their Ronkin gradients, B, the velocity and its period
+(2 × points per side), and self-checks. It does not return the absolute shift
+constant, because that is where the following goes unexplained.
+
+After the drift predicted from the curve is removed, the shift that remains
+depends on how the weights line up with the diamond:
+
+| model | genus | classes | measured constant per class | difference | status |
+|---|---|---|---|---|---|
+| config A, 2×4 | 3 | n odd / n even (colour swap) | odd (0.1169, 0.2056, 0.7923); even (0.3417, 0.0037, 0.0386) | (0.2248, 0.7981, 0.2463) | odd = `S0 − A/2` from the KO divisor to ≤2.4σ (C to ≤1σ); even matches no divisor image, black-vertex divisor, reflection, or lattice shift (best > 6σ, joint A+C) |
+| config C, 2×4 | 3 | n odd / n even | odd (0.1901, 0.1788, 0.7704); even (0.7979, 0.0191, 0.5135) | (0.6078, 0.8403, 0.7431) | as A |
+| config A, n = 96 fixed | 3 | weights translated by (0,2), (1,1) (colour kept) | change (0.495, −0.012, 0.482), (0.748, 0.474, 0.217) | — | = KO torsion (1/2,0,1/2), (3/4,1/2,1/4) |
+| | | translated by (1,0) (colour swapped) | change (0.769, 0.190, 0.737) | — | non-lattice; equals the odd/even difference |
+| random 4×4 | 5 | n ≡ 0 / n ≡ 2 mod 4 (facets ↔ holes 3, 0, 4, 2) | (0.384, 0.999, 0.910, 0.627); (0.151, 0.135, 0.063, 0.824) | (−0.233, 0.136, 0.153, 0.197) ± (0.007, 0.025, 0.038, 0.020) | unexplained; n → n+2 keeps colour here, so KO predicts an angle combination, not yet tested |
+
+What is solid: the scale (`Im B`) and the velocity are predicted from the curve
+in every case. Colour-preserving re-alignments behave exactly as
+Kenyon–Okounkov say. The offsets that remain are reproducible to ~0.01 and
+depend on the weights.
