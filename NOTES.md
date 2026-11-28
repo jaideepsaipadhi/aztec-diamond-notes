@@ -1494,3 +1494,45 @@ What is solid: the scale (`Im B`) and the velocity are predicted from the curve
 in every case. Colour-preserving re-alignments behave exactly as
 Kenyon–Okounkov say. The offsets that remain are reproducible to ~0.01 and
 depend on the weights.
+
+### 9.1 The genus-5 mod-4 offset is a Fock translation (Nov 28)
+
+`gen_curve.abel_infinity_map` gives `Re u(Σ ε_k p_k)` for any degree-0
+divisor at infinity, as a matrix L. Its `ε_alt` row reproduces the velocity
+exactly.
+
+*Points ↔ zig-zags.* Each tentacle position `log|t_r|` equals ± the log
+alternating weight product along one diagonal edge line, to 5 digits. Lines
+`u − v = c` give sides 1 (c even) and 3 (c odd); lines `u + v = c` give sides
+2 (c even) and 0 (c odd). Tentacle order within each side: side 0 [c1, c3],
+side 1 [c0, c2], side 2 [c2, c0], side 3 [c3, c1].
+
+*Two-step increments.* Measured: `a₁ = e(n+2) − e(n)` for n ≡ 0 and
+`a₂` for n ≡ 2 (mod 4), with `a₁ + a₂ = v`. Hypothesis (Fock / George–Inchiostro):
+each increment is `Re u` of a half divisor, one point per side with the
+alternating sign, the two increments taking complementary halves. Of the 32
+complementary assignments:
+
+| assignment for a₁ | χ² over 8 numbers, 0 parameters |
+|---|---|
+| u−v lines {0,1}, u+v lines {2,3} | 24.6 |
+| u−v {1,2}, u+v {2,3} | 24.8 |
+| next | 86.4 |
+| … | 138 to > 4000 |
+
+The errors are statistical only; the largest residual, 3.5σ, is on the small
+top facet, where finite-size error was already 0.03. A diamond corner moving
+by 2 crosses two *consecutive* lines of each family, so both leading
+candidates are geometrically allowed. Only the first has both windows starting
+on the same parity, as a corner point `(u₀, v₀)` forces (u₀ − v₀ ≡ u₀ + v₀
+mod 2). That argument is informal; I haven't derived the corner windows from
+the actual diamond.
+
+**Read:** at genus 5 the n mod 4 offset is not new physics. It is the
+Fock/KO translation by the zig-zags the corner crosses, colour preserving, so
+an angle combination. It contrasts with genus 3, where the n-parity step swaps
+colour. Under Fock's discrete Abel map a colour change shifts the divisor by
+a degree-2 class, `ν(α) + ν(β)`, which is outside the degree-0 lattice tested
+in §7.2. That fits with the even class there resisting every lattice
+explanation. The remaining open item is now sharp: **the colour-swapped
+alignment.**

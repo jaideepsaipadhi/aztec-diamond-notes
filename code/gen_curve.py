@@ -384,3 +384,38 @@ def _aper(cv, c, ms, N=256):
     dz = z * np.real(np.fft.ifft(1j * k * np.fft.fft(r1)))
     Pw = cv.Pw(z, w)
     return np.array([np.mean(z ** a * w ** b / (z * w * Pw) * dz) * 2 * np.pi for (a, b) in ms]).real
+
+
+def abel_infinity_map(cv, holes, comp):
+    """Real g x M matrix L with Re u(sum_k eps_k p_k) = L @ eps for any eps
+    with sum 0, p_k the point at infinity at tentacle k (cyclic order of the
+    unbounded components in `comp`).  Same construction and orientation as
+    velocity(): velocity = (L @ eps_alt) % 1."""
+    bnd, unb = comp
+    verts = cv.verts
+    xs = [p[0] for p in cv.mon]; ys = [p[1] for p in cv.mon]
+    allpts = [(x, y) for x in range(min(xs), max(xs) + 1) for y in range(min(ys), max(ys) + 1)]
+
+    def on_boundary(p):
+        n = len(verts)
+        for i in range(n):
+            a, b = verts[i], verts[(i + 1) % n]
+            cr = (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
+            if cr == 0 and min(a[0], b[0]) <= p[0] <= max(a[0], b[0]) and \
+                    min(a[1], b[1]) <= p[1] <= max(a[1], b[1]):
+                return True
+        return False
+    bpts = [p for p in allpts if on_boundary(p)]
+    Iu = np.array([torus_means(cv, x, bpts) for _, x in unb])
+    Ih = np.array([torus_means(cv, x, bpts) for x in holes])
+    M = len(unb)
+    J = np.array([Iu[(k + 1) % M] - Iu[k] for k in range(M)])
+    Jp = np.linalg.pinv(J)                                   # c = Jp @ eps
+    ints = cv.interior
+    x0 = unb[0][1]
+    OA = np.array([_aper(cv, h, ints) for h in holes])
+    OB = np.array([2j * np.pi * (torus_means(cv, h, ints) - torus_means(cv, x0, ints)) for h in holes])
+    Braw = OB @ np.linalg.inv(OA)
+    OAb = np.array([_aper(cv, h, bpts) for h in holes])
+    L = ((Ih - Iu[0]) - Braw @ OAb / (2j * np.pi)) @ Jp
+    return L.real, float(np.abs(L.imag).max())
