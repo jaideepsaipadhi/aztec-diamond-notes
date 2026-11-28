@@ -1419,3 +1419,31 @@ symmetric unless both are right. Weights: `code/g44_weights.npy`.
 Next for the general calculator: Abel images of the angles (velocity), by
 integrating along the outer real arcs between tentacles, and the KO divisor
 via the adjugate on the real ovals.
+
+### 8.2 General velocity (Nov 27)
+
+`gen_curve.velocity`: `Re u(D)` for `D = Σ_sides ±(points on that side)`, signs
+alternating around the Newton polygon (domino shuffling, cf. George–Inchiostro
+Ex. 4.10), computed entirely from torus means of `z^m/P`:
+* the jump of the mean across a tentacle is the residue of `ω_m` there, which
+  fixes the third-kind differential with the required residues;
+* the mean on a hole minus the mean on an unbounded component is its
+  `B`-period divided by 2πi;
+* the `A`-period normalisation comes from the same oval traces as `Im B`.
+
+Unbounded components come from the tentacle asymptotics (`<x, e> = log|t_r|`,
+`t_r` the roots of the side polynomial) at R = 14. Each representative is
+certified by its Ronkin gradient being the expected boundary lattice point.
+Holes are certified the same way, which filters out spurious grid components.
+
+* **2×4 config A:** `v = (0.285312, 0.415471, 0.285589)`. This is identical to
+  6 digits to the hyperelliptic real-axis route (`−2u(0₊)`) and to the
+  measured drift; the overall sign was calibrated here.
+* **4×4, genus 5 (non-hyperelliptic):**
+  `v = (0.6027, 0.2636, 0.9124, 0.2100, 0.6300)`, with `Im u(D) = 0` exactly
+  and all 8 unbounded components certified.
+
+**Unverified convention:** with two points per side (4×4), whether each point
+carries coefficient ±1 or ±1/2 per two sizes depends on how many zig-zag steps
+shuffling moves per size (GI's `ψ(ρ)/|E_ρ|`). At 2×4 every side has one point,
+so that case cannot tell them apart. Settling it needs a 4×4 sampling run.

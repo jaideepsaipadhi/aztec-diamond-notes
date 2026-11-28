@@ -194,3 +194,193 @@ if __name__ == "__main__":
     np.set_printoptions(precision=6, suppress=True)
     print("B =\n", B)
     print("hyper_g3 Im B =\n", np.load("g3_best_ImB.npy"))
+
+
+# ------------------------------------------------------------ velocity
+def complement(cv, rlim=6.0, n=241, nth=721, pad=1, mincells=3):
+    """All complement components of the amoeba on a grid: bounded (holes) and
+    unbounded, each with a representative point (the cell farthest from the
+    grid centre for unbounded ones)."""
+    r1s = np.linspace(-rlim, rlim, n); r2s = np.linspace(-rlim, rlim, n)
+    cov = np.zeros((n, n), bool)
+    for i, r1 in enumerate(r1s):
+        j = np.clip(np.searchsorted(r2s, cv.slice_r2(r1, nth)), 0, n - 1)
+        for k in range(-pad, pad + 1):
+            cov[i, np.clip(j + k, 0, n - 1)] = True
+    lab = -np.ones((n, n), int)
+    bounded, unbounded = [], []
+    for i in range(n):
+        for j in range(n):
+            if cov[i, j] or lab[i, j] >= 0:
+                continue
+            st = [(i, j)]; lab[i, j] = 1; cells = []; touch = False
+            while st:
+                a, b = st.pop(); cells.append((a, b))
+                if a in (0, n - 1) or b in (0, n - 1):
+                    touch = True
+                for da, db in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                    p, q = a + da, b + db
+                    if 0 <= p < n and 0 <= q < n and not cov[p, q] and lab[p, q] < 0:
+                        lab[p, q] = 1; st.append((p, q))
+            cc = np.array(cells)
+            pts = np.c_[r1s[cc[:, 0]], r2s[cc[:, 1]]]
+            if touch:
+                # deep representative: border cell at the component's angular middle
+                k = np.argmax(np.hypot(pts[:, 0], pts[:, 1]))
+                ang = np.arctan2(pts[:, 1], pts[:, 0])
+                far = pts[np.hypot(pts[:, 0], pts[:, 1]) > 0.8 * rlim]
+                if len(far) == 0:
+                    far = pts
+                fa = np.arctan2(far[:, 1], far[:, 0])
+                m = np.angle(np.mean(np.exp(1j * fa)))
+                rep = far[np.argmin(np.abs(np.angle(np.exp(1j * (fa - m)))))]
+                unbounded.append((float(m), tuple(rep)))
+            elif len(cells) >= mincells:
+                bounded.append(tuple(pts.mean(0)))
+    unbounded.sort()
+    return sorted(bounded), unbounded
+
+
+def ronkin_grad(cv, x, N=128):
+    a = 2 * np.pi * np.arange(N) / N
+    Z = np.exp(x[0] + 1j * a)[:, None]; W = np.exp(x[1] + 1j * a)[None, :]
+    P = cv.P(Z, W)
+    t = cv.coef * Z[..., None] ** cv.exps[:, 0] * W[..., None] ** cv.exps[:, 1]
+    return np.array([np.mean(np.sum(t * cv.exps[:, 0], -1) / P).real,
+                     np.mean(np.sum(t * cv.exps[:, 1], -1) / P).real])
+
+
+def true_holes(cv, cands):
+    """Keep candidates whose Ronkin gradient is an interior lattice point
+    (a genuine bounded complement component), one per interior point."""
+    out = {}
+    for x in cands:
+        gr = ronkin_grad(cv, x)
+        k = (int(round(gr[0])), int(round(gr[1])))
+        if np.abs(gr - k).max() < 1e-6 and k in cv.interior and k not in out:
+            out[k] = x
+    return [out[k] for k in sorted(out)]
+
+
+def torus_means(cv, x, ms, N=128):
+    a = 2 * np.pi * np.arange(N) / N
+    Z = np.exp(x[0] + 1j * a)[:, None]; Wv = np.exp(x[1] + 1j * a)[None, :]
+    Pv = cv.P(Z, Wv)
+    return np.array([np.mean(Z ** m0 * Wv ** m1 / Pv) for (m0, m1) in ms]).real
+
+
+def unbounded_reps(cv, R=14.0):
+    """Representatives of every unbounded complement component, from the
+    tentacle asymptotics: on side S (outward normal n, primitive edge vector
+    e) the tentacles are the lines <x, e> = log|t_r|, t_r the roots of the
+    side polynomial.  Corner regions sit between consecutive sides, strips
+    between parallel tentacles of one side.  Returned in cyclic order with the
+    side index of the tentacle that FOLLOWS each component."""
+    verts = [np.array(v, float) for v in cv.verts]
+    c0 = np.mean(verts, 0)
+    nv = len(verts)
+    sides = []
+    for i in range(nv):
+        a, b = verts[i], verts[(i + 1) % nv]
+        ed = b - a
+        L = int(np.gcd(int(abs(ed[0])), int(abs(ed[1]))))
+        e = ed / L
+        n = np.array([e[1], -e[0]])
+        if n @ (a - c0) < 0:
+            n = -n
+        coeffs = np.array([cv.mon.get((int(a[0] + k * e[0]), int(a[1] + k * e[1])), 0.0)
+                           for k in range(L + 1)])
+        t = np.roots(coeffs[::-1])
+        taus = np.sort(np.log(np.abs(t)))
+        sides.append(dict(n=n / np.linalg.norm(n), e=e, taus=taus, ang=np.arctan2(n[1], n[0])))
+    order = np.argsort([s_['ang'] for s_ in sides])
+    sides = [sides[i] for i in order]
+    reps = []
+    for i, sd in enumerate(sides):
+        nxt = sides[(i + 1) % len(sides)]
+        # strips of side i (between its consecutive tentacles)
+        for k in range(len(sd['taus']) - 1):
+            mid = 0.5 * (sd['taus'][k] + sd['taus'][k + 1])
+            x = R * sd['n'] + mid / (sd['e'] @ sd['e']) * sd['e']
+            reps.append((i, tuple(x)))
+        # corner between side i and side i+1
+        d = sd['n'] + nxt['n']
+        d = d / np.linalg.norm(d)
+        reps.append((None, tuple(2 * R * d)))
+    return sides, reps
+
+
+def velocity(cv, holes=None, comp=None, sign=1):
+    """Re u(D), D = sum over the points at infinity of eps(side), eps
+    alternating +1, -1 around the Newton polygon (domino shuffling, cf.
+    George-Inchiostro Ex. 4.10).  Everything is a torus mean:
+        jump of mean(z^m/P) across a tentacle  = residue of omega_m there,
+        mean on hole j minus mean on a reference unbounded component
+                                               = (1/2 pi i) int_{B_j} omega_m,
+    and the A-period correction only touches the imaginary part."""
+    if comp is None:
+        comp = complement(cv)
+    bnd, unb = comp
+    if holes is None:
+        holes = bnd
+    # lattice points of N on the boundary
+    xs = [p[0] for p in cv.mon]; ys = [p[1] for p in cv.mon]
+    verts = cv.verts
+    from periodic_dimer import _strictly_inside
+    allpts = [(x, y) for x in range(min(xs), max(xs) + 1) for y in range(min(ys), max(ys) + 1)]
+
+    def on_boundary(p):
+        n = len(verts)
+        for i in range(n):
+            a, b = verts[i], verts[(i + 1) % n]
+            cr = (b[0] - a[0]) * (p[1] - a[1]) - (b[1] - a[1]) * (p[0] - a[0])
+            if cr == 0 and min(a[0], b[0]) <= p[0] <= max(a[0], b[0]) and \
+                    min(a[1], b[1]) <= p[1] <= max(a[1], b[1]):
+                return True
+        return False
+    bpts = [p for p in allpts if on_boundary(p)]
+    Iu = np.array([torus_means(cv, x, bpts) for _, x in unb])        # [comp, m]
+    Ih = np.array([torus_means(cv, x, bpts) for x in holes])
+    M = len(unb)
+    J = np.array([Iu[(k + 1) % M] - Iu[k] for k in range(M)])        # jumps [tentacle, m]
+    # side of each tentacle from its direction (between consecutive comps)
+    angs = [a for a, _ in unb]
+    tdir = [np.angle(np.exp(1j * angs[k]) + np.exp(1j * angs[(k + 1) % M])) for k in range(M)]
+    normals = []
+    nv = len(verts)
+    for i in range(nv):
+        a, b = np.array(verts[i], float), np.array(verts[(i + 1) % nv], float)
+        e = b - a
+        nn = np.array([e[1], -e[0]])
+        c = np.mean(np.array(verts, float), 0)
+        if nn @ (a - c) < 0:
+            nn = -nn
+        normals.append(np.arctan2(nn[1], nn[0]))
+    side = [int(np.argmin([abs(np.angle(np.exp(1j * (t - nm)))) for nm in normals])) for t in tdir]
+    eps = np.array([1.0 if s % 2 == 0 else -1.0 for s in side])
+    c, *_ = np.linalg.lstsq(J, eps, rcond=None)
+    resid = np.abs(J @ c - eps).max()
+    # normalised third-kind differential: subtract A-periods with the RAW
+    # (unflipped) period matrix, same B-cycle orientation as the torus means
+    ints = cv.interior
+    x0 = unb[0][1]
+    OA = np.array([_aper(cv, h, ints) for h in holes])
+    OB = np.array([2j * np.pi * (torus_means(cv, h, ints) - torus_means(cv, x0, ints)) for h in holes])
+    Braw = OB @ np.linalg.inv(OA)
+    OAb = np.array([_aper(cv, h, bpts) for h in holes])
+    BO = 2j * np.pi * ((Ih - Iu[0]) @ c)
+    u = (BO - Braw @ (OAb @ c)) / (2j * np.pi)
+    # calibrated on configuration A (2x4): with eps = +1 on even-indexed sides
+    # in the order below, velocity per two sizes = +Re u(D)
+    v = sign * u.real
+    return v % 1.0, dict(n_tentacles=M, sides=side, residual_fit=resid,
+                         imag_part=float(np.abs(u.imag).max()))
+
+
+def _aper(cv, c, ms, N=256):
+    phis, r1, r2, sz, sw = cv.oval(c, N)
+    z, w = sz * np.exp(r1), sw * np.exp(r2)
+    k = np.fft.fftfreq(N, 1.0 / N)
+    dz = z * np.real(np.fft.ifft(1j * k * np.fft.fft(r1)))
+    Pw = cv.Pw(z, w)
+    return np.array([np.mean(z ** a * w ** b / (z * w * Pw) * dz) * 2 * np.pi for (a, b) in ms]).real
