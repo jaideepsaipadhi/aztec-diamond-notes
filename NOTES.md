@@ -1620,3 +1620,35 @@ Sizes 90–113, K = 3000 each, 2-D fits with `Im B`:
   the weights translated by an n-dependent vector, so these offsets are the
   translation (Fock) terms. Testing them against zig-zag crossings, including
   the colour-changing odd steps, is the next step.
+
+### 9.5 Genus 2, BN-generic: alignment made explicit (Nov 28)
+
+* **Mapping confirmed.** The sampler's centred diamond of size n is BN's
+  size-n diamond translated by `τ_n = (1 − n, 1)` (diagonal coordinates).
+  Re-running n = 90, 96, 102, 108 with the weights shifted by −τ_n (so the
+  sampler sees BN's fixed-corner alignment, `code/bn23_aligned.py`), the
+  increments are (0.009, 0.010), (0.029, 0.032), (0.033, 0.017) against
+  `−v₆ = (0.023, 0.023)`. The period-12 alternation is gone. **At BN's own
+  sizes and alignment, Theorem 1.2's velocity holds.**
+* **The translation term, isolated.** `T(n) = e_centred(n) − e_aligned(n)` is
+  (0.002, 0.993) and (0.007, 0.998), i.e. 0, for the two sizes where τ_n is a
+  BN period. It is (0.311, 0.516) and (0.344, 0.544) for the two where τ_n is
+  one step in b (w₀₀ → w₀₁).
+* **Two independent routes agree on the KO divisor difference.**
+  `S(w₀₁) − S(w₀₀) = (0.5588, 0.3886)`, from adjugate zeros on the ovals
+  (`gen_curve.oval_divisor_images`), equals the Fock zig-zag crossing sum
+  computed from line monodromies (lines ↔ tentacles matched to 4 digits).
+* **But T is not ± that difference alone.** Adding the change of BN's angle
+  labels in their (18), `e^{(0)} = e_{w₀₀} + u(q₀,₁) − u(p₀,k)`, which depend on
+  which zig-zag sits at the corner, gives `T = −(S(w₀₁) − S(w₀₀)) + u(ν(A₂) −
+  ν(A₄))` = (0.346, 0.520), within (0.019, 0.010) of the mean measured T. Two
+  of 32 structured candidates (pairs of points on one side × signs) fit at this
+  level; the other is `−ΔS − u(ν(A₁) − ν(A₃))`. Suggestive, not yet a derivation
+  of which labels move.
+
+**Reading.** In a model inside his hypotheses: his formula at his alignment is
+confirmed for the velocity. Every alignment effect we see is the
+discrete-Abel / angle-label bookkeeping of where w₀₀ sits. No anomaly survives
+that we can't attribute to alignment. Remaining work: derive the label shift
+from BN's (18) instead of selecting it, then redo the odd sizes (colour-swapped
+corners), which lie outside his theorem (sizes ≠ kℓN) anyway.

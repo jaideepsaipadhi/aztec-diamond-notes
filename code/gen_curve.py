@@ -426,3 +426,54 @@ def abel_infinity_map(cv, holes, comp):
     OAb = np.array([_aper(cv, h, bpts) for h in holes])
     L = ((Ih - Iu[0]) - Braw @ OAb / (2j * np.pi)) @ Jp
     return L.real, float(np.abs(L.imag).max())
+
+
+def oval_divisor_images(cv, holes, kfun, white_indices, N=512):
+    """Kenyon-Okounkov divisors on the compact ovals for the given white
+    vertices (rows of kfun's matrix), and their Abel images relative to a
+    fixed reference point on each oval (phi = 0), as real g-vectors:
+        S_w = sum_j  int_{oval j, phi=0}^{P_j(w)} omega-hat.
+    Differences S_w - S_w' are base-point free (Kenyon-Okounkov: they equal
+    discrete-Abel-map differences)."""
+    ints = cv.interior
+    OA = np.array([_aper(cv, h, ints) for h in holes])
+    OAinv = np.linalg.inv(OA)
+    k = np.fft.fftfreq(N, 1.0 / N)
+    out = {w: np.zeros(cv.g) for w in white_indices}
+    info = {w: [] for w in white_indices}
+    for jh, c in enumerate(holes):
+        phis, r1, r2, sz, sw = cv.oval(c, N)
+        z, w_ = sz * np.exp(r1), sw * np.exp(r2)
+        dz = z * np.real(np.fft.ifft(1j * k * np.fft.fft(r1)))
+        Pw = cv.Pw(z, w_)
+        f = np.array([z ** a * w_ ** b / (z * w_ * Pw) * dz for (a, b) in ints]).real   # [form, phi]
+        # cumulative integral by spectral antiderivative + linear part
+        F = np.zeros_like(f)
+        for i in range(len(ints)):
+            fh = np.fft.fft(f[i]); mean = fh[0].real / N
+            g = fh.copy(); g[0] = 0
+            with np.errstate(divide='ignore', invalid='ignore'):
+                anti = np.where(k != 0, g / (1j * k), 0)
+            Fi = np.real(np.fft.ifft(anti))
+            F[i] = Fi - Fi[0] + mean * phis
+        Fn = (F.T @ OAinv)                      # [phi, normalised component]
+        for wi in white_indices:
+            vals = []
+            for p in range(N):
+                Kp = kfun(z[p], w_[p])
+                n = Kp.shape[0]
+                col = []
+                for b in range(n):
+                    Mm = np.delete(np.delete(Kp, wi, 0), b, 1)
+                    col.append(np.linalg.det(Mm))
+                vals.append(np.linalg.norm(col))
+            vals = np.array(vals)
+            p = int(np.argmin(vals))
+            # parabolic refinement of the minimum position
+            y0, y1, y2 = vals[(p - 1) % N], vals[p], vals[(p + 1) % N]
+            den = (y0 - 2 * y1 + y2)
+            dp = 0.5 * (y0 - y2) / den if den != 0 else 0.0
+            img = Fn[p] + dp * (Fn[(p + 1) % N] - Fn[(p - 1) % N]) / 2
+            out[wi] += img
+            info[wi].append((jh, p + dp, vals[p] / np.median(vals)))
+    return out, info
