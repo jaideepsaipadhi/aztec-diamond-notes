@@ -1536,3 +1536,22 @@ a degree-2 class, `ν(α) + ν(β)`, which is outside the degree-0 lattice teste
 in §7.2. That fits with the even class there resisting every lattice
 explanation. The remaining open item is now sharp: **the colour-swapped
 alignment.**
+
+### 9.2 Colour swap: not a Fock shift either (Nov 28)
+
+At 2×4 there is one point per side, and each is one of `∞±, 0±`. So any Fock
+discrete-Abel shift from crossing edges, of degree 0 or degree 2
+(`ν(α) + ν(β)` for a colour change), has Abel image in `span{A, B}` plus the
+half-period constants (Riemann constant, spin-structure changes). Those are
+exactly the candidates already excluded in §7.2. Also excluded now: the
+even-class gap `Γ = o_even − o_odd` as `α·P(S0) + (mA + nB)/den + quarters`
+with `α ∈ {±1/2, ±3/2}`, any permutation P, `den ≤ 8`, jointly on A and C
+(1.3M candidates, best 21σ). Together with §7.2's `α ∈ {±1, ±2}` and the
+black-vertex and reflection tests, Γ is not expressible in the spectral data
+`(B, angle images, KO divisor)` by any formula of these forms. The genus-5
+mod-4 offset, which keeps colours, is (§9.1). **So the open item is specific:
+with a black corner, the shift is offset from the white-corner formula by a
+reproducible, weight-dependent amount that standard spectral data (as tested)
+does not produce.** Either the black-corner case brings in an ingredient
+beyond (curve, divisor, angles), or our map from his conventions to the
+sampler's colours is off in a way none of these tests sees.
