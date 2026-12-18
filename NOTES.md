@@ -1843,3 +1843,23 @@ first (g2b_theory.py: labels from zig-zag monodromies, absolute u(D_w00) from p�
 then exact facet means for BN-aligned weights at all sizes 96..107 (+12j, 31 sizes each; facet windows ±(n/3, n/6)
 located by exact-integer-slope test; run_g2b.sh, g2b_fit.py). Component order and sign as in the first model.
 **All 12 sizes, odd and even: max |measured − predicted| = 0.0015, rms 0.0006.** No parameter fitted.
+
+### 10.8 Why the one-step law holds (derivation from Boutillier–de Tilière)
+1. **Every periodic model is a Fock model.** BdT Prop. 11 (arXiv 2405.20284): any positive weights on the Aztec diamond are gauge
+   equivalent to Fock weights K_{w,b} = E(α,β)/(θ(t+d(f))θ(t+d(f'))) on the spectral curve, with train-track angles α_j, β_j, γ_j, δ_j
+   (points of A_0) and the real point t of the Jacobian. For k×ℓ-periodic weights the angles are periodic (α, β period ℓ; γ, δ period k
+   in their indexing) and t, d are the Kenyon–Okounkov data (BCdT23 Rem. 50; BN §2.3 "t + d(v) = Δ − u(D_v)").
+2. **The shift is the theta argument of K⁻¹.** BdT Thm 13: K⁻¹_{b,w} = (2πi)⁻² θ(p)⁻¹ ∬ θ(p + v − u) E(u,v)⁻¹ g_{b,0}(u) g_{0,w}(v) Π_j[…] + (local term),
+   with p = Σ_{j=1}^n (δ_j − β_j) − t − d(0) for the diamond A_n whose corner face is 0. BN derive Theorem 1.2 from exactly this structure
+   (their (65)–(69): the only N-dependence of the leading kernel is through θ(·− e^{(kN)}) and the normalising θ(e^{(kN)})), so the
+   discrete-Gaussian shift is e(n) = −p(n) up to an n-independent constant (and the sign/basis conventions fixed in §10.4).
+3. **One size step = one angle pair.** With the corner fixed, p(n+1) − p(n) = δ_{n+1} − β_{n+1} (as points of Pic⁰, i.e. u(δ_{n+1}) − u(β_{n+1})).
+   Hence e(n+1) − e(n) = u(β_{n+1}) − u(δ_{n+1}): one point from each of two train-track families, indices advancing by one per size, so
+   with periods ℓ and k. The sum over kℓ consecutive sizes is k Σ_i u(β_i) − ℓ Σ_j u(δ_j), which is BN's (19)–(20) velocity.
+4. **Identification with points at infinity.** A Fock angle is the point of A_0 where the corresponding zig-zag's monodromy is realised:
+   the (β,−1) strands of bn_K (monodromy Π_jβ_{j,i}) are the q∞,i, the (−1,γ) strands (Π_iγ_{j,i}) are the p0,j (§10.6). This gives
+   e(n+1) − e(n) = u(q∞,1+(n mod ℓ)) − u(p0,1+(n mod k)), the law verified numerically in §10.6–10.7.
+Status: steps 1–3 are BdT/BN results read at the level of the theta argument; step 2's identification "shift = −p + const" is stated in
+BN only for sizes kℓN, and here it is used for every n (the BdT formula holds for every n, so nothing new is needed beyond tracking
+conventions). Step 4's angle ↔ strand matching is standard (Fock 2015; BCdT23) but its orientation/sign conventions were fixed numerically.
+Not a written proof; a referee would ask for the convention bookkeeping of steps 2 and 4 in full.
