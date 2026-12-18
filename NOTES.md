@@ -1925,3 +1925,22 @@ first variation of the N¹ term is the BN shift, with the constant e computed fr
   (50,48,48) A-like (5e-3); (48,48,50) is a third state (P(−1) = 0.44). So the half-period law holds per full period only;
   single unit steps move e by side- and residue-dependent amounts (as in the Aztec one-step law, where single steps are
   differences of angles from two different families). This rules out "each new track adds the covering half-period η".
+
+## 12. Literature found (Dec 2026) and how it closes the general-domain question
+* **Berggren–Borodin–George, "Tau functions in the dimer model", arXiv 2612.18992 (11 Dec 2026).** For a periodic bipartite dimer
+  model and boundary data c ∈ Z^{E(N)} (one integer per zig-zag class), the AZ-graph partition function equals a τ-function = a theta
+  function on Jac(Σ) at the point given by the line bundle L_c ≅ O_Σ(S_w + d(w) − Σ_e c_e ν_e), ν_e the point at infinity of side e
+  (their Lemma 4.3, §5.2). For the Aztec diamond c = (n, −n, 0, 0) in the order (w=0, z=∞, w=∞, z=0), so one size step changes the
+  theta argument by μ(ν_{w=0}) − μ(ν_{z=∞}) — with k- and ℓ-fold sides, one point from the w=0 side and one from the z=∞ side,
+  cycling. **That is exactly our one-step law e(n+1) − e(n) = u(q∞,·) − u(p0,·) (§10.6–10.8), found independently from BdT.**
+* **General conjecture (stated for AZ domains, i.e. domains bounded by zig-zag segments, any periodic bipartite graph):** the facet
+  heights carry a discrete Gaussian with scale −B⁻¹ and shift equal to the τ-function's theta argument
+      e(c) = Δ − μ(S_w) − μ(d(w)) + Σ_e c_e μ(ν_e),
+  i.e. each unit of boundary on side e moves the shift by μ(ν_e). BBG prove the partition-function identity; the identification of the
+  discrete-Gaussian shift with this argument is the conjecture. Numerical support: both genus-2 Aztec models at every size (§10.4–10.7),
+  the refined partition functions (§10.9), and the translation law (§10.1, moving d(w)).
+* **Hexagon: van Horssen–Kuijlaars, arXiv 2611.24278 (18 Nov 2026)** treat exactly our case (3×3-periodic lozenge hexagon, genus-1 curve,
+  smooth phase with six cusps), proving limit shape and local limits on the unramified genus-1 double cover R̂ cut along the support of an
+  equilibrium measure; their Fig. 5 shows R̂ with periods (2, τ), i.e. B̂ = B/2 — the scale we measured (q = 2/Im B, two weight sets).
+  They list GFF and "possibly a discrete component as in [BN]" as future work. The regular lozenge hexagon is not an AZ domain for the
+  triangle Newton polygon, which is why the Aztec-style ansatz failed: e₀ for the hexagon needs the τ-function on R̂, not on Σ.
