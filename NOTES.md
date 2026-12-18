@@ -1910,3 +1910,14 @@ Not a written proof; a referee would ask for the convention bookkeeping of steps
   h ∈ {0,1}, X, Y any tentacles (728 hypotheses), required to hit both sets' e_A (−0.14862, 0.01199): best max error 0.0099,
   i.e. chance level. The halving û = u/2 (mod ½) and the hexagon's six angle families α±, β±, γ± on R̂ (Bobenko–Bobenko §7)
   are probably where the ansatz is wrong; a hexagon inverse-Kasteleyn formula with an explicit theta argument would settle it.
+
+### 10.9 The (100) coefficients read directly off refined partition functions
+code/f1cf.c, f1cf2.c: exact complex characteristic function E[exp(2πi t·Ỹ)] of the two facet-window heights (Ỹ in lattice
+units, 48×48 windows, BN-aligned genus-2 model, size 192), by urban renewal with complex tilted weights; t on a 2D grid |t| < 3,
+Gaussian taper; the density is integrated over lattice cells to give Z_{N,m}/Z_N = P(facet heights = m) (f1_refined2.py; cells sum
+to 1.001). Comparison with the discrete Gaussian with theory scale Q = (Im B)⁻¹ and the FIT-FREE shift e(192) = (0.7662, 0.1486):
+  m = (0,0): 0.8542 vs 0.8478;  (−1,0): 0.0973 vs 0.0985;  (0,1): 0.0499 vs 0.0503;  (−1,−1): 1.31e-3 vs 1.34e-3
+  (smallest cells 4–7e-4 are within leakage). Max log-ratio error on the three large cells: 0.012.
+So in (100)'s language: log Z_{N,m} − log Z_{N,0} = ½ mᵀF₂″m + F₁′·m with F₂″ = −2π(Im B)⁻¹ and F₁′ = 2π(Im B)⁻¹e — the
+first variation of the N¹ term is the BN shift, with the constant e computed from KO spectral data. This is the literal form of the
+§4.5 check, done on refined partition functions rather than on the mean.
