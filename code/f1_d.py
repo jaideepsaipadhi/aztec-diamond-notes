@@ -2,7 +2,7 @@
 import sys, subprocess, numpy as np
 import f1_exact as FX
 from spatial_avg import bfs_tree, coeffs_for, face_graph
-def run(n, sizes=(12,24,48)):
+def run(n, sizes=(24,)):
     idx,E,F,steps,adj=face_graph(n); root,parent,order=bfs_tree(adj); sset=set(order)
     wins={}
     for key,(x0,x1,y0,y1) in FX.BOX.items():

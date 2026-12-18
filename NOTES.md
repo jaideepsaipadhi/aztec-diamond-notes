@@ -1944,3 +1944,14 @@ first variation of the N¹ term is the BN shift, with the constant e computed fr
   equilibrium measure; their Fig. 5 shows R̂ with periods (2, τ), i.e. B̂ = B/2 — the scale we measured (q = 2/Im B, two weight sets).
   They list GFF and "possibly a discrete component as in [BN]" as future work. The regular lozenge hexagon is not an AZ domain for the
   triangle Newton polygon, which is why the Aztec-style ansatz failed: e₀ for the hexagon needs the τ-function on R̂, not on Σ.
+
+## 12.1 Hexagon unit-step law (hexw2, 9x9 windows, base 54^3, exact pmfs)
+e(54,54,54) = -0.1486. Unit steps per residue (first, second, third step of each side):
+  a: +0.1101, +0.2294, +0.1605   (sum +0.5000)
+  b: +0.1867, +0.0892, +0.2241   (sum +0.5000)
+  c: -0.1570, -0.1818, -0.1612   (sum -0.5000)
+Each side's three steps sum to exactly a half-period (to 1e-4), confirming §11 step by step. The individual steps are NOT constant,
+so the shift is not linear in side length within a period; it moves by residue-dependent amounts, as in the Aztec one-step law.
+Attempt to identify steps as halved Abel differences (L_j - L_i)/2 (+h/2) of the 9 boundary points: every step has a match at 1e-3,
+but with 144 candidates per step that is chance level. Suggestive: side a's three best matches close a cycle on points {6,4,0}
+and side c's on {1,4,7}; side b's do not. Not claimed.
