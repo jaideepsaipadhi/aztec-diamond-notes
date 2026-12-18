@@ -1995,3 +1995,17 @@ Curiosity, not claimed: the first a-step is +0.1101 / +0.1099 on two unrelated w
   best rms 0.025–0.044 across both weight sets for every side. Dead.
 * Weight-independence of the first a-step (+0.1101 / +0.1099 on hexw2 / hexw): third weight set hexw3 (Im B = 0.8411) gives
   +0.186 (fixed window, e 54^3 = −0.2333, satellites ~1e-3). Coincidence. Dead.
+
+## 12.6 Bobenko–Bobenko (arXiv 2407.19462 §7) and the widest two-point test
+* BB §7.2: on the hexagon the weights come from Σ but everything lives on the double cover R̂; each train-track label α lifts to
+  α^−, α^+ = π(α^−) (π the deck involution), with cyclic order α^− < β^− < γ^− < α^+ < β^+ < γ^+ on the real oval — i.e. the two
+  ends of a lozenge track on OPPOSITE sides of the hexagon sit on opposite lifts. In the unramified case π is translation by the
+  2-torsion point η of the elliptic curve R̂.
+* Derivation of the half-period law (§11) from this: one full period of a side adds three tracks, labels r = 0,1,2 of one family.
+  Each new track contributes A(α_r^+) − A(α_r^−) = η to the boundary divisor, so the period contributes 3η = η = ½ (mod periods),
+  the same for every side and every weight set, as measured. Individual steps are η plus corner terms (corners move when a side
+  grows) that cancel over a period; this is why per-step values are not a function of the step's own label.
+* Widest two-point class (any two families incl. equal, any permutations, sign, per-step sheet h_r; 612 rules/side), fit on hexw2,
+  tested blind on hexw: a: 12 rules fit (<0.003), none transfer (<0.005); b: 2 fit, both transfer (0.0003; one rule up to symmetry);
+  c: 14 fit, none transfer (hexw c satellites ≥2.5e-5, less reliable). The a- and c-steps are not two-point half-Abel differences:
+  the corner terms involve more points. Not fit further — that would need more data per side than six exact runs give.
