@@ -1989,3 +1989,9 @@ So moving the window by one lattice site inside the bubble does not change e at 
 Label-space test with fixed windows: side b's rule still transfers blind (0.0004); side a's does not (best transfer 0.08), with
 satellites ≥1e-4 on both sets. The rule class "own-residue cycling half-Abel difference" is falsified for side a.
 Curiosity, not claimed: the first a-step is +0.1101 / +0.1099 on two unrelated weight sets.
+
+## 12.5 Two more hypotheses killed
+* Single-family rule (each step on a side = ±½ L of one zig-zag of a single family, the one "parallel" to the side, plus a constant):
+  best rms 0.025–0.044 across both weight sets for every side. Dead.
+* Weight-independence of the first a-step (+0.1101 / +0.1099 on hexw2 / hexw): third weight set hexw3 (Im B = 0.8411) gives
+  +0.186 (fixed window, e 54^3 = −0.2333, satellites ~1e-3). Coincidence. Dead.
