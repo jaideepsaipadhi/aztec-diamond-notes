@@ -1979,3 +1979,13 @@ themselves are uncertain at the ~0.05 level. Either way, fitting Abel pairings i
   depend on b. The side-b success is the one side whose steps move only X0, and may be partly luck.
 * Next: redo the unit steps with the window fixed relative to one corner (as in the Aztec aligned runs, §10.6), so a step changes
   only the boundary. Then the label-space test is clean.
+
+## 12.4 Window pinned at (51,51): the drift was NOT the confound (retracts the §12.3 diagnosis)
+Fixed-window steps (hexdist9f.py, f_*.log) agree with the moving-window steps to 1e-4 on both weight sets:
+  hexw2  a +0.1101 +0.2294 | b +0.1868 +0.0891 | c −0.1569 −0.1818
+  hexw   a +0.1099 +0.2023 | b +0.2020 +0.1230 | c −0.0714 −0.1744
+So moving the window by one lattice site inside the bubble does not change e at this accuracy, and the b-dependence of the c-steps
+(§12.3) is real: a step on one side depends on the residues of the other sides (the corner positions), not only its own.
+Label-space test with fixed windows: side b's rule still transfers blind (0.0004); side a's does not (best transfer 0.08), with
+satellites ≥1e-4 on both sets. The rule class "own-residue cycling half-Abel difference" is falsified for side a.
+Curiosity, not claimed: the first a-step is +0.1101 / +0.1099 on two unrelated weight sets.
