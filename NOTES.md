@@ -1900,3 +1900,7 @@ Not a written proof; a referee would ask for the convention bookkeeping of steps
   **e_B − e_A = 0.50030**. The withdrawn "involution" reading is replaced by: per period of any side the shift moves by a half-period,
   e(a,b,c) = e_0 + ½·(a+b+c)/3 (mod 1), with scale −1/B̂. The predicted small satellites (8.7e-6 and 2.5e-7 of P(0)) are below
   the shrinking measured values, as they should be.
+* **Second weight set (hexw, σ = 0.8, seed 5), blind with the same rule.** Im B = 0.52317 → q = 2/Im B = 3.8228.
+  9×9 window, N = 54 and 57: state A P(−1), P(0), P(+1) = 4.7e-6, 0.99999, 8.1e-6; state B 0.4316, 0.5684, 1e-7.
+  With q fixed: e_A = 0.01199 (both small satellites then predicted at 4.6e-6 and 8e-6 — matching), e_B = −0.48854.
+  **e_B − e_A = −0.50053 ≡ ½ (mod 1).** Two weight sets, very different e and q, same half-period step.
