@@ -1720,3 +1720,9 @@ not depend on any of this.
   rms 0.036. The residual does NOT decay with n (0.040 / 0.030 / 0.036 over thirds of the range).
   Conclusion: the discrete-Gaussian centre explains ~60% of the O(1) oscillation of the facet mean, with roughly the
   right phase and scale; a persistent ~0.035 oscillation (×4 raw height units) remains.
+* The ~0.035 residual was a window artefact: centre = round(0.31 n) jitters with frequency 0.72 ≡ 0.28 per 12 steps,
+  exactly the residual's spectral peak. With exactly scaling windows (f1_d.py: centres (n/3, n/4), (-n/3,-n/4)):
+  smooth part only rms 0.079; + p̃ with theory Δ: 0.024 at e0=(0.925,0.175); free Δ=(0.0466,0.0402) and scale
+  factor 0.895: rms 0.0067 (thirds: 0.004/0.004/0.010). So the discrete-Gaussian centre implied by (100) accounts for
+  ~99% of the O(1) oscillation of the uncentred facet mean. Open: Δ_y differs from −2v6 = 0.0461 (samples gave 0.0443),
+  scale 10% low, e0 vs sample fit e(96)=(0.904,0.067).
