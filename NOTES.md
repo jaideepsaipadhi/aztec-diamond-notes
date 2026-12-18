@@ -1815,3 +1815,18 @@ No parameters fitted. Class 6 (n=102): predicted e + V = (0.4192, 0.8026) vs mea
   either velocity sign: misfit stays 0.0550. Allowing the alignment translation to depend on n mod 4
   (independent shifts in [−4,4]² for n≡1 and n≡3, 6561 combinations; odd_T2.py): best 0.05495, i.e. X is not in the
   group of translation (Fock) terms at all. Odd sizes carry a genuinely non-translational O(1) shift term.
+
+### 10.6 One-step law for every size; the odd-size "anomaly" retracted
+Theory: Boutillier–de Tilière Thm 16 (arXiv 2405.20284) reduces A_n to A_{n−1} removing one train-track pair, with the
+discrete Abel map base moving by β_1 − δ_1; their K^{-1} theta argument is p = Σ_{j≤n}(δ_j − β_j) − t − d(0). So at a
+FIXED corner the shift should move by one angle difference per size: e(n+1) − e(n) = u(one q-type point) − u(one p-type point),
+cycling with period ℓ = 3 and k = 2.
+Test (run_al.sh, step_theory2.py): exact facet means for BN-aligned (corner-fixed) weights, every size n = 96..107 (+12j, 31
+sizes each). Phases: e(n+6) − e(n) = (0.0235, 0.0233) for ALL twelve residues, odd included. One-step rule
+  e(n+1) − e(n) = u(q∞,σ(n mod 3)) − u(p0,(n mod 2)),  q∞ order (tentacles 4,6,5) for n ≡ 0,1,2 mod 3, p0 = (2,3) for n even/odd,
+fits all 11 single steps to rms 0.0022 (max 0.0047); next distinct hypothesis 0.0107 (≈ 200 tested). Six steps sum to BN's V.
+e(96) aligned = (0.3938, 0.7773), consistent with the fit-free prediction (0.3961, 0.7795) of §10.4.
+**Retraction:** the odd-size term X of §10.5 is an artefact of converting centred → aligned phases with the Fock face map for
+translations of odd parity (colour-swapping translations, ex = (n−1,−1) with n odd), where that map does not apply.
+Corner-fixed diamonds of odd size obey BN's velocity and the one-step law exactly like even ones.
+Open: the block-structure formula for the q∞,i labels (no simple product of α,β,γ matched; order fixed empirically).
