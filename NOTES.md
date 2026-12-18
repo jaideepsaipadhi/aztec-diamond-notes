@@ -1904,3 +1904,9 @@ Not a written proof; a referee would ask for the convention bookkeeping of steps
   9×9 window, N = 54 and 57: state A P(−1), P(0), P(+1) = 4.7e-6, 0.99999, 8.1e-6; state B 0.4316, 0.5684, 1e-7.
   With q fixed: e_A = 0.01199 (both small satellites then predicted at 4.6e-6 and 8e-6 — matching), e_B = −0.48854.
   **e_B − e_A = −0.50053 ≡ ½ (mod 1).** Two weight sets, very different e and q, same half-period step.
+* **e₀ from spectral data: first attempt, no match.** hex_abs.py computes, for each weight set, the tentacle Abel images L, the KO
+  divisor of w_00 (one point on the oval) and its absolute Re u from the diagonal tentacle with largest |zw| (cross-checked against L
+  to 1e-4). Ansatz (Aztec-style, halved for the double cover): ê_A = s·(Δ − u(D) + u(X) − u(Y))/2 + h/2, Δ ∈ {0,½}, s = ±1,
+  h ∈ {0,1}, X, Y any tentacles (728 hypotheses), required to hit both sets' e_A (−0.14862, 0.01199): best max error 0.0099,
+  i.e. chance level. The halving û = u/2 (mod ½) and the hexagon's six angle families α±, β±, γ± on R̂ (Bobenko–Bobenko §7)
+  are probably where the ansatz is wrong; a hexagon inverse-Kasteleyn formula with an explicit theta argument would settle it.
