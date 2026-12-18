@@ -1751,3 +1751,16 @@ not depend on any of this.
   0.118 / 0.093; free Δ (0.04627,0.04616) / (0.04626,0.04615). Phases: c6 (0.417,0.805) vs sample-fit (0.404,0.776).
   => Inside the facets, E[facet height] = smooth(n) + mean_DG(e_n; −B⁻¹) exactly to ~1.5% of the oscillation amplitude,
   with no free shape parameter: the heuristic (100) at second order is confirmed for the uncentred mean.
+
+### 10.1 Translation terms resolved with exact means (resolves §9.6)
+Exact facet means (f1_T.py: class 0, BN-aligned weights translated by the five BN steps, n=96..696, 51 sizes each;
+f1_Tfit.py phases with theory Δ, rms 0.002–0.003 per fit). Measured T = e0(shifted) − e0(aligned), window order (f1,f2):
+(1,0) (0.2913,0.6292); (2,0) (0.6300,0.2909); (0,1) (0.5589,0.3879); (1,1) (0.8489,0.0161); (2,1) (0.1895,0.6793).
+The sample-based values of §9.6 were off by ~(0.11–0.13, 0.03–0.04) in exactly the three "failing" cases: the common
+offset c* was a fitting systematic of the multimodal sample fits, plus a component swap (bn23_shiftfit used perm (1,0)).
+(0,1) equals the KO divisor difference S(w01)−S(w00) = (0.5588,0.3886) to 1e-3. Additivity: T(1,1)=T(1,0)+T(0,1),
+T(2,1)=T(2,0)+T(0,1) to 1e-3.
+**BB23 §5.4 Fock face discrete Abel map, as implemented in bn23_fock.py, fits all five: rms 0.0006, max 0.0014**
+(f1_Tfock.py; sign −1, translation sign −1, base face in the orbit of (0,6) — 12 equivalent faces of 576 hypotheses;
+next-best distinct hypothesis rms 0.025). So t moves under weight translations exactly by the discrete Abel map of
+BN's base face, with BB23's train-track rules: the angle-label question of §9.5–9.6 is settled numerically.
