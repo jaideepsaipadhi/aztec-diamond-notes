@@ -1830,3 +1830,9 @@ e(96) aligned = (0.3938, 0.7773), consistent with the fit-free prediction (0.396
 translations of odd parity (colour-swapping translations, ex = (n−1,−1) with n odd), where that map does not apply.
 Corner-fixed diamonds of odd size obey BN's velocity and the one-step law exactly like even ones.
 Open: the block-structure formula for the q∞,i labels (no simple product of α,β,γ matched; order fixed empirically).
+* **q∞ labels derived (zig-zag monodromies).** The four strand types of bn_K's lattice — (γ,α), (α,β), (−1,γ), (β,−1) —
+  have monodromies Π_jγ_{j,i}/Π_jα_{j,i} (q0,i, z=0), Π_iα_{j,i}/Π_iβ_{j,i} (p∞,j), Π_iγ_{j,i} (p0,j) and
+  Π_jβ_{j,i} (q∞,i: w = 1/Π_jβ_{j,i} at z = ∞, converging to 1e-7 as z→∞; the earlier 1e-6 scan missed it at z = 1e6).
+  So q∞,i for i = 0,1,2 are tentacles 4, 6, 5 — exactly the order found empirically in the one-step law. In BN labels:
+      e(n+1) − e(n) = u(q∞,1+(n mod ℓ)) − u(p0,1+(n mod k)),
+  with the absolute offset of §10.4. Every ingredient is now fixed by the weights; nothing is fitted.
