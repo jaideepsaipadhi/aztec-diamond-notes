@@ -1890,3 +1890,13 @@ Not a written proof; a referee would ask for the convention bookkeeping of steps
   P(+1)/P(0) ≈ 0.5, against 0.07 measured. The data instead fit an affine involution e ↦ c − e per side-period (c ≈ 0.12).
   A natural source: the covering involution π of the double cover R̂ acts as −1 on the anti-invariant part of Jac(R̂).
   Open: compute R̂'s period matrix and the predicted c; get a clean deconvolution of the local and discrete parts.
+* **Cleaner windows (hexdist6/9.py: 6×6 and 9×9 blocks, 108- and 243-point DFTs).** The large satellite is window-independent
+  (state A: P(−1)/P(0) = 1.92e-3 → 1.81e-3; state B: P(+1)/P(0) = 0.0698 → 0.0696), while the small one keeps shrinking
+  (2e-3 → 1.5e-4 → 2e-5): it was local-fluctuation contamination, so the three-cluster q estimates above are biased and are withdrawn.
+* **Spectral curve** of the lozenge model (hexcurve.py: honeycomb Kasteleyn on the 3×3 torus, w_{x,y} → b_{x,y} [1],
+  b_{x+1,y} [wh], b_{x+1,y+1} [wv]): genus 1, Im B = 0.69950. For the unramified double cover R̂ → R with X̂1 covering X1 twice,
+  the normalised period is B̂ = B/2, so the predicted discrete-Gaussian scale is q = 1/Im B̂ = 2/Im B = 2.8592.
+* **With q = 2.8592 fixed (no fit)**, the two robust satellite ratios give e_A = −0.14862, e_B = 0.35168:
+  **e_B − e_A = 0.50030**. The withdrawn "involution" reading is replaced by: per period of any side the shift moves by a half-period,
+  e(a,b,c) = e_0 + ½·(a+b+c)/3 (mod 1), with scale −1/B̂. The predicted small satellites (8.7e-6 and 2.5e-7 of P(0)) are below
+  the shrinking measured values, as they should be.
