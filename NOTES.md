@@ -1732,3 +1732,13 @@ not depend on any of this.
   Phase from the MEANS alone: class 6 e0 = (0.411, 0.792) vs centred-sample fit e(102) = (0.404, 0.776);
   class 0 (0.958, 0.153) vs e(96) = (0.904, 0.067). Scale factor fits 0.82–0.84 in both classes (sub-ranges 0.76 → 0.87,
   rising with n: plausibly finite-size). Basis scan over GL2(Z) (f1_basis.py) prefers no other basis.
+* f1big.c (self-contained C: straight-line height paths + AD descent; equals the tree version up to the
+  deterministic offset −n/2, checked n=96,108,120) → n up to 1500, classes 0 and 6 (118 + 117 sizes).
+  Free Δ = (0.04631, 0.04625) [class 0], (0.04622, 0.04614) [class 6] vs theory (0.0463, 0.0461): velocity confirmed.
+  Scale fit 0.83, NOT drifting to 1 (segments 0.862 → 0.828; 0.845 → 0.809). Scale scan: κ=1 rms 0.027, κ=0.83 0.013.
+* The κ≠1 is a second term: with κ=1 the residual (rms 0.027/0.024) is a periodic function of the SAME shift:
+  blind single-frequency scan peaks at 0.0458–0.0463 per 12 sizes (e's frequency); 3 harmonics at 0.0463 leave
+  0.0046/0.0044 vs random-frequency controls median 0.027, 1st percentile 0.012.
+  => E[facet mean] = smooth(n) + mean_DG(e_n) − e_n + g(e_n), with g periodic in e, amplitude ~0.025 lattice units
+  (~25% of the DG term). (100) at second order gives only the DG term; g is the target for F1 / lower-order terms.
+  (The trajectory e_n is nearly the diagonal line, so g is only seen along it.)
