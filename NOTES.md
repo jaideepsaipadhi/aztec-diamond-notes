@@ -1878,3 +1878,15 @@ Not a written proof; a referee would ask for the convention bookkeeping of steps
 * Tentative reading: per period of any side the discrete shift moves by a half-period (or the scale is so concentrated that the
   mean only sees a 2-torsion change). Plausible mechanism: on the double cover R̂ the relevant differential dζ3 is π-antisymmetric
   (residues ±1 on α±, β±, γ±; BB24 Table 3), which would force a 2-torsion velocity. Not yet tested against R̂'s period matrix.
+* **The discrete component is there** (hexagon/hex_cf.py: exact pmf of the 3×3-block height sum S from the characteristic
+  function det M(θ)/det M(0) in complex ball arithmetic, 54-point DFT; clusters.py). S shows a main cluster plus satellites
+  displaced by exactly 9 (= one unit of facet height on all 9 faces). Cluster masses (weights hexw2):
+    state A: P(−1)=6.4e-3, P(0)=0.9915, P(+1)=2.0e-3   → e ≈ −0.05
+    state B: P(−1)=4.4e-3, P(0)=0.929,  P(+1)=6.6e-2   → e ≈ +0.17
+  (crude two-cluster estimates; the implied q is 1.8 vs 1.3, so the e values carry maybe ±0.05).
+* **The state depends only on the parity of (a+b+c)/3**, symmetric in the three sides: A for (48,48,48), (54,54,54), (54,48,48);
+  B for (51,51,51), (57,57,57), (51,48,48), (48,51,48), (48,48,51). Each one-period step of ANY side toggles A↔B.
+* So the earlier "half-period velocity" reading is wrong: a linear flow with 2v ≡ 0 would give e_B = e_A + ½, predicting
+  P(+1)/P(0) ≈ 0.5, against 0.07 measured. The data instead fit an affine involution e ↦ c − e per side-period (c ≈ 0.12).
+  A natural source: the covering involution π of the double cover R̂ acts as −1 on the anti-invariant part of Jac(R̂).
+  Open: compute R̂'s period matrix and the predicted c; get a clean deconvolution of the local and discrete parts.
