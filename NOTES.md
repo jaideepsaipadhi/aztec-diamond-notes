@@ -1955,3 +1955,13 @@ so the shift is not linear in side length within a period; it moves by residue-d
 Attempt to identify steps as halved Abel differences (L_j - L_i)/2 (+h/2) of the 9 boundary points: every step has a match at 1e-3,
 but with 144 candidates per step that is chance level. Suggestive: side a's three best matches close a cycle on points {6,4,0}
 and side c's on {1,4,7}; side b's do not. Not claimed.
+
+## 12.2 Blind test of the fitted step rule on the second weight set (hexw) — failed / inconclusive
+Constrained rule family (each side's step r = ±(L_F(r) − L_G(r))/2, two boundary families indexed cyclically): 432 rules per side.
+Best rules on hexw2 (rms 0.0012/0.0020/0.0018) all use families B, C. Pre-registered (prereg_hexw.json) and run on hexw, 54^3 base:
+  a: measured +0.110, +0.202  vs predicted +0.083, +0.319
+  b: measured +0.202, +0.123  vs predicted +0.228, +0.058
+  c: measured −0.071, −0.174  vs predicted −0.174, −0.228
+Prediction fails. Caveat: on hexw the base shift is near an integer, so most satellites have mass 1e-5–1e-4, the same size as the
+local-fluctuation contamination seen in §11; only (54,56,54), (56,54,54), (54,54,56) have satellites above 1e-3, so the hexw steps
+themselves are uncertain at the ~0.05 level. Either way, fitting Abel pairings is not a route: the hexw2 fits were look-elsewhere.
