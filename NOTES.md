@@ -1836,3 +1836,10 @@ Open: the block-structure formula for the q∞,i labels (no simple product of α
   So q∞,i for i = 0,1,2 are tentacles 4, 6, 5 — exactly the order found empirically in the one-step law. In BN labels:
       e(n+1) − e(n) = u(q∞,1+(n mod ℓ)) − u(p0,1+(n mod k)),
   with the absolute offset of §10.4. Every ingredient is now fixed by the weights; nothing is fitted.
+
+### 10.7 Blind test on a second genus-2 model: PASSED
+Fresh BN-generic weights (g2b_setup.py, seed 2026, draw 1; Im B = [[0.7072,0.1825],[0.1825,0.6427]]). Prediction written
+first (g2b_theory.py: labels from zig-zag monodromies, absolute u(D_w00) from p∞,1, Fay Riemann constants, one-step law),
+then exact facet means for BN-aligned weights at all sizes 96..107 (+12j, 31 sizes each; facet windows ±(n/3, n/6)
+located by exact-integer-slope test; run_g2b.sh, g2b_fit.py). Component order and sign as in the first model.
+**All 12 sizes, odd and even: max |measured − predicted| = 0.0015, rms 0.0006.** No parameter fitted.
