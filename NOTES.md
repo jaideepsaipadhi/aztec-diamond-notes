@@ -1726,3 +1726,9 @@ not depend on any of this.
   factor 0.895: rms 0.0067 (thirds: 0.004/0.004/0.010). So the discrete-Gaussian centre implied by (100) accounts for
   ~99% of the O(1) oscillation of the uncentred facet mean. Open: Δ_y differs from −2v6 = 0.0461 (samples gave 0.0443),
   scale 10% low, e0 vs sample fit e(96)=(0.904,0.067).
+* Longer range (f1_free.py): class 0, n=96..552 (39 sizes); class 6, n=102..474 (32 sizes); window 24.
+  Free Δ: class 0 (0.0463, 0.0465), class 6 (0.0492, 0.0467) vs theory −2v6 = (0.0463, 0.0461). The earlier
+  Δ_y = 0.040 was a short-range degeneracy. Theory Δ locked: rms 0.011 (class 0), 0.008 (class 6), vs ~0.08 smooth only.
+  Phase from the MEANS alone: class 6 e0 = (0.411, 0.792) vs centred-sample fit e(102) = (0.404, 0.776);
+  class 0 (0.958, 0.153) vs e(96) = (0.904, 0.067). Scale factor fits 0.82–0.84 in both classes (sub-ranges 0.76 → 0.87,
+  rising with n: plausibly finite-size). Basis scan over GL2(Z) (f1_basis.py) prefers no other basis.
