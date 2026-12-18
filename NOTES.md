@@ -1811,3 +1811,7 @@ No parameters fitted. Class 6 (n=102): predicted e + V = (0.4192, 0.8026) vs mea
   every corner choice (best rms 0.16; odd_test.py).
 * X is not a single tentacle difference, half-difference, or KO divisor difference (best of 890 candidates 0.021; odd_X.py).
 * Fixed the range bug in f1_big_fit.pt (phase reduced mod 1); the §10 numbers are unchanged.
+* Colour-swapped reading (odd_T.py): reversing the train-track orientation / sign of the Fock map, any base face,
+  either velocity sign: misfit stays 0.0550. Allowing the alignment translation to depend on n mod 4
+  (independent shifts in [−4,4]² for n≡1 and n≡3, 6561 combinations; odd_T2.py): best 0.05495, i.e. X is not in the
+  group of translation (Fock) terms at all. Odd sizes carry a genuinely non-translational O(1) shift term.
