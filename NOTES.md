@@ -1764,3 +1764,13 @@ T(2,1)=T(2,0)+T(0,1) to 1e-3.
 (f1_Tfock.py; sign −1, translation sign −1, base face in the orbit of (0,6) — 12 equivalent faces of 576 hypotheses;
 next-best distinct hypothesis rms 0.025). So t moves under weight translations exactly by the discrete Abel map of
 BN's base face, with BB23's train-track rules: the angle-label question of §9.5–9.6 is settled numerically.
+
+### 10.2 All twelve size classes (exact means, centred weights; run12.sh, f1_classes.py)
+Phases e_c(96+r), r=0..11, each from 31 sizes. Using the §10.1 rule to undo the alignment translation
+ex = (n−1, −1) (centred = BN-aligned diamond translated by −τ_n), the inferred aligned phases satisfy, for EVEN n,
+e_a(n+6) − e_a(n) = (0.0230,0.0219), (0.0233,0.0237), (0.0228,0.0223) for r = 0,2,4, vs −v6 = (0.0231,0.0231),
+and e_a(96) = (0.3943,0.7786) reproduces the directly measured aligned phase (0.3945,0.7796).
+So for every even size the shift is BN's velocity plus the discrete-Abel translation of the alignment, including sizes
+that are not multiples of kℓ = 6 (residues 2 and 4 mod 6), each residue mod 6 carrying its own constant.
+ODD sizes fail: e_a(n+6) − e_a(n) = −v6 ± X with X ≈ (−0.05, −0.25), sign alternating (r = 1,5 vs 3);
+no choice of base face/sign removes it (best rms 0.055). Odd sizes swap the corner colour and lie outside BN's setup.
