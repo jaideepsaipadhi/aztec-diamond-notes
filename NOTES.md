@@ -1714,3 +1714,9 @@ not depend on any of this.
   line only rms 0.0625; theory Δ=(0.0463,0.0461), best e0=(0.025,0.95): rms 0.039; free Δ: rms 0.037 at an
   unrelated (e0,Δ). Sample-fit e(96) = (0.904,0.067). The phase is not identified by the means: NOT confirmed.
   An O(1) oscillation of ~0.04 in the facet mean remains unexplained by the discrete-Gaussian centre alone.
+* C version (f1ad.c + f1_c.py): exact facet means for n = 96..480 step 12 (33 sizes), windows 12/24/48.
+  Smooth part (quadratic in n) only: rms 0.090. Adding p̃(e0+jΔ) with theory Δ: rms 0.041, phase e0 ≈ (0.95, 0.15)
+  stable across window sizes (sample-fit e(96) = (0.904, 0.067)). Free Δ = (0.047, 0.039), free scale factor 0.95:
+  rms 0.036. The residual does NOT decay with n (0.040 / 0.030 / 0.036 over thirds of the range).
+  Conclusion: the discrete-Gaussian centre explains ~60% of the O(1) oscillation of the facet mean, with roughly the
+  right phase and scale; a persistent ~0.035 oscillation (×4 raw height units) remains.
