@@ -1800,3 +1800,14 @@ Three missing conventions, each fixed independently of the genus-2 data:
    base p∞,1; BN's Δ = −K (consistent with genus 1, where K ≡ Δ ≡ ½).
 **Result (abs_final.py):** e(96) = N V + Δ − u(D_w00) + u(q0,1) − u(p0,k) = (0.3961, 0.7795) vs measured (0.3945, 0.7796).
 No parameters fitted. Class 6 (n=102): predicted e + V = (0.4192, 0.8026) vs measured (0.4173, 0.8006).
+
+### 10.5 Odd sizes (attack; still open, sharper)
+* Odd classes fit the velocity as well as even ones (phase-fit rms 0.002–0.004, same +Δ).
+* The anomaly is a dependence on n mod 4: after the §10.1 Fock correction, e_a(n+6) − e_a(n) = −v6 + X for n ≡ 1 (mod 4)
+  and −v6 − X for n ≡ 3, X = (0.051, 0.247) (residues 1 and 5 agree to 1e-3).
+* Not a translation-convention issue: shifting the odd-size translation ex by any (α,β) ∈ [−3,3]² leaves the misfit at
+  exactly 0.055 (odd_shift.py). Even sizes with α=β=0: 0.0006.
+* Vertex form e = (n/6)V + C_colour ∓ u(D_corner) with absolute KO divisors of all 12 vertices (abs_allv.py) fails for
+  every corner choice (best rms 0.16; odd_test.py).
+* X is not a single tentacle difference, half-difference, or KO divisor difference (best of 890 candidates 0.021; odd_X.py).
+* Fixed the range bug in f1_big_fit.pt (phase reduced mod 1); the §10 numbers are unchanged.

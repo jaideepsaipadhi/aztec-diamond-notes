@@ -3,7 +3,7 @@ from scipy.optimize import minimize
 from bn23_fit import Q
 PTS=np.array(list(itertools.product(range(-6,7),repeat=2)))
 def pt(e,k):
-    d=PTS-e; w=np.exp(-np.pi*k*np.einsum('ij,jk,ik->i',d,Q,d)); w/=w.sum(); return (w[:,None]*PTS).sum(0)-e
+    e=np.asarray(e)%1; d=PTS-e; w=np.exp(-np.pi*k*np.einsum('ij,jk,ik->i',d,Q,d)); w/=w.sum(); return (w[:,None]*PTS).sum(0)-e
 Dth=np.array([0.0463,0.0461])
 def fit(D, lock=True):
     ns=D[:,0]; X=D[:,1:]; j=(ns-ns[0])/12
