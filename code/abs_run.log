@@ -1,0 +1,10 @@
+white 0 [(np.complex128(-0.4395+0j), np.complex128(-0.4779+0j)), (np.complex128(0.5277+0j), np.complex128(-4.3922+0j))]
+white 1 [(np.complex128(-1.2421+0j), np.complex128(-0.1399+0j)), (np.complex128(0.3573+0j), np.complex128(-1.3315+0j))]
+7 0 0 Re u [0.11864 0.62778] paths 2 spread 3.7e-04
+no path 7 0 1
+7 1 0 Re u [0.65654 0.67275] paths 3 spread 3.0e-07
+no path 7 1 1
+8 0 0 Re u [0.01133 0.32755] paths 3 spread 1.1e-07
+8 0 1 Re u [0.96061 0.9089 ] paths 3 spread 3.4e-07
+8 1 0 Re u [0.55021 0.37217] paths 1 spread 0.0e+00
+8 1 1 Re u [0.98057 0.25209] paths 3 spread 2.6e-07

@@ -1774,3 +1774,14 @@ So for every even size the shift is BN's velocity plus the discrete-Abel transla
 that are not multiples of kℓ = 6 (residues 2 and 4 mod 6), each residue mod 6 carrying its own constant.
 ODD sizes fail: e_a(n+6) − e_a(n) = −v6 ± X with X ≈ (−0.05, −0.25), sign alternating (r = 1,5 vs 3);
 no choice of base face/sign removes it (best rms 0.055). Odd sizes swap the corner colour and lie outside BN's setup.
+
+### 10.3 Absolute t from spectral data (attempt; not matched)
+abs_curve.py / abs_curve_setup.py / abs_abel.py / abs_run.py / abs_t.py. Absolute Re u(P) from a tentacle point at
+infinity, by integrating the normalised forms along w-plane paths with z continued by Newton (paths agree to 1e-7).
+Validation: u(D_w01) − u(D_w00) = (0.5588, 0.3878) (KO difference / measured T(0,1) ✓); tentacle difference
+u(p8) − u(p7) = −L(e8 − e7) to 1e-3 ✓; V_th = u(2Σq0 − 3Σp0) = (0.02313, 0.02307) = measured per-6 velocity ✓.
+Prediction e(96) = 16 V + Δ − u(D_w00) + u(q0,1) − u(p0,k) (base p∞,1), scanned over label choices
+(p∞,1 ∈ 2, q0,1 ∈ 3, p0,k ∈ 2), Re Δ ∈ {0,½}², height sign, facet order (384 hypotheses; ×6 alignment steps = 2304):
+best max error 0.017 vs measured (0.3945, 0.7796) — not significant, no hypothesis at the 0.002 precision of the data.
+Unresolved: BN's labelling of q0,1 / p0,k / p∞,1 on the tentacles, Re Δ for this basis, which index of bn_K is the
+white vertex, and the exact BN alignment of the "aligned" weights. Relative statements (§10, 10.1, 10.2) do not depend on these.
