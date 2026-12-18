@@ -1921,3 +1921,7 @@ to 1.001). Comparison with the discrete Gaussian with theory scale Q = (Im B)⁻
 So in (100)'s language: log Z_{N,m} − log Z_{N,0} = ½ mᵀF₂″m + F₁′·m with F₂″ = −2π(Im B)⁻¹ and F₁′ = 2π(Im B)⁻¹e — the
 first variation of the N¹ term is the BN shift, with the constant e computed from KO spectral data. This is the literal form of the
 §4.5 check, done on refined partition functions rather than on the mean.
+* **Unit (non-period) side steps** (du_*.log, 3×3 window, hexw2): (49,48,48) and (48,49,48) stay in state A (P(+1) ≈ 2e-3);
+  (50,48,48) A-like (5e-3); (48,48,50) is a third state (P(−1) = 0.44). So the half-period law holds per full period only;
+  single unit steps move e by side- and residue-dependent amounts (as in the Aztec one-step law, where single steps are
+  differences of angles from two different families). This rules out "each new track adds the covering half-period η".
