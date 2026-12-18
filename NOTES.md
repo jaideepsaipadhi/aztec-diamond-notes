@@ -1694,3 +1694,16 @@ slip in how the sampler translation maps to BN's (a, b), whether BN's (18)
 labels move under a-steps as well as b-steps, or measurement systematics in
 the multi-modal fits (the two noisy cases). The velocity result (§9.5) does
 not depend on any of this.
+
+## 10. Nicoletti's §4.5 suggestion: shift vs the expansion (100)
+
+* Reduction: expanding (100) to second order in δ gives a discrete Gaussian whose scale is F2'' and whose
+  constant shift is −F1'(0)/F2''(0). Theorem 1.2 covers only centred moments, so the non-circular content
+  of (100) is the UNcentred mean: the Gaussian centre in raw height units should be smooth (linear) in n,
+  i.e. E[x_n] − p̃(e_n) linear in n, with p̃(e) = E_DG(e)[m] − e.
+* Symmetric 2×2 (f1_sym22_mean.py, exact Kasteleyn): E[h] at the centre is pinned by the 180° symmetry
+  (equals ±n to 1e-10 for both alignments), so this model cannot test F1.
+* Genus-2 BN model, 3000 samples × n = 90..113 (f1_mean_test.py, f1_scan.py), shared slope + intercept per n mod 6:
+  raw means χ² 31210; minus p̃ (prediction) 8499; wrong-sign controls 40.8k–83k (dof 34).
+  The prediction removes about half the oscillation amplitude (rms 0.12 → 0.063) with the right sign only, but residuals stay
+  ~10σ. Not a confirmation; suspected cause: local gas offsets of the averaging window that drift with n.
