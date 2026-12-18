@@ -2009,3 +2009,11 @@ Curiosity, not claimed: the first a-step is +0.1101 / +0.1099 on two unrelated w
   tested blind on hexw: a: 12 rules fit (<0.003), none transfer (<0.005); b: 2 fit, both transfer (0.0003; one rule up to symmetry);
   c: 14 fit, none transfer (hexw c satellites ≥2.5e-5, less reliable). The a- and c-steps are not two-point half-Abel differences:
   the corner terms involve more points. Not fit further — that would need more data per side than six exact runs give.
+
+## 12.7 The naive double-cover boundary divisor is too coarse (constraint, not a result)
+If the BBG boundary divisor carried over to R̂ with each lozenge track t contributing A(α_t^+) − A(α_t^−) and nothing else, then
+because π is translation by η the divisor would be (#tracks)·η = (a+b+c)·η: every unit step would be exactly ½. Measured unit steps
+are 0.09–0.23, summing to ½ per period. So on the hexagon something beyond the track endpoints enters the shift — the corner
+contributions (or an S_w / base-point term that moves with the corners). With the window fixed relative to the origin corner and new
+tracks added away from it, the discrete Abel image of the window does not change, so it is not d(w) either. This rules out the
+direct transplant of BBG to R̂; the hexagon needs its own τ-function computation.
