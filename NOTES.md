@@ -1742,3 +1742,12 @@ not depend on any of this.
   => E[facet mean] = smooth(n) + mean_DG(e_n) − e_n + g(e_n), with g periodic in e, amplitude ~0.025 lattice units
   (~25% of the DG term). (100) at second order gives only the DG term; g is the target for F1 / lower-order terms.
   (The trajectory e_n is nearly the diagonal line, so g is only seen along it.)
+* RETRACTION of g(e): the (n/3,n/4) windows were not inside the facets. Scan at n=600 (scan600.txt) of |∇E[h]|:
+  facets show a constant gradient (integer slope per fundamental domain, as BN say), plateau around ±(n/4,n/4);
+  the earlier windows sat at the facet edge. Fitting a free 2x2 response matrix K there gave K ≈ [[0.96,-0.12],[0.08,0.61]]
+  — the harmonic functions f_i at the window, as BN's decomposition h ≈ GFF + Σ Z_i f_i predicts.
+* Windows at ±(n/4, n/4) (runbig2.sh; big2_c0/c6, n to 1500): K = [[1.009,-0.012],[0.031,0.970]] (c0),
+  [[0.990,-0.020],[0.005,0.993]] (c6); scale 0.995 / 0.997; theory Δ locked rms 0.0022 / 0.0015 vs smooth-only
+  0.118 / 0.093; free Δ (0.04627,0.04616) / (0.04626,0.04615). Phases: c6 (0.417,0.805) vs sample-fit (0.404,0.776).
+  => Inside the facets, E[facet height] = smooth(n) + mean_DG(e_n; −B⁻¹) exactly to ~1.5% of the oscillation amplitude,
+  with no free shape parameter: the heuristic (100) at second order is confirmed for the uncentred mean.

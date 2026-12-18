@@ -16,6 +16,7 @@ int main(int argc,char**argv){
   double A[2]={0,0}; long cnt[2];
   for(int d=0;d<D;d++){
     int cx=(d==0? n/3 : -(n/3)), cy=(d==0? n/4 : -(n/4));
+    if(argc>=7){ cx=atoi(argv[3+2*d]); cy=atoi(argv[4+2*d]); }
     int X0=cx-L/2,X1=X0+L-1,Y0=cy-L/2,Y1=Y0+L-1; cnt[d]=(long)L*L;
     // vertical path along column 0 from row -n up to row y: up-step from (0,y') crosses H(0,y'+1)
     for(int yp=-n; yp<Y1; yp++){ long c=0; for(int fy=Y0;fy<=Y1;fy++) if(fy>yp) c+=L;
