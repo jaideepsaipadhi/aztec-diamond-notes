@@ -1707,3 +1707,10 @@ not depend on any of this.
   raw means χ² 31210; minus p̃ (prediction) 8499; wrong-sign controls 40.8k–83k (dof 34).
   The prediction removes about half the oscillation amplitude (rms 0.12 → 0.063) with the right sign only, but residuals stay
   ~10σ. Not a confirmation; suspected cause: local gas offsets of the averaging window that drift with n.
+* Exact means (f1_ad.py): forward-mode derivative of log Z through the urban-renewal descent (all-positive, stable;
+  sparse-LU Kasteleyn loses digits by n=40). Validated against dense Kasteleyn (n=24) and the 3000-sample means (n=90).
+  With exact means the n=90..113 residual is unchanged (rms 0.062): it is not sampling noise.
+* One alignment class n = 96+12j, j=0..12 (f1_ad12.py, 12x12 window moving with the facet), line + p̃(e0+jΔ):
+  line only rms 0.0625; theory Δ=(0.0463,0.0461), best e0=(0.025,0.95): rms 0.039; free Δ: rms 0.037 at an
+  unrelated (e0,Δ). Sample-fit e(96) = (0.904,0.067). The phase is not identified by the means: NOT confirmed.
+  An O(1) oscillation of ~0.04 in the facet mean remains unexplained by the discrete-Gaussian centre alone.
