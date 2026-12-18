@@ -1965,3 +1965,17 @@ Best rules on hexw2 (rms 0.0012/0.0020/0.0018) all use families B, C. Pre-regist
 Prediction fails. Caveat: on hexw the base shift is near an integer, so most satellites have mass 1e-5–1e-4, the same size as the
 local-fluctuation contamination seen in §11; only (54,56,54), (56,54,54), (54,54,56) have satellites above 1e-3, so the hexw steps
 themselves are uncertain at the ~0.05 level. Either way, fitting Abel pairings is not a route: the hexw2 fits were look-elsewhere.
+
+## 12.3 Zig-zag labels, and a confound in the hexagon step data
+* Tentacles labelled by zig-zag identity (side n=(0,-1): rows y, root 1/Π_x wh[x][y]; side n=(1,0): columns x, root
+  Π_y wh[x][y]/Π_y wv[x][y]; side n=(-1,1)/√2: diagonals x−y≡k, root Π wv). The sorted-τ order permutes differently on the two
+  weight sets, which invalidated the §12.2 transfer test. Redone in label space (labelrule.py):
+  - side b: rule (X_r − K_{r+1})/2 fit on hexw2 (rms 0.0020) predicts hexw blind to 0.0003;
+  - side a: best hexw2 rules fail on hexw (0.08 / 0.02), and the hexw a-steps are confirmed from a second base with large satellites
+    (0.1104, 0.2024 vs 0.1099, 0.2023), so this is a real failure;
+  - side c: steps on hexw depend on b (b=54: −0.071, −0.174; b=56: −0.215, −0.070).
+* Diagnosis: hexdist9 centres the window at ((b+c)//2−3, (a+c)//2−3), so a unit step also moves the window by 0 or 1 lattice step
+  depending on parity. The measured steps therefore mix the boundary law with the face-translation law (§10.1), which is why c-steps
+  depend on b. The side-b success is the one side whose steps move only X0, and may be partly luck.
+* Next: redo the unit steps with the window fixed relative to one corner (as in the Aztec aligned runs, §10.6), so a step changes
+  only the boundary. Then the label-space test is clean.
