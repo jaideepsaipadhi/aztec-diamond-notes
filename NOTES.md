@@ -1785,3 +1785,18 @@ Prediction e(96) = 16 V + Δ − u(D_w00) + u(q0,1) − u(p0,k) (base p∞,1), s
 best max error 0.017 vs measured (0.3945, 0.7796) — not significant, no hypothesis at the 0.002 precision of the data.
 Unresolved: BN's labelling of q0,1 / p0,k / p∞,1 on the tentacles, Re Δ for this basis, which index of bn_K is the
 white vertex, and the exact BN alignment of the "aligned" weights. Relative statements (§10, 10.1, 10.2) do not depend on these.
+
+### 10.4 Absolute shift, fit-free: MATCHED (supersedes the negative result of 10.3)
+Three missing conventions, each fixed independently of the genus-2 data:
+1. **Labels** from the block structure of bn_K (index 1 ↔ block 0): q0,i at z=0 has w = Π_j γ_{j,i}/Π_j α_{j,i};
+   p0,j at w=0 has |z| = Π_i γ_{j,i}; p∞,j at w=∞ has z = Π_i α_{j,i}/Π_i β_{j,i}. Genus 2: p∞,1 = tentacle 8,
+   q0,1 = tentacle 0, p0,k = tentacle 3.
+2. **Genus-1 calibration** (g1_*.py, g1b_*.py: two random BN-generic k=ℓ=2 models, exact facet means n=96..1200,
+   fitted phases 0.5495 / 0.1340, velocities match theory): with the rule in (1), D from row deletion at w00 and Δ = ½,
+   predictions 0.5503 / 0.1316 (errors 0.0008 / 0.0024). The rule picks out exactly the best hypothesis of the blind
+   64-way scan in each model, although the labels differ between the two models (lab_rule.py).
+3. **Riemann constants** in genus 2 are not half-integers: Fay's formula K_j = (1+B_jj)/2 − Σ_{l≠j} ∮_{A_l} ω_l u_j,
+   with u_j continued along A_l from the absolutely computed divisor point (riemann_const.py): Re K = (0.55314, 0.15033),
+   base p∞,1; BN's Δ = −K (consistent with genus 1, where K ≡ Δ ≡ ½).
+**Result (abs_final.py):** e(96) = N V + Δ − u(D_w00) + u(q0,1) − u(p0,k) = (0.3961, 0.7795) vs measured (0.3945, 0.7796).
+No parameters fitted. Class 6 (n=102): predicted e + V = (0.4192, 0.8026) vs measured (0.4173, 0.8006).

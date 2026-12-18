@@ -4,6 +4,8 @@ myu=lambda eps: (-L@eps)
 E=lambda *ks: sum(np.eye(10)[k] for k in ks)
 V=myu(2*E(9,0,1)-3*E(2,3)); print("V_th per N:",(V%1).round(5),"  measured per N: ±(0.02313,0.02307)")
 u8D=np.array([0.01133+0.96061,0.32755+0.9089])%1; d78=np.array([0.1073,0.3002])
+import sys
+if 'T' in sys.argv: u8D=np.array([0.3665,0.9598])
 uD={8:u8D,7:(u8D+2*d78)%1}
 emeas=np.array([0.3945,0.7796]); N=16
 rows=[]
