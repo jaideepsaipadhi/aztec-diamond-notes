@@ -1863,3 +1863,18 @@ Status: steps 1–3 are BdT/BN results read at the level of the theta argument; 
 BN only for sizes kℓN, and here it is used for every n (the BdT formula holds for every n, so nothing new is needed beyond tracking
 conventions). Step 4's angle ↔ strand matching is standard (Fock 2015; BCdT23) but its orientation/sign conventions were fixed numerically.
 Not a written proof; a referee would ask for the convention bookkeeping of steps 2 and 4 in full.
+
+## 11. Hexagon (lozenge tilings, 3-periodic weights) — first results
+* Engine (hexagon/hex_lgv.py): Lindström–Gessel–Viennot with ball arithmetic (python-flint arb, 1–6k bits), a paths
+  (0,i) → (b+c, c+i), steps H, D with weights wh[x%3][y%3], wd[x%3][y%3]; mean of any linear height functional as
+  d/dλ log det M = tr(M⁻¹M'). Validated by brute force at a=b=c=3 (5e-16) and column sums = a exactly. N=60 in ~1 s.
+* Weights hexw2 (σ=0.45, seed 3), a=b=c=60: one flat region, a central gas bubble (exact integer slopes (−1,2) per period,
+  17 grid blocks, map60.log), facet offset 0.50731. No other gas region on the grid (genus-1 curve; consistent with the
+  unramified double-cover case of Bobenko–Bobenko §7.2, one central bubble).
+* The facet mean does NOT drift: equal sides N = 36..117 step 3 (weights hexw) and single-side sweeps a = 45..69 step 3 (hexw2)
+  give exactly two values, alternating with the parity of (side/3) — offsets 0.2410 / 0.1740 (hexw2), 0.2685 / 0.8369 (hexw),
+  0.4947 / 0.5475 (hexw3, still converging). Once a side differs from the others by more than ~10 %, the window leaves the bubble
+  (non-integer slopes), so larger asymmetries are untested.
+* Tentative reading: per period of any side the discrete shift moves by a half-period (or the scale is so concentrated that the
+  mean only sees a 2-torsion change). Plausible mechanism: on the double cover R̂ the relevant differential dζ3 is π-antisymmetric
+  (residues ±1 on α±, β±, γ±; BB24 Table 3), which would force a 2-torsion velocity. Not yet tested against R̂'s period matrix.
