@@ -2049,3 +2049,13 @@ Shift-relabelling of a-steps by c (r -> r+2) fits the first a-step at c=55 (0.16
 hexw2, fixed window: e(54,54,57) − e(54,54,54) = −0.4997 (half-period, as §11). a-step at c=57: +0.1120 vs +0.1101 at c=54
 (same residue). So the a–c interaction is a function of residues to within 0.002; the 0.002 residual is the size expected of a
 smooth shape-dependent (1/N) correction. e(a,b,c) = (half-period count) + f(a mod 3, c mod 3) + g(b mod 3, c mod 3) + O(1/N).
+
+## 12.11 Full residue tables (hexw2): the b-side law is found; the a-side is not a two-point law
+Steps (fixed window, exact; third entry of each period from the exact half-period sum):
+  f (a-step) [a mod 3][c mod 3]:  c≡0: .1101 .2294 .1605 | c≡1: .1608 .1829 .1563 | c≡2: .1141 .1778 .2080
+  g (b-step) [b mod 3][c mod 3]:  c≡0: .1868 .0891 .2241 | c≡1: .1102 .1569 .2329 | c≡2: .1781 .1645 .1574
+Search: step = ±½(L_F[u·i+v·j+o] − L_G[u'·i+v'·j+o']) (+0, ½), all family pairs and all linear index forms (~26k rules), 9 entries.
+* **b-side law:** g(b,c) = ½ ( A(X_{b+c}) − A(K_{b+1}) ), rms 0.0015 over all 9 entries (next best rule 0.0059). Here X_i is the
+  column zig-zag x≡i and K_k the diagonal zig-zag x−y≡k (labels as in §12.3). At c≡0 it is the §12.3 rule, which transferred
+  blind to hexw at 3e-4. Nine numbers at 1.5e-3 from a fixed two-point rule is far beyond chance for 26k rules.
+* **a-side:** best two-point rule rms 0.0114 — no two-point law. Open.
