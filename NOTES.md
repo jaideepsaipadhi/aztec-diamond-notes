@@ -2033,3 +2033,14 @@ hexagon's centre rather than a corner; then all three sides should behave alike.
 Exact coincidence: the full pmfs of (56,54,55) and (54,55,54) agree to 2e-8 (e = 0.03813 both). Since the window pmf is
 local part × discrete Gaussian, equal pmfs means equal shift; a nontrivial relation the eventual law must satisfy.
 Shift-relabelling of a-steps by c (r -> r+2) fits the first a-step at c=55 (0.1605 vs 0.1608) but not the second. Not claimed.
+
+## 12.9 Correction to §12.8, and separability
+* The §12.8 "window-relative Abel term" explanation is inconsistent with §12.4: there the window moved by one lattice step
+  (Y0 51 -> 52 at a = 56) and e did not change (1e-4). So e at fixed window is a function of the boundary alone, and recentring the
+  window would not change the step data. The planned centre-relative rerun was not done for that reason.
+* Separability (hexw2, exact): e(a+1,b+1,c) − e = Δ_a + Δ_b to 3e-4, but the a–c and b–c mixed differences are 0.051 and −0.077.
+  So e(a,b,c) = f(a,c) + g(b,c) on the tested range, with genuine a–c and b–c interaction.
+* Track-label argument: with paths (0,i)->(b+c,c+i), the new path added when a grows is one track; its two ends carry the same label
+  on opposite lifts, so the endpoint divisor changes by η (constant ½), and the other tracks keep their labels and sides. Any formula
+  built only from boundary-track endpoints on R̂ therefore predicts constant steps of ½ — contradicted by the data. The missing term
+  depends jointly on (a, c) and (b, c) residues, i.e. on the corners (0,a)–(c,a+c) and (b,0)–(b+c,c) that bound side c.
