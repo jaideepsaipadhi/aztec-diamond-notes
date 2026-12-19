@@ -2113,3 +2113,16 @@ e(a,b,c): the pure c-dependence at a≡b≡0 (3 numbers) and e0.
   h ∈ {0, ±1/6, ±1/3, ½}, same formula on both weight sets: 1.18M hypotheses, ZERO within 6e-4 (chance expectation ~1.7).
   e0 is not built from these ingredients; it needs a term not yet computed (candidates: the Riemann constant of R̂ with the spin
   structure picked by the hexagon, or a Prym-type term of the unramified cover).
+
+## 12.16 e0 depends on the hexagon's position on the weight lattice: corner law (blind-confirmed)
+Hexagon (54,54,54) translated by one site relative to the weights (weights rolled, window kept at the same absolute place, so the local
+kernel is unchanged; the height functional shifts by a deterministic integer, absorbed by a free roll in deconv_new.py; Fourier
+residuals 1e-7–1e-8):
+  hexw2: Δx = +0.36794, Δy = +0.22402.
+Search among Σn=0 tentacle combinations is at chance level overall, but the two shortest natural hits are full-Abel (2×half) and
+mirror the step laws:  Δx = A(X_0) − A(K_1)  (err 1e-5),  Δy = A(K_0) − A(Y_0)  (err 1.4e-4).
+**Pre-registered (prereg_shift_hexw.json) and run on hexw: predicted Δx 0.40497, Δy 0.22099; measured 0.40497, 0.22075
+(errors <1e-5 and 2.4e-4).** So e0 = ε + (face Abel image of the origin corner relative to the weights), with full-Abel weights;
+the window itself does not enter (§12.15).
+The remaining constant ε (e0 at the reference placement) is still not a combination of tentacle images and u(D_w00):
+n ∈ {−2..2}^9, |n|_1 ≤ 6, c_u ∈ {0,±½,±1}, h ∈ {0,±1/6,±1/3,½}: 3.46M hypotheses, zero within 2.5e-4 on both sets (chance ~0.9).
