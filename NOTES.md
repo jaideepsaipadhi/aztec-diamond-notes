@@ -2344,3 +2344,9 @@ involves the z_max branch point, which appears in neither the poles nor the zero
 between the parametrix's theta argument and the DG shift (the z-plane base point/normalisation), and in the generic case that
 identification is where the non-Abel piece lives. Closing this needs the full generic RH analysis (steepest descent with a non-
 symmetric equilibrium support); not attempted further here.
+
+## 12.38 Moving the base fibre (z_max -> general z): no solution
+Generalising the class formula's z_max fibre to the fibre over an arbitrary z in (z_min, z_max): e0(z) = −D(Q*_c1) + u(R_z) + u(P1)
+− ½Σu(P∞) − ½ (equals §12.30 at z = z_max). For hexw2, hexw, hexw7 and each of the three λ=0 tentacles as P1: no z in
+(z_min, z_max) reproduces the measured e0 (no sign change of the residual). The generic non-Abel piece is not a relocation of the
+base fibre along the bounded oval.
