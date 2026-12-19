@@ -2331,3 +2331,16 @@ pole data are the 18 points already used in §12.34–35, and the null searches 
 non-Abel input must come from the other ingredients of the construction — the normalisation values ψ_j(P∞,k) at the three now-
 distinct points at infinity (all equal to 1 in Kuijlaars' class, where P∞ is a single triple point) and the location of the cut
 (supp μ_eq), which fixes which lift of each point is used. Neither is Abel data of a fixed point; the first is the natural candidate.
+
+## 12.37 Generalising Kuijlaars' Lemma 8.4: divisor count (no closed formula reached)
+Class case: f_j on R̂ = C/(2Z+τZ), multiplier −1 under u -> u+2; poles at both lifts of Q*_j; zeros at the σ-lift of P∞ (forces
+φ_j(P∞)=0) and one free zero Z_j = 2x_j − 1/6 (+τ/2) fixed by Abel. Generic case: φ_j must vanish at the σ-lifts of the THREE points
+P∞,k, so f_j needs ≥3 fixed zeros; the only allowed poles are lifts of zeros of the eigenvector entries, i.e. the row-j point
+(2 lifts) and the column common zero Q* (2 lifts, cancelled by det E). Degree count: 4 poles, 3 fixed zeros, 1 free zero
+  Z_j ≡ 2x(row_j) + 2x(Q*) − Σ_k a_k + const   (a_k = A(P∞,k)),
+and the three values ψ_j(P∞,k) are then forced (absorbed by the constant matrix K). This is an Abel-type expression in exactly the
+data already searched (§12.34–35), so the generic e0 cannot come from the free zero alone. In the class case e0 = Re[A(Q*) − 2A(B1)]
+involves the z_max branch point, which appears in neither the poles nor the zeros of f_j: it must enter through the identification
+between the parametrix's theta argument and the DG shift (the z-plane base point/normalisation), and in the generic case that
+identification is where the non-Abel piece lives. Closing this needs the full generic RH analysis (steepest descent with a non-
+symmetric equilibrium support); not attempted further here.
