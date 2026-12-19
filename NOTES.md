@@ -2078,3 +2078,18 @@ Search: step = ±½(L_F[u·i+v·j+o] − L_G[u'·i+v'·j+o']) (+0, ½), all fami
 * a-side: still no law. Exhaustive: 2-point and 4-point half-differences (any families, linear index forms, sign, ½), mixed half/full,
   and "free Y values + one X or K point": best rms 0.008. Exact invariances observed: e(55,54,54)=e(54,56,55), e(55,54,55)=e(54,56,56),
   e(56,54,56)=e(54,55,55), e(56,54,55)=e(54,55,54) (deconvolved, to 1e-5).
+
+## 12.13 a-side law found
+Free-value search (row values free, one exact partner point): a-step(a,c) = C − y_{a+c+1} + ½A(K_{−a}) fits all 9 hexw2 entries to
+rms 2e-6 with 3 parameters. The free y's are the row zig-zag Abel images, relabelled: y'_r = ½A(Y_{r+2}) with +½ on the label whose
+tentacle (index 8) sits at the cut of the cyclic order where the Abel images wrap (L_8 = −0.52 next to L_0 = +0.47); on the double
+cover, crossing that cut costs a half-period. Matching error 1.3e-4.
+**a-side law:**  e(a+1,b,c) − e(a,b,c) = ½ + ½ [ A(K_{−a}) − A(Y_{a+c}) ]   (+½ if Y_{a+c} is the cut tentacle),
+with the constant ½ forced by the half-period sum rule (the other two thirds are off by 1/3). hexw2: rms 6e-5 over 9 entries.
+**Blind on hexw: predicted +0.1105, +0.2023; measured +0.11038, +0.20238 (errors 1.2e-4, 1e-4), no free parameters.**
+The 1e-4 residual (vs 1e-6 for the b-law) is plausibly the accuracy of the computed Y-tentacle Abel images (two of the three Y roots
+are nearly degenerate on both weight sets).
+Pair of laws:  b-step = ½[A(X_{b+c}) − A(K_{b+1})],   a-step = ½ + ½[A(K_{−a}) − A(Y_{a+c})].
+Each step on a side adds the half-Abel image of one zig-zag of the family transverse to the far side, indexed by the far corner
+(x = b+c, resp. y = a+c), minus one diagonal zig-zag indexed by the near corner (k = b+1, resp. −a). Remaining unknowns for the full
+e(a,b,c): the pure c-dependence at a≡b≡0 (3 numbers) and e0.
