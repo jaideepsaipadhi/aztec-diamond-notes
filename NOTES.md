@@ -2104,3 +2104,12 @@ e(a,b,c): the pure c-dependence at a≡b≡0 (3 numbers) and e0.
 * e0: integer combinations Σ n_i Ã(tentacle_i) (+0, ½), |n_i| ≤ 2, same on both sets: best 1.9e-4 — at chance level for 3.9M
   hypotheses, and 4x the e0 accuracy. Not identified. By analogy with the Aztec absolute formula (§10.5), e0 should be the window's
   face Abel image (Fock discrete Abel map on R̂) plus the Riemann-constant term, neither of which is a tentacle combination.
+
+## 12.15 e0: window-independence, and the searches that failed
+* Window translated by a full weight period, (51,51) -> (54,51) and (51,54), at (54,54,54): deconvolved e identical to 1e-8. So e is
+  independent of the window (no Fock face term, unlike the Aztec case where the corner-relative face map entered); e0 is a constant of
+  the weights alone. Weight-independent family sums: ΣÃ(X) = 1/6, ΣÃ(Y) = ΣÃ(K) = −1/3 on both weight sets.
+* Searches for e0 = Σ n_i Ã(tentacle_i) + c_u·u(D_w00) + h, n_i ∈ {−1,0,1}, c_u ∈ {0,±½,±1}, both u(D) base choices,
+  h ∈ {0, ±1/6, ±1/3, ½}, same formula on both weight sets: 1.18M hypotheses, ZERO within 6e-4 (chance expectation ~1.7).
+  e0 is not built from these ingredients; it needs a term not yet computed (candidates: the Riemann constant of R̂ with the spin
+  structure picked by the hexagon, or a Prym-type term of the unramified cover).
