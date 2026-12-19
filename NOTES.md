@@ -2276,3 +2276,11 @@ range 0.60–0.86): predicted e(27³) = 0.125351; measured 0.12535 (deconvolutio
 Status of the hexagon, Kuijlaars class: scale 2/Im B, half-period law, step laws (±1/6), corner law and the absolute constant
 are all fit-free. For generic 3×3 weights (hexw, hexw2) the analogue of Q* and B1 still has to be identified (the Abel data there
 come from the general pipeline; the same structure — eigenvector-divisor point minus twice a branch point — is the candidate).
+
+## 12.31 Generic weights: transplant of e0 = Re[u(Q*) + u(P1) − 2u(B1)] − ½ not found
+Base-free form of §12.30: e0 = Re[u(Q*) + u(P1) − 2u(B1)] − ½. For generic weights: Q* over the 18 vertex divisors (vdiv.py),
+P1 over the 9 tentacles, B1 over the 4 extremal points of the compact oval (|z|, |w| max/min; extpts.py), all in one gauge
+(oval reference shifted by u(D_w00) − S_w00; tentacles relative to the u(D) base tentacle). Joint search on hexw2 + hexw over
+coefficient patterns of total degree 0 and h ∈ Z/12: 77,760 hypotheses, one hit at 5e-4 (pattern −Q + 3T − 2B, chance ~0.3) —
+not credible. The general pipeline's Abel data are too coarse at degenerate tentacles to validate on hexw4 (tentacle images that
+should coincide spread by 0.03), so the gauge transplant itself is unverified. Open: generic-weight ε. Kuijlaars class: closed.
