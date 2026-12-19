@@ -2209,3 +2209,17 @@ hexagonal "Newton polygon" living on R̂. If BBG transplant to R̂, ε = Re[Δ̂
 X̂1 (which double-covers X1). Candidates for Ŝ tested so far: one lift of D_w00 (c_u = ½, h ∈ {0,½}) and both lifts (c_u = 1, h = ½),
 with tentacle corrections (vertex changes) — all excluded (§12.15–17). So Ŝ is a point of X̂1 not coming from a Kasteleyn vertex
 divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recipe for it. That is the precise open problem.
+
+## 12.26 Kuijlaars' global parametrix and all 18 vertex divisors — ε still not found
+* Kuijlaars, arXiv 2412.03115 §8 (special 2-parameter class of this model): the global parametrix is built from theta functions on
+  R̂ ≅ C/(2Z+τZ); its divisor is Q*_j on the bounded oval (common zeros of transfer-matrix eigenvector entries; A(Q*_j) = x_j + τ/2),
+  theta zeros at 2x_j − 1/6, and the parametrix depends on the parity of N (= number of periods) — the half-period law in his
+  language. This identifies the right kind of object for Ŝ: an eigenvector/vertex divisor entering with coefficient 2.
+* vdiv.py: Kenyon–Okounkov divisors on the compact oval for all 9 white and 9 black vertices of the 3×3 honeycomb, both weight
+  sets, put in the same gauge as u(D_w00). Search ε = c·u(v) + n·Ã + h/12, v over 18 vertices, c ∈ {±½,±1,±2}, n ∈ {−2..2}^9,
+  |n|_1 ≤ 4: 6.9M hypotheses, zero within 3e-4 on both sets (chance ~2.5).
+* So even with the parametrix's own ingredients ε does not appear as a simple combination. Remaining possibilities: (i) the
+  constant needs Kuijlaars' explicit normalisation (prefactors f_j(1/6)=1, the matrix K, the constant ℓ̂ in the g-function), which
+  can contribute non-Abel real terms; (ii) his special class is not our weights (our weights are generic, his satisfy (1.4)–(1.6)),
+  so a direct comparison needs weights in his class. Next concrete step: build hexw4 inside Kuijlaars' class (α1, α2), where his
+  formulas are explicit, measure e0 there, and compare with his parametrix term by term.
