@@ -2153,3 +2153,13 @@ non-hexagonal domain. ε (§12.17) remains open.
   Corner-potential predictions: concave notch corner at (W, ·) gives Δ = 0; at (W−d, ·) gives Ã(X_2) = +0.0762. Both fail.
   No Σn=0 two-point combination within 2.4e-3. The naive "convex/concave corner potential" extension is wrong; the correct notch
   geometry/corner types need working out before more runs.
+
+## 12.20 Notch geometry worked out; corner rule still fails
+Region of notch(a,b,c,k,d): lower block = hexagon(a−k,b,c), upper block = hexagon(k,b−d,c+d) on top. The right side acquires a
+triangular notch with corners Q1=(W, c+a−k) [vertical→horizontal, same type as P3, convex], Q2=(W−d, c+a−k) [horizontal→diagonal,
+P1-type with reversed orientation, concave], Q3=(W, c+a−k+d) [diagonal→vertical, P2-type, does not enter]; P3 moves to (W, a+c+d).
+Corner rule with d=0 normalisation: Δ = −[F_Y(a+c+d) − F_Y(a+c)] + [F_K(n−d) − F_K(n)], n = W−c−a+k+1.
+For d=1: −Ã(Y_0) + (−Ã(K_0))·(−1) = −0.0905 (other sign of the K term: −0.3879). Measured −0.18639. Fails.
+So either the corner potentials of §12.19 are not local (the hexagon decomposition into P1/P3/P5 terms is one of several that agree
+on hexagons), or the notch brings in a term absent from hexagons. Distinguishing these needs a family of notch runs (k, d varied)
+rather than single predictions.
