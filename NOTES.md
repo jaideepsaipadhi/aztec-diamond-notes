@@ -2126,3 +2126,9 @@ mirror the step laws:  Δx = A(X_0) − A(K_1)  (err 1e-5),  Δy = A(K_0) − A(
 the window itself does not enter (§12.15).
 The remaining constant ε (e0 at the reference placement) is still not a combination of tentacle images and u(D_w00):
 n ∈ {−2..2}^9, |n|_1 ≤ 6, c_u ∈ {0,±½,±1}, h ∈ {0,±1/6,±1/3,½}: 3.46M hypotheses, zero within 2.5e-4 on both sets (chance ~0.9).
+
+## 12.17 ε: wider search, still nothing
+n ∈ {−2..2}^9 with |n|_1 ≤ 4, c_u ∈ {0,±½,±1,±2}, both base tentacles for u(D_w00), h ∈ {0,±¼,±1/6,±1/3,½}: 595k hypotheses,
+zero within 1e-3 on both weight sets (chance ~2.4). Together with §12.15–16: ε is not a Z-combination (or ½Z) of the tentacle images,
+u(D_w00), and simple fractions. Next is not more search: ε has to be derived (theta characteristic / Riemann constant of R̂ and the
+normalisation of the window height functional), or measured on more weight sets so its dependence on the curve can be fitted.
