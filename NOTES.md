@@ -2183,3 +2183,12 @@ Prediction if the k-dependence is a smooth term linear in the notch depth d: e(k
 Increments in d: −0.0257, −0.0242, −0.0250. Linear to ~6% with a small curvature, as expected for a smooth function of (d/N, k/N)
 at N = 54; a periodic (Abel) term would make the k=30 and k=27 shifts equal at every d. Supports §12.21: the notch shift = smooth
 limit-shape term (first variation of F1) + Abel corner terms.
+
+## 12.23 Where the smooth term must come from (reasoning, no new runs)
+For zig-zag-bounded (AZ) domains the "smooth" velocity term is itself an Abel combination: in the Aztec diamond 16V is the period
+average of the one-step law, i.e. a sum of tentacle images. A notch with a concave corner is different: in the Kenyon–Okounkov /
+Bobenko–Bobenko picture a concave boundary corner maps to a point on the real oval X0 of R̂ whose location is fixed by the limit
+shape and moves continuously with (k/N, d/N). The natural form is therefore Δe = ½[A(P_notch) − A(ν)] with P_notch a non-tentacle
+point on X0. That explains both observations (non-periodic in k, linear in d to leading order), but it cannot be tested without the
+KO map of the notched domain, because Abel images of oval points cover every real value. Next step requires a limit-shape/KO-map
+solver for non-convex lozenge polygons (Bobenko–Bobenko §7 generalised); no further exact runs will discriminate.
