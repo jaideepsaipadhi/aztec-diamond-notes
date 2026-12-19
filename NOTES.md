@@ -2093,3 +2093,14 @@ Pair of laws:  b-step = ½[A(X_{b+c}) − A(K_{b+1})],   a-step = ½ + ½[A(K_{�
 Each step on a side adds the half-Abel image of one zig-zag of the family transverse to the far side, indexed by the far corner
 (x = b+c, resp. y = a+c), minus one diagonal zig-zag indexed by the near corner (k = b+1, resp. −a). Remaining unknowns for the full
 e(a,b,c): the pure c-dependence at a≡b≡0 (3 numbers) and e0.
+
+## 12.14 c-side law and the closed form
+* c-step at a≡b≡0: ½[A(X_c) − A(Y_c)] (cut rule as §12.13). Joint fit on both weight sets (5 numbers): rms 8.8e-5, unique (next rule
+  0.014).
+* **Closed form** (a,b,c counted from multiples of 3; Ã = ½A + ½·[cut tentacle]):
+    e(a,b,c) = e0 + Σ_{j<c} [Ã(X_j) − Ã(Y_j)] + Σ_{i<a} [½ + Ã(K_{−i}) − Ã(Y_{i+c})] + Σ_{i<b} [Ã(X_{i+c}) − Ã(K_{i+1})]
+  closed_form.py: all 18 hexw2 runs, max error 5.3e-5 (rms 3.5e-5); all 9 hexw runs, max 8.0e-5 (rms 5.5e-5); one e0 per weight set
+  (hexw2 −0.14838, hexw +0.01142, window (51,51)).
+* e0: integer combinations Σ n_i Ã(tentacle_i) (+0, ½), |n_i| ≤ 2, same on both sets: best 1.9e-4 — at chance level for 3.9M
+  hypotheses, and 4x the e0 accuracy. Not identified. By analogy with the Aztec absolute formula (§10.5), e0 should be the window's
+  face Abel image (Fock discrete Abel map on R̂) plus the Riemann-constant term, neither of which is a tentacle combination.
