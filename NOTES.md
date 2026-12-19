@@ -2163,3 +2163,16 @@ For d=1: −Ã(Y_0) + (−Ã(K_0))·(−1) = −0.0905 (other sign of the K term
 So either the corner potentials of §12.19 are not local (the hexagon decomposition into P1/P3/P5 terms is one of several that agree
 on hexagons), or the notch brings in a term absent from hexagons. Distinguishing these needs a family of notch runs (k, d varied)
 rather than single predictions.
+
+## 12.21 Notch family (hexw2, a=b=c=54): a smooth, non-Abel term appears
+Deconvolved e (mod 1), hexagon base −0.14834:
+  k=27: d=1 −0.33473, d=2 −0.49699, d=3 −0.71751   -> d-steps −0.18639, −0.16226, −0.22052; sum over a period −0.56917 (NOT ±½)
+  d=1: k=27 −0.33473, k=28 −0.34350, k=29 −0.34879, k=30 −0.36047  -> drifts by ~0.009 per unit k; k=30 vs k=27 differ by −0.026,
+  so the dependence on the notch position is NOT periodic mod 3.
+Interpretation: for the hexagon, the per-period change of every side was exactly ½ (a lattice/Abel quantity). For the notch, moving
+the notch along the side or deepening it changes e by an amount with a smooth (non-periodic) part — the analogue of the Aztec
+velocity term 16V (§10.5), i.e. a limit-shape quantity (BN's F1' / first variation of the free energy). On the regular hexagon this
+term happens to be rational (1/6 per unit step); for general polygons it is a genuine continuous function of the shape.
+Consequence for the polygon conjecture: shift = (smooth term from the limit shape: derivative of the N-order free energy F1 along the
+deformation, as in Professor Nicoletti's first-variation suggestion) + (Abel corner terms). The pure corner rule of §12.18–20 cannot
+work; testing the full form needs the limit shape (complex height) of the notched domain.
