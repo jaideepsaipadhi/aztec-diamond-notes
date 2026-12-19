@@ -2059,3 +2059,22 @@ Search: step = ±½(L_F[u·i+v·j+o] − L_G[u'·i+v'·j+o']) (+0, ½), all fami
   column zig-zag x≡i and K_k the diagonal zig-zag x−y≡k (labels as in §12.3). At c≡0 it is the §12.3 rule, which transferred
   blind to hexw at 3e-4. Nine numbers at 1.5e-3 from a fixed two-point rule is far beyond chance for 26k rules.
 * **a-side:** best two-point rule rms 0.0114 — no two-point law. Open.
+
+## 12.12 Deconvolution, exact b-side law, blind confirmation
+* Estimator fix. Single-satellite estimates disagree by up to 0.01 when e≈0 (local tails contaminate the small satellite). Since the
+  window pmf depends only on e (§12.8 coincidence), every run is p_r = κ ⊛ Σ_j M_j(e_r) δ_{81j} with ONE local kernel κ (same weights,
+  same window). deconv.py fits κ and all M_r jointly (alternating LS in Fourier), fixes the Z3 gauge with one reference shift, and fits
+  e_r from M_r with the discrete Gaussian of scale q = 2/Im B. Residuals: 1e-8–1e-6 for all 18 hexw2 runs and all 9 hexw runs. This
+  also confirms the scale 2/Im B to that accuracy. All e values below are deconvolved.
+* Clean tables (hexw2):  a-step [a][c]: c0 .1120 .2271 .1609 | c1 .1611 .1801 .1588 | c2 .1141 .1780 .2079
+                         b-step [b][c]: c0 .1840 .0911 .2249 | c1 .1103 .1589 .2308 | c2 .1781 .1648 .1571
+  c=57 reproduces c=54 exactly (a-step .1120): the corner term is exactly periodic; the 0.002 "smooth part" of §12.10 was estimator error.
+* **b-side law (exact):**  e(a,b+1,c) − e(a,b,c) = ½ [ A(X_{b+c}) − A(K_{b+1}) ]   (A = real Abel image of the zig-zag's point at
+  infinity, X_x columns, K_k diagonals x−y≡k, labels §12.3). Fit on hexw2: all 9 entries, rms < 1e-5. **Blind on hexw (different
+  weights, Im B 0.523 vs 0.700): 4 entries, errors 1.5e-6, 1.4e-6, 1.8e-7, 6.9e-7.**
+  Summed: g(b,c) = ½ ( Σ_{x=c}^{b+c−1} A(X_x) − Σ_{k=1}^{b} A(K_k) ): the column tracks crossing the top side [c, b+c) and diagonal
+  tracks 1..b — a boundary-divisor law on R̂ with weight ½ per track, as BBG would suggest, but with the tracks counted on specific
+  sides.
+* a-side: still no law. Exhaustive: 2-point and 4-point half-differences (any families, linear index forms, sign, ½), mixed half/full,
+  and "free Y values + one X or K point": best rms 0.008. Exact invariances observed: e(55,54,54)=e(54,56,55), e(55,54,55)=e(54,56,56),
+  e(56,54,56)=e(54,55,55), e(56,54,55)=e(54,55,54) (deconvolved, to 1e-5).
