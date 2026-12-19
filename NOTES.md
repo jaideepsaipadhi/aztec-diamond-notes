@@ -2315,3 +2315,10 @@ offsets in {0, ±1/6, ±1/3, ½}. Requiring hexw2, hexw and hexw7 simultaneously
 So for generic 3×3 weights, e0 is not a rational/half-integer combination of Abel images of eigenvector divisors and points at
 infinity. In Kuijlaars' class it is (§12.30); generically some non-Abel constant (most likely the equilibrium-measure constant ℓ̂
 of the Riemann–Hilbert analysis, which reduces to Abel data only under his symmetries) must enter.
+
+## 12.35 Branch points added: still no Abel formula for generic ε
+All six z-branch points of the transfer curve located exactly (positions2.py): B1 (z_max), B3 (z_min) on the bounded oval and four on
+the unbounded oval; each unbounded one checked by 2A(B_b) + A(R_b) ≡ ΣA(P∞) (holds to 1e-5 on all three sets). Search
+e0 = s_Q u(Q) + Σ_b c_b u(B_b) + h, degree 0, Q over 18 adjugate points, c_b ∈ {−2..2}, h ∈ {0, ±¼, ±1/6, ±1/3, ½}, both lifts of
+B1: 2.0M hypotheses on hexw2 + hexw + hexw7, zero within 6e-4 (chance 0.003). Together with §12.34 (tentacles, 47M): generic ε is
+not a low-integer combination of Abel images of any of the curve's distinguished real points.
