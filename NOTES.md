@@ -2144,3 +2144,12 @@ Pattern: when a side moves outward by one lattice step, the shift changes by hal
 crossed at one of its end corners and the zig-zag newly crossed at the other, each of the family transverse to the adjacent side;
 translating all six corners gives the full difference. This is the candidate rule for general lozenge polygons; not yet tested on a
 non-hexagonal domain. ε (§12.17) remains open.
+
+## 12.19 Corner-potential form, and first non-hexagonal test (fails)
+* Rearranged closed form: e = [F_X(x) − F_Y(y)]_{P3} + Σ_{i<a} Ã(K_{−i}) − F_K(b+1) + F_K(1) + a/2 + e0, F_F(n) = Σ_{j<n} Ã(F_j);
+  P3 = (b+c, a+c). Only the corners P3, P5 (via x−y = −a) and P1 (x−y = b) enter.
+* notch.py: generalised LGV, ends (W, c+j) for j < a−k and (W, c+j+d) for j ≥ a−k. d=0 reproduces the hexagon pmf exactly.
+  hexw2, a=b=c=54, k=27, d=1: deconvolved e = −0.33473, so Δ = −0.18639 relative to the hexagon.
+  Corner-potential predictions: concave notch corner at (W, ·) gives Δ = 0; at (W−d, ·) gives Ã(X_2) = +0.0762. Both fail.
+  No Σn=0 two-point combination within 2.4e-3. The naive "convex/concave corner potential" extension is wrong; the correct notch
+  geometry/corner types need working out before more runs.
