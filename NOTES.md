@@ -2044,3 +2044,8 @@ Shift-relabelling of a-steps by c (r -> r+2) fits the first a-step at c=55 (0.16
   on opposite lifts, so the endpoint divisor changes by η (constant ½), and the other tracks keep their labels and sides. Any formula
   built only from boundary-track endpoints on R̂ therefore predicts constant steps of ½ — contradicted by the data. The missing term
   depends jointly on (a, c) and (b, c) residues, i.e. on the corners (0,a)–(c,a+c) and (b,0)–(b+c,c) that bound side c.
+
+## 12.10 The corner term is arithmetic (periodic in residues), with a small smooth remainder
+hexw2, fixed window: e(54,54,57) − e(54,54,54) = −0.4997 (half-period, as §11). a-step at c=57: +0.1120 vs +0.1101 at c=54
+(same residue). So the a–c interaction is a function of residues to within 0.002; the 0.002 residual is the size expected of a
+smooth shape-dependent (1/N) correction. e(a,b,c) = (half-period count) + f(a mod 3, c mod 3) + g(b mod 3, c mod 3) + O(1/N).
