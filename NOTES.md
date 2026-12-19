@@ -2192,3 +2192,10 @@ shape and moves continuously with (k/N, d/N). The natural form is therefore Δe 
 point on X0. That explains both observations (non-periodic in k, linear in d to leading order), but it cannot be tested without the
 KO map of the notched domain, because Abel images of oval points cover every real value. Next step requires a limit-shape/KO-map
 solver for non-convex lozenge polygons (Bobenko–Bobenko §7 generalised); no further exact runs will discriminate.
+
+## 12.24 ε: the "doubled fundamental domain" idea does not give R̂
+Idea: realise R̂ as the spectral curve of the same weights on a 3×6 or 6×3 fundamental domain and use its Kasteleyn divisor D̂.
+This fails: the doubled-domain polynomial is P_2(z, w²) = P(z,w)P(z,−w), whose zero set is the image of Σ under (z,w) -> (z,w²),
+i.e. a curve isomorphic to Σ, not a double cover of it. R̂ is the unramified cover attached to the 2-torsion point η_A (A-period
+doubled); it is not the spectral curve of any enlarged periodic graph with the same weights. So û(D̂) has no Kasteleyn shortcut;
+ε needs the hexagon's τ-function / theta characteristic on R̂ derived directly.
