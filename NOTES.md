@@ -2263,3 +2263,16 @@ divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recip
   of the transfer-eigenvector divisor point Q* (shifted by a half-period), and the correction is nome-size: the signature of a
   theta-function ratio or of the equilibrium-measure constant ℓ̂ in Kuijlaars' parametrix. The exact correction is not yet
   identified.
+
+## 12.30 ε found (Kuijlaars class), confirmed blind:  e0 = Re[A(Q*) − 2A(B1)]
+The remainder g of §12.29 is exactly A(R1), R1 = (z_max, λ1(z_max)) on the unbounded oval: matches to 1e-5 on the three
+best-resolved scan points ((2,0.7), (3,0.7), (0.6,1.8)); 3.5e-4 and 8.4e-4 on the two small-bubble points (β ≈ 0.13–0.16).
+Since z − z_max has divisor 2B1 + R1 − 3P∞ and A(P∞) = 1/6, 2A(B1) + A(R1) ≡ ½, so
+    e0(54³) = x(Q*) + A(R1) − ½ = Re[ A(Q*) − 2 A(B1) ]   (mod 1),
+Q* = (α1, −α2) the adjugate/eigenvector divisor point of λI − W(z), B1 = (z_max, λ_max) the branch point, Abel map normalised
+as Kuijlaars (A(P1) = ½, A(P∞) = 1/6, A-period = unbounded oval).
+**Blind test** (prereg_e0_4_0.5.json, written before the runs): (α1,α2) = (4, 0.5), β = 2.081, Im τ = 0.497 (outside the fitted
+range 0.60–0.86): predicted e(27³) = 0.125351; measured 0.12535 (deconvolution residual 3e-7). Agreement 1e-5.
+Status of the hexagon, Kuijlaars class: scale 2/Im B, half-period law, step laws (±1/6), corner law and the absolute constant
+are all fit-free. For generic 3×3 weights (hexw, hexw2) the analogue of Q* and B1 still has to be identified (the Abel data there
+come from the general pipeline; the same structure — eigenvector-divisor point minus twice a branch point — is the candidate).
