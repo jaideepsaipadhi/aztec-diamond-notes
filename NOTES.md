@@ -2322,3 +2322,12 @@ the unbounded oval; each unbounded one checked by 2A(B_b) + A(R_b) ≡ ΣA(P∞)
 e0 = s_Q u(Q) + Σ_b c_b u(B_b) + h, degree 0, Q over 18 adjugate points, c_b ∈ {−2..2}, h ∈ {0, ±¼, ±1/6, ±1/3, ½}, both lifts of
 B1: 2.0M hypotheses on hexw2 + hexw + hexw7, zero within 6e-4 (chance 0.003). Together with §12.34 (tentacles, 47M): generic ε is
 not a low-integer combination of Abel images of any of the curve's distinguished real points.
+
+## 12.36 Generic parametrix, step 1: the pole data contain no new points
+Kuijlaars' parametrix rows have poles at zeros of individual eigenvector entries. qentry.py locates the zeros of every adjugate entry
+adj_ij(λI − W_s(z)) on the bounded oval (27 entries, brentq): each entry vanishes at exactly two points, the common zero of column j
+and the common zero of row i (hexw4 and hexw2; agreement 3e-5, limited by the earlier column/row localisation). So the parametrix
+pole data are the 18 points already used in §12.34–35, and the null searches cover them. Consequence: for generic weights the
+non-Abel input must come from the other ingredients of the construction — the normalisation values ψ_j(P∞,k) at the three now-
+distinct points at infinity (all equal to 1 in Kuijlaars' class, where P∞ is a single triple point) and the location of the cut
+(supp μ_eq), which fixes which lift of each point is used. Neither is Abel data of a fixed point; the first is the natural candidate.
