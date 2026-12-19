@@ -2284,3 +2284,16 @@ P1 over the 9 tentacles, B1 over the 4 extremal points of the compact oval (|z|,
 coefficient patterns of total degree 0 and h ∈ Z/12: 77,760 hypotheses, one hit at 5e-4 (pattern −Q + 3T − 2B, chance ~0.3) —
 not credible. The general pipeline's Abel data are too coarse at degenerate tentacles to validate on hexw4 (tentacle images that
 should coincide spread by 0.03), so the gauge transplant itself is unverified. Open: generic-weight ε. Kuijlaars class: closed.
+
+## 12.32 Exact transfer-curve Abel tool for generic weights; ε transplant still not found
+* tcurve.py / genE0.py / unb.py: for any 3×3 weights, the curve det(λI − W(z)) = 0 (coefficients fitted exactly), bounded oval
+  located between the branch-point pair where the same roots merge, adjugate points Q on it, and the unbounded oval traced arc by
+  arc through P∞ (z→±∞), P1 (λ→0) tentacles. Normalisation: bounded-oval period = 1. Reproduces Kuijlaars-class D values exactly.
+* Convention calibration without new runs: perturbing hexw4's weights by 1e-3 splits the triple points but moves e0 by ~1e-3.
+  The traced oval gives A(P1) − A(P∞) = 0.3333 and A(R1) = 0.0327 (Kuijlaars: 1/3, 0.03275), fixing orientation; the formula
+  becomes e0 = −D_gen(Q*_col1) + [u(P1) + ½u(R1) − ½Σu(P∞)] − ½, reproducing −0.38099 (measured −0.38092).
+* Generic sets (hexw2, hexw): with any single P1 tentacle and any of the 6 adjugate points: no match (errors ≥ 0.03). Constrained
+  search (P1-family coefficients sum 1, P∞-family sum −3/2, Q over 6, 11k rules): best 1.6e-3 on both sets (rule
+  c1; (−3/2, 1, −1); (0, −½, 3/2)), at chance level (~0.13) and with unnatural coefficients — not credible.
+* Conclusion: in Kuijlaars' class ε is closed (§12.30, blind). For generic weights the split points at infinity enter in a way
+  not captured by integer/half-integer tentacle combinations; the τ-function on R̂ for generic weights is needed to say which.
