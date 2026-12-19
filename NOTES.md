@@ -2017,3 +2017,19 @@ are 0.09–0.23, summing to ½ per period. So on the hexagon something beyond th
 contributions (or an S_w / base-point term that moves with the corners). With the window fixed relative to the origin corner and new
 tracks added away from it, the discrete Abel image of the window does not change, so it is not d(w) either. This rules out the
 direct transplant of BBG to R̂; the hexagon needs its own τ-function computation.
+
+## 12.8 Coupling structure of the unit steps (hexw2, fixed window (51,51), exact)
+New runs: (55,54,55), (56,54,55), (55,55,54), (54,55,55).
+  a-steps:  at c=54: +0.1101, +0.2294      at c=55: +0.1608, +0.1829     -> a couples to c
+  b-step 1: at a=54: +0.1868               at a=55: +0.1865              -> b does NOT couple to a
+  b-step 1: at c=54: +0.1868               at c=55: +0.1102              -> b couples to c
+  c-step 1: at a=54: −0.1569               at a=55: −0.1063              -> c couples to a (and to b, §12.3)
+  (earlier, hexw: a-steps at b=54 and b=56 agree to 5e-4 -> a does not couple to b)
+So in path coordinates (paths (0,i)->(b+c,c+i), window fixed relative to the corner (0,0) where sides a and b meet), a and b
+decouple and c couples to both. Reading: changing a or b moves only boundary adjacent to the origin corner, while changing c
+translates the far part of the boundary by (1,1) relative to the window, which brings in a window-relative Abel term (§10.1-type)
+that depends on the other sides' residues. A symmetric formulation should put the window at a fixed position relative to the
+hexagon's centre rather than a corner; then all three sides should behave alike.
+Exact coincidence: the full pmfs of (56,54,55) and (54,55,54) agree to 2e-8 (e = 0.03813 both). Since the window pmf is
+local part × discrete Gaussian, equal pmfs means equal shift; a nontrivial relation the eventual law must satisfy.
+Shift-relabelling of a-steps by c (r -> r+2) fits the first a-step at c=55 (0.1605 vs 0.1608) but not the second. Not claimed.
