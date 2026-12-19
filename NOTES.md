@@ -2246,3 +2246,20 @@ divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recip
   sets (12 points × c ∈ {±½,±1,±2} × h/24 × lift choices) gives zero formulas within 2e-3.
 * Status: ε (e0 at the reference placement) remains unidentified; it is not a simple function of the eigenvector divisor and
   rational constants even inside Kuijlaars' class. Measured values: hexw2 −0.14836, hexw +0.01145, hexw4 −0.38092, hexw5 +0.06881.
+
+## 12.29 ε scan in Kuijlaars' class: e0 = x(Q*) − ½ + O(e^{−π Im τ})
+* Size independence: hexw5 at N = 36 gives e0 = 0.06881 (same as N = 54); at N = 27 gives 0.06881 − ½ exactly (half-period law,
+  9 periods per side). So scans run at N = 27 (window (24,24)), ~3x faster. Im τ computed directly on (λ−z−1)^3 = 27(1+β)λz
+  (kcurve.py; matches the general pipeline to 1e-8).
+* e0 (N=54 equivalent) vs x(Q*) = Re A(α1, −α2) (exact, Kuijlaars normalisation A(P1)=½, A(P∞)=1/6):
+    (α1,α2)    e0        x(Q*)    Im τ     e0 − x + ½
+    (1.5,0.7) −0.40473  0.07174  0.83082  0.02353
+    (2.0,0.7) −0.38092  0.08633  0.71761  0.03275
+    (3.0,0.7) −0.36426  0.08926  0.59966  0.04648
+    (0.6,1.8) +0.06881  0.53574  0.71442  0.03307
+    (0.5,0.7) +0.25707  0.73685  0.86182  0.02022   ((1.0,0.7): β = 0.04, bubble too small, discarded)
+  e0 tracks x(Q*) − ½ across x ∈ [0.07, 0.74]; the remainder g = e0 − x + ½ is small, positive and ≈ 0.31·e^{−π Im τ}
+  (g/e^{−π Im τ} = 0.303–0.320; rms 5e-4 for the one-parameter fit, i.e. not exact). So the leading term of ε is the Abel image
+  of the transfer-eigenvector divisor point Q* (shifted by a half-period), and the correction is nome-size: the signature of a
+  theta-function ratio or of the equilibrium-measure constant ℓ̂ in Kuijlaars' parametrix. The exact correction is not yet
+  identified.
