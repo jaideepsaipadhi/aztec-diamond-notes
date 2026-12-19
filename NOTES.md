@@ -2235,3 +2235,14 @@ divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recip
   formula (5.10) does not land on the curve with my identification of his T_j with our (wh, wv) (λ* = −2.857 vs oval roots −3.030,
   −0.700 at z* = 2), so the dictionary between his (z, λ) and our Kasteleyn coordinates needs fixing before his parametrix constant
   can be compared. kq.py computes his Abel map directly on (λ−z−1)^3 = 27(1+β)λz (candidates x(Q*) ∈ {0.0984, 0.3688, 0.5984, 0.8688}).
+
+## 12.28 Dictionary fixed; a candidate ε formula found and then falsified blind
+* Our (wh, wv) give exactly Kuijlaars' W(z) and curve. Adjugate zeros of λI − W(z) on the bounded oval: columns (0.35,−0.5),
+  (α1,−α2) = (2,−0.7), (1/α2,−α1/α2); rows (2.857,−1.429), (0.5,−0.35), (0.7,−2.0). His (5.10) pairs z* = α1 with λ* = −α1/α2,
+  which is off the curve; the column-1 point (α1, −α2) is the consistent reading. Exact Abel images (kq2.py, oval period 1 − 1e-8):
+  each triple spaced by exactly 1/3.
+* hexw4: e0 = 19/24 − 2x(Q*_col1) fits to 7.6e-5 (≈1700 hypotheses, chance ~0.26). Pre-registered for hexw5 (α1 = 0.6, α2 = 1.8):
+  predicted −0.27982; measured e0 = +0.06881 (steps again exactly ±1/6). **Falsified.** A joint search over both class weight
+  sets (12 points × c ∈ {±½,±1,±2} × h/24 × lift choices) gives zero formulas within 2e-3.
+* Status: ε (e0 at the reference placement) remains unidentified; it is not a simple function of the eigenvector divisor and
+  rational constants even inside Kuijlaars' class. Measured values: hexw2 −0.14836, hexw +0.01145, hexw4 −0.38092, hexw5 +0.06881.
