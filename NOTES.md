@@ -2199,3 +2199,13 @@ This fails: the doubled-domain polynomial is P_2(z, w²) = P(z,w)P(z,−w), whos
 i.e. a curve isomorphic to Σ, not a double cover of it. R̂ is the unramified cover attached to the 2-torsion point η_A (A-period
 doubled); it is not the spectral curve of any enlarged periodic graph with the same weights. So û(D̂) has no Kasteleyn shortcut;
 ε needs the hexagon's τ-function / theta characteristic on R̂ derived directly.
+
+## 12.25 What BBG actually gives for ε, and why it is still not closed
+From 2612.18992 §4–5: L ≅ O_Σ(S_w + d(w) − Σ c_e ν_e) with S_w a *standard divisor* (one point on each compact oval) and the
+theta argument ξ = Δ − μ(S) − ...; for the square lattice the regions cut out by the zig-zag lines β_e are Aztec diamonds. For the
+triangle Newton polygon of the honeycomb the BBG regions are triangles, not hexagons: the lozenge hexagon is not an AZ graph of Σ.
+Its six sides correspond to the six lifted clusters α^±, β^±, γ^± on R̂ (Bobenko–Bobenko §7), i.e. the hexagon is the AZ domain of a
+hexagonal "Newton polygon" living on R̂. If BBG transplant to R̂, ε = Re[Δ̂ − μ̂(Ŝ)] + tentacle terms, Ŝ a point on R̂'s compact oval
+X̂1 (which double-covers X1). Candidates for Ŝ tested so far: one lift of D_w00 (c_u = ½, h ∈ {0,½}) and both lifts (c_u = 1, h = ½),
+with tentacle corrections (vertex changes) — all excluded (§12.15–17). So Ŝ is a point of X̂1 not coming from a Kasteleyn vertex
+divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recipe for it. That is the precise open problem.
