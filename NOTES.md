@@ -2176,3 +2176,10 @@ term happens to be rational (1/6 per unit step); for general polygons it is a ge
 Consequence for the polygon conjecture: shift = (smooth term from the limit shape: derivative of the N-order free energy F1 along the
 deformation, as in Professor Nicoletti's first-variation suggestion) + (Abel corner terms). The pure corner rule of §12.18–20 cannot
 work; testing the full form needs the limit shape (complex height) of the notched domain.
+
+## 12.22 Linearity test of the smooth term (pre-stated)
+Prediction if the k-dependence is a smooth term linear in the notch depth d: e(k=30,d) − e(k=27,d) = d × (−0.02574).
+  d=1: −0.02574 (input)      d=2: measured −0.04989 vs predicted −0.0515      d=3: measured −0.07486 vs −0.0772
+Increments in d: −0.0257, −0.0242, −0.0250. Linear to ~6% with a small curvature, as expected for a smooth function of (d/N, k/N)
+at N = 54; a periodic (Abel) term would make the k=30 and k=27 shifts equal at every d. Supports §12.21: the notch shift = smooth
+limit-shape term (first variation of F1) + Abel corner terms.
