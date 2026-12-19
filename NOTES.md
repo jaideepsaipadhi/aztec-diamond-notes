@@ -2223,3 +2223,15 @@ divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recip
   can contribute non-Abel real terms; (ii) his special class is not our weights (our weights are generic, his satisfy (1.4)–(1.6)),
   so a direct comparison needs weights in his class. Next concrete step: build hexw4 inside Kuijlaars' class (α1, α2), where his
   formulas are explicit, measure e0 there, and compare with his parametrix term by term.
+
+## 12.27 Weight set inside Kuijlaars' class (hexw4: α1 = 2, α2 = 0.7, β = 0.3400)
+* Tentacles are triply degenerate (each side's three points at infinity merge into P∞, P1, P0); Im B = 0.71761.
+* Exact runs + deconvolution (fit residuals ≤ 8e-6): e(54,54,54) = −0.38092; a-steps +0.16667, +0.16666; c-steps −0.16666,
+  −0.16667. The step laws predict exactly ±1/6 here (families X, Y, K collapse to points 1/3 apart) — confirmed to 1e-5 on a third,
+  structurally different weight set.
+* Vertex divisors (vdiv.py) take three values spaced by exactly 1/3 (0.4584, 0.1252, −0.2081), matching Kuijlaars'
+  A(Q*_j) = −A(Q*) + j/3.
+* e0 = −0.38092 is not yet matched: our Abel map is only good to ~0.015 at degenerate tentacles, and Kuijlaars' explicit Q*
+  formula (5.10) does not land on the curve with my identification of his T_j with our (wh, wv) (λ* = −2.857 vs oval roots −3.030,
+  −0.700 at z* = 2), so the dictionary between his (z, λ) and our Kasteleyn coordinates needs fixing before his parametrix constant
+  can be compared. kq.py computes his Abel map directly on (λ−z−1)^3 = 27(1+β)λz (candidates x(Q*) ∈ {0.0984, 0.3688, 0.5984, 0.8688}).
