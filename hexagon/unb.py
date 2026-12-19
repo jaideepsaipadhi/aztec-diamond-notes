@@ -3,7 +3,7 @@ from scipy.integrate import quad
 from genE0 import analyse
 def trace(wh,wv):
     d=analyse(wh,wv); rr,Pl,c=d['rr'],d['Pl'],d['c']
-    sp=sorted(set([0.0]+[b for b in d['br'] if abs(b)>1e-4]+d['zer']))
+    sp=sorted(set([0.0]+[b for b in d['br'] if abs(b)>1e-12]+d['zer']))
     edges=[-np.inf]+sp+[np.inf]
     def lim(z,side,k,n):
         # limit of root k at boundary z from given side: returns (kind,value)
@@ -17,11 +17,31 @@ def trace(wh,wv):
         for k in range(n):
             if a>=d['zmin']-1e-12 and b<=d['zmax']+1e-12 and k in d['pair']: continue   # bounded oval
             g=lambda z,k=k,n=n: (1/Pl(z,rr(z)[k])) if len(rr(z))==n else 0.0
-            if np.isfinite(a) and np.isfinite(b): I=quad(g,a,b,limit=800,points=None)[0]
+            isb=lambda x: np.isfinite(x) and any(abs(x-bb)<1e-9*max(1,abs(x)) for bb in d['br'])
+            def fin(lo,hi,h=g):
+                al=-0.5 if isb(lo) else 0.0; be=-0.5 if isb(hi) else 0.0
+                if al==0 and be==0: return quad(h,lo,hi,limit=800,epsabs=1e-13,epsrel=1e-12)[0]
+                fs=lambda z: float(np.real(h(z)))*(abs(z-lo)**(-al) if al else 1)*(abs(hi-z)**(-be) if be else 1)
+                return quad(fs,lo,hi,weight='alg',wvar=(al,be),limit=800,epsabs=1e-13,epsrel=1e-12)[0]
+            def tail(lo_t,hi_t,zb):
+                # integral over z in tail via t=1/z between t-limits; branch point at t=1/zb possibly
+                h=lambda t: g(1/t)/t**2
+                tb=1/zb if (zb is not None and isb(zb)) else None
+                lo,hi=sorted((lo_t,hi_t))
+                al=-0.5 if (tb is not None and abs(lo-tb)<1e-15+1e-9*abs(tb)) else 0.0
+                be=-0.5 if (tb is not None and abs(hi-tb)<1e-15+1e-9*abs(tb)) else 0.0
+                fs=lambda t: float(np.real(h(t)))*(abs(t-lo)**(-al) if al else 1)*(abs(hi-t)**(-be) if be else 1)
+                v=quad(fs,lo,hi,weight='alg',wvar=(al,be),limit=800,epsabs=1e-14,epsrel=1e-12)[0] if (al or be) else quad(h,lo,hi,limit=800,epsabs=1e-14,epsrel=1e-12)[0]
+                return v
+            if np.isfinite(a) and np.isfinite(b):
+                if a<0<b or False: I=fin(a,0)+fin(0,b)
+                else: I=fin(a,b)
             elif np.isfinite(a):
-                M=a+1+abs(a); I=quad(g,a,M,limit=800)[0]+quad(lambda t:g(1/t)/t**2,1e-12,1/M,limit=800)[0]
+                # z from a to +inf  ->  t from 1/a down to 0+ ; dz = -dt/t^2 handled by sign
+                I=tail(1e-300,1/a,a) if a>0 else None
             else:
-                M=b-1-abs(b); I=quad(g,M,b,limit=800)[0]+quad(lambda t:g(1/t)/t**2,1/M,-1e-12,limit=800)[0]
+                I=tail(1/b,-1e-300,b) if b<0 else None
+            I=-I if (I is not None and False) else I
             arcs.append(dict(a=a,b=b,k=k,n=n,I=c*I,La=lim(a,+1,k,n),Lb=lim(b,-1,k,n)))
     return d,arcs
 def endpoints(d,arcs):

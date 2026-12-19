@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/claude/aztec-diamond-notes/hexagon/hex_abs.py", line 16, in <module>
+    B,_,_=cv.period_matrix(holes); sides,reps=unbounded_reps(cv); unb=[(float(np.arctan2(x[1],x[0])),x) for _,x in reps]
+          ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/claude/aztec-diamond-notes/hexagon/../code/gen_curve.py", line 178, in period_matrix
+    assert len(holes) == self.g, f"found {len(holes)} holes for genus {self.g}"
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: found 0 holes for genus 1

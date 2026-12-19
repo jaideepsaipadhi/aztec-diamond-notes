@@ -2297,3 +2297,13 @@ should coincide spread by 0.03), so the gauge transplant itself is unverified. O
   c1; (−3/2, 1, −1); (0, −½, 3/2)), at chance level (~0.13) and with unnatural coefficients — not credible.
 * Conclusion: in Kuijlaars' class ε is closed (§12.30, blind). For generic weights the split points at infinity enter in a way
   not captured by integer/half-integer tentacle combinations; the τ-function on R̂ for generic weights is needed to say which.
+
+## 12.33 Exact oval tracing; generic ε candidate found and falsified blind
+* unb.py fixed: a branch point at z = −1.0e-5 (hexw2) / 2.3e-6 (hexw) had been filtered out; with it the unbounded oval threads the
+  three z = 0 tentacles through two small loops and the full cycle integrates to 1 − 2e-9 (hexw2), 1 − 7e-9 (hexw). Family sums
+  ΣP∞ ≡ ΣP1 ≡ ΣP0 (mod 1) hold, as Abel requires. positions.py gives all 9 tentacles relative to R1.
+* Search (degree-0 combinations, Q over 6 adjugate points): e0 = D(Q_r0) + ½[u(P∞,1) + u(P∞,2) − u(P∞,0)] − ½ fits hexw2 and hexw
+  to 6e-5 and reduces correctly to the blind-confirmed Kuijlaars value (−0.3809) when the P∞ tentacles merge.
+* Blind tests: hexw6 (seed 11, Im τ = 1.31): window not in a clean facet at N = 27 or 54 (deconvolution residual 7e-3–2e-2) —
+  void. hexw7 (seed 20, σ = 0.6, Im τ = 0.7435, chosen on curve data only): predicted 0.07872, measured 0.07332 (clean fit, residual
+  1e-5). **Falsified** (error 5.4e-3). Generic ε remains open; Kuijlaars-class ε (§12.30) stands.
