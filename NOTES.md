@@ -2132,3 +2132,15 @@ n ∈ {−2..2}^9 with |n|_1 ≤ 4, c_u ∈ {0,±½,±1,±2}, both base tentacle
 zero within 1e-3 on both weight sets (chance ~2.4). Together with §12.15–16: ε is not a Z-combination (or ½Z) of the tentacle images,
 u(D_w00), and simple fractions. Next is not more search: ε has to be derived (theta characteristic / Riemann constant of R̂ and the
 normalisation of the window height functional), or measured on more weight sets so its dependence on the curve can be fitted.
+
+## 12.18 Unified reading of the step laws (towards the polygon conjecture)
+Path coordinates: corners P0=(0,0), P1=(b,0), P2=(b+c,c), P3=(b+c,a+c), P4=(c,a+c), P5=(0,a). Zig-zag through a corner (x,y):
+column X_x, row Y_y, diagonal K_{x−y}. The three laws, written per corner that moves:
+  b → b+1 : P1,P2,P3 move by (1,0):  ½[A(X_{b+c}) − A(K_{b+1})]       (column at P2/P3, diagonal at P1)
+  a → a+1 : P3,P4,P5 move by (0,1):  ½ + ½[A(K_{−a}) − A(Y_{a+c})]    (diagonal at P5, row at P3/P4)
+  c → c+1 : P2,P3,P4 move by (1,1):  ½[A(X_c) − A(Y_c)]  (a≡b≡0)      (column at P4, row at P2)
+  hexagon translated by (1,0) / (0,1) relative to the weights: A(X_0) − A(K_1) / A(K_0) − A(Y_0) (full weight).
+Pattern: when a side moves outward by one lattice step, the shift changes by half the Abel difference between the zig-zag newly
+crossed at one of its end corners and the zig-zag newly crossed at the other, each of the family transverse to the adjacent side;
+translating all six corners gives the full difference. This is the candidate rule for general lozenge polygons; not yet tested on a
+non-hexagonal domain. ε (§12.17) remains open.
