@@ -167,7 +167,7 @@ At tangency s_w = s_b the shift is 0, matching Theorem B. The gas/liquid positio
 **Lemma 5.** Let X lie in the liquid region or a gas facet, or in a frozen region near a regular arctic point, at positive distance from the top and left sides. Use the contours above: the η-region N meets A0 in an arc containing β,
 the ζ-region N' in an arc containing a. If s_b is in N, then K⁻¹(b,y) is a double integral plus single integrals over paths from intersections x of the two contours to an angle where g_{b,y} has no pole, and their conjugates.
 So its exponent is at most (level of the η-contour) − c_b. If s_w is in N', the same holds for K⁻¹(x,w) with c_w − (level of the ζ-contour). No condition X1 > p or Y > r is needed.
-*Proof for b.* Let C_b first cross A0 at a point s0 of N in (a,β). If the exact exponent of g_{b,y} at a is ≥ 0, this is the argument of Theorem B (paths to a or δ). If it is negative, a and β are poles and the formula contains
+*Proof for b.* Choose N so that a is not in N (its contour leaves A0 just to the right of a); otherwise the residue at a would be counted twice. Let C_b first cross A0 at a point s0 of N in (a,β). If the exact exponent of g_{b,y} at a is ≥ 0, this is the argument of Theorem B (paths to a or δ). If it is negative, a and β are poles and the formula contains
 −(1/2πi)∮_a g_{b,y}. Around a one can use C_b itself (a is the only pole inside), and subtracting the arc of C_b in N leaves the paths from x to δ; now H = −∞ at the neighbours g and δ. In both cases δ is available
 (its coefficient is Y > 0), so the estimate is uniform as X crosses the line X1 = p; there the integer exponent at a is what decides which case applies. Finally slide the crossing point from s0 to s_b inside N: ω has no
 ζ-pole at β. The proof for w is the mirror image (coefficient of g: X1 > 0). ∎
@@ -181,7 +181,8 @@ the turning point where the double critical point lies in (g,δ); then the same 
 
     z' = z + Σ_j s_{w_j} − Σ_i s_{b_i}.
 
-*Proof.* Z(A')/Z(A) = |det K⁻¹(b_i,w_j)|. By Theorem C(i) its entries are, up to row and column factors, S_z(s_{b_i}, s_{w_j})(1+o(1)). Fay's identity for k points gives
+*Proof.* Lemma 1 for k pairs: in M ∪ M' every path starting at a dent b_i leaves it by an edge of M, so it reaches white vertices by M-edges and can only end at a white dent. There are k disjoint paths, and
+|h' − h| ≤ k in the coupling. Next, Z(A')/Z(A) = |det K⁻¹(b_i,w_j)|. By Theorem C(i) its entries are, up to row and column factors, S_z(s_{b_i}, s_{w_j})(1+o(1)). Fay's identity for k points gives
 det S_z(s_{b_i}, s_{w_j}) = [θ(z')/θ(z)] ∏_{i<j} E(s_{b_i},s_{b_j})E(s_{w_j},s_{w_i}) / ∏_{i,j} E(s_{b_i},s_{w_j}) up to sign, which is not 0. So the matrix is invertible uniformly in n, the correction to K⁻¹ has rank k with the
 same bounds as before (in Step 1 bound R(x1,y2)R(x2,y1) entrywise by the levels), and the kernel S_z becomes S_{z'}(ζ,η)∏_i c_i(ζ)/c_i(η). ∎
 
@@ -195,7 +196,7 @@ det T. If b_i or w_j belongs to M*, every matching avoiding both has total stric
 inverse of the matrix over the remaining dents. So the kernel is, up to exponentially small terms, the one of Theorem D for the remaining dents. ∎
 
 **Theorem F (tangency).** Let the positions of b and w depend on n with s_b − s_w → 0 (exact tangency included). Then
-(i) K⁻¹(b,w) = J · ½ erfc(∓√(nr)) (1 + O(n^{−1/2}) relative to the larger of the two terms), upper sign for s_b < s_w, lower sign for s_b > s_w; J is then defined by its saddle u*. At tangency K⁻¹(b,w)/J → ½.
+(i) K⁻¹(b,w) = J · ½ erfc(∓√(nr)) (1 + O(n^{−1/2} + |s_b − s_w|)), upper sign for s_b < s_w, lower sign for s_b > s_w; J is then defined by its saddle u*. At tangency K⁻¹(b,w)/J → ½.
 (ii) For s_b − s_w = O(n^{−1/2}) and f in the liquid region or a gas facet, the law of the height at f in A' is within O(n^{−1/2}) in total variation of that in A.
 *Proof.* (i) Away from the common saddle the integrand is exponentially small. Near it use parallel vertical contours, the η-line to the left of the ζ-line. With α = |Λ_b''|/2, β' = Λ_w''/2 and δ = √n(s_b − s_w) one gets a positive
 constant times n^{−1/2}e^{n(c_w−c_b)} ∬ e^{−αx²−β'y²}(δ + i(x−y))⁻¹ dx dy = const·∫_0^∞ e^{−δt − t²(1/4α + 1/4β')} dt, continued analytically to δ ≤ 0, where it picks up the pole. This is erfc in δ, positive for every δ, and the exponent

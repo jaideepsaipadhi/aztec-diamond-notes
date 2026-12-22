@@ -2598,3 +2598,10 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem F (tang.py): at exact tangency (two-periodic, T=.63595, dents (3/8,1/4)) K^-1/J = .5631 .5453 .5321 .5262 at n=32,64,128,192; (value-1/2)*sqrt(n) = .357 .362 .363 .363. |R-1| = .0108 .0084 .0063 .0053.
   Near tangency the erfc formula has the right shape on both sides, with errors of order n^{-1/2} (.900 vs .884, .125 vs .100, .069 vs .058 at n=192).
 * This explains the near-tangent pair (1/2,1/8) of 12.53, whose misfit did not decrease: |R-1| there is governed by erfc/n^{-1/2} corrections at these n.
+
+## 12.58 Internal hostile read of Lemma 5 and Theorems D, E, F
+* Theorem F(i): error term was too good. Corrected to O(n^{-1/2} + |s_b - s_w|) (the exponent n*Delta^2*(...) equals n*r only to leading order in Delta).
+* Lemma 5: the choice "a not in N" was missing; without it the residue at a is counted twice.
+* Theorem D: Lemma 1 for k pairs of dents was used but not stated (k disjoint paths, each from a black to a white dent; |h'-h| <= k). Added.
+* Theorem E: no error found. Not covered: ties, tangent pairs in a larger family.
+* None of these changes a stated shift or a numerical comparison.
