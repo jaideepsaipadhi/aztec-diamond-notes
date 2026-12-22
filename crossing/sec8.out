@@ -1,0 +1,18 @@
+l 0.3 n 4 clean same side: 1.2e-03 1.0e-03 (x e^{2Mn}: 0.002 0.002) | across f by distance 2,4,6,8: 2e-02 6e-03 1e-02 | row at f by distance: 7e-03 5e-03 3e-03 | max row sum 0.030
+l 0.3 n 6 clean same side: 2.6e-03 2.6e-03 (x e^{2Mn}: 0.007 0.007) | across f by distance 2,4,6,8: 2e-02 8e-03 9e-03 8e-04 | row at f by distance: 7e-03 5e-03 3e-03 7e-04 | max row sum 0.033
+l 0.3 n 8 clean same side: 4.6e-04 4.6e-04 (x e^{2Mn}: 0.002 0.002) | across f by distance 2,4,6,8: 2e-02 8e-03 1e-02 1e-03 | row at f by distance: 7e-03 6e-03 4e-03 5e-04 | max row sum 0.033
+l 0.3 n 10 clean same side: 9.5e-04 9.5e-04 (x e^{2Mn}: 0.005 0.005) | across f by distance 2,4,6,8: 2e-02 8e-03 1e-02 1e-03 | row at f by distance: 7e-03 6e-03 4e-03 5e-04 | max row sum 0.034
+l 0.3 n 12 clean same side: 2.0e-04 2.0e-04 (x e^{2Mn}: 0.002 0.002) | across f by distance 2,4,6,8: 2e-02 8e-03 1e-02 1e-03 | row at f by distance: 6e-03 6e-03 4e-03 7e-04 | max row sum 0.034
+l 0.3 n 14 clean same side: 3.8e-04 3.8e-04 (x e^{2Mn}: 0.004 0.004) | across f by distance 2,4,6,8: 2e-02 8e-03 1e-02 1e-03 | row at f by distance: 6e-03 6e-03 4e-03 6e-04 | max row sum 0.034
+l 0.7 n 4 clean same side: 3.6e-03 2.8e-03 (x e^{2Mn}: 0.007 0.006) | across f by distance 2,4,6,8: 6e-02 2e-02 3e-02 | row at f by distance: 2e-02 2e-02 6e-03 | max row sum 0.085
+l 0.7 n 6 clean same side: 5.4e-03 5.4e-03 (x e^{2Mn}: 0.015 0.015) | across f by distance 2,4,6,8: 7e-02 3e-02 2e-02 3e-03 | row at f by distance: 2e-02 1e-02 6e-03 1e-03 | max row sum 0.094
+l 0.7 n 8 clean same side: 1.3e-03 1.2e-03 (x e^{2Mn}: 0.005 0.005) | across f by distance 2,4,6,8: 7e-02 2e-02 3e-02 3e-03 | row at f by distance: 2e-02 2e-02 7e-03 2e-03 | max row sum 0.096
+l 0.7 n 10 clean same side: 2.0e-03 2.0e-03 (x e^{2Mn}: 0.011 0.011) | across f by distance 2,4,6,8: 7e-02 2e-02 3e-02 3e-03 | row at f by distance: 2e-02 2e-02 7e-03 1e-03 | max row sum 0.098
+l 0.7 n 12 clean same side: 5.3e-04 5.3e-04 (x e^{2Mn}: 0.004 0.004) | across f by distance 2,4,6,8: 7e-02 2e-02 3e-02 3e-03 | row at f by distance: 2e-02 2e-02 8e-03 2e-03 | max row sum 0.099
+l 0.7 n 14 clean same side: 7.8e-04 7.8e-04 (x e^{2Mn}: 0.009 0.009) | across f by distance 2,4,6,8: 7e-02 2e-02 3e-02 3e-03 | row at f by distance: 2e-02 2e-02 8e-03 2e-03 | max row sum 0.100
+l 0.4j n 4 clean same side: 1.4e-03 1.3e-03 (x e^{2Mn}: 0.003 0.003) | across f by distance 2,4,6,8: 2e-02 7e-03 1e-02 | row at f by distance: 8e-03 6e-03 5e-03 | max row sum 0.034
+l 0.4j n 6 clean same side: 3.8e-03 3.8e-03 (x e^{2Mn}: 0.011 0.011) | across f by distance 2,4,6,8: 3e-02 9e-03 1e-02 9e-04 | row at f by distance: 9e-03 5e-03 5e-03 1e-03 | max row sum 0.038
+l 0.4j n 8 clean same side: 6.0e-04 6.0e-04 (x e^{2Mn}: 0.002 0.002) | across f by distance 2,4,6,8: 3e-02 9e-03 1e-02 1e-03 | row at f by distance: 8e-03 7e-03 6e-03 6e-04 | max row sum 0.038
+l 0.4j n 10 clean same side: 1.4e-03 1.4e-03 (x e^{2Mn}: 0.008 0.008) | across f by distance 2,4,6,8: 3e-02 9e-03 1e-02 1e-03 | row at f by distance: 8e-03 7e-03 6e-03 8e-04 | max row sum 0.039
+l 0.4j n 12 clean same side: 2.5e-04 2.5e-04 (x e^{2Mn}: 0.002 0.002) | across f by distance 2,4,6,8: 3e-02 9e-03 1e-02 1e-03 | row at f by distance: 7e-03 7e-03 6e-03 8e-04 | max row sum 0.039
+l 0.4j n 14 clean same side: 5.5e-04 5.5e-04 (x e^{2Mn}: 0.006 0.006) | across f by distance 2,4,6,8: 3e-02 9e-03 1e-02 1e-03 | row at f by distance: 7e-03 7e-03 6e-03 7e-04 | max row sum 0.039

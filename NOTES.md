@@ -2631,3 +2631,12 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem G (PROOF.md): proof for two-periodic weights, central face, |l| small, one pair. Independent of Berggren–Nicoletti's lemmas. Not covered: "deep" weights, several pairs, l = .7, although the numbers suggest it holds there too.
 * Checks: parametrix.py (error entries of the approximate inverse on the upper half of the axis, sampled): 7.0e-2 1.3e-2 2.5e-3 5.1e-4 at n=8,16,24,32; times e^{2Mn}: .28 .21 .16 .13. symcheck.py: ingredients of the lemma for T=.15...4.
 * Two slips caught while writing: (1) assumed the inner oval always lies above the level of the dent (false; replaced by reflection); (2) first stated the error with kappa=2M; the single integrals decay at their own rate, so only "some kappa > 0".
+
+## 12.62 Hostile check of Theorem G (Section 8 of the draft): full matrix P and error matrix, n <= 14
+* sec8.py, sec8c.py, sec8d.py build P for the whole diamond (two-periodic, T=.5) and E = K_l P - 1.
+* Confirmed: untwisted P is the exact inverse (6e-15); rows of E away from the axis vanish (1e-15 ... 1e-11); K_l^-1 = P(1+E)^-1; same-side entries of E are O(e^{-2Mn}); the part across f decays with the distance; row sums of |E| are bounded
+  (.03 at l=.3, .10 at l=.7, .04 at l=.4i). So 1+E is invertible by the Neumann series even at l=.7.
+* Confirmed: P(b,axis) e^{n(M+c_b)} and E(axis,w) e^{-n(c_w-M)} stay bounded for (p,r) in {1/4,3/4}^2.
+* CORRECTIONS: (1) the orientation of the matrix twist has to be opposite to the one first coded; with the wrong sign the same-side entries are of order 1 and grow. The draft now states the orientation. (2) The row of the one white vertex
+  next to f has one twisted and one untwisted edge; its entries do not decay with n but are local and O(l). The proof overlooked this row; the conclusion is unchanged.
+* Remark added: several dents, all segments crossing, two-periodic weights: same proof.
