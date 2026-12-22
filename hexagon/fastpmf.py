@@ -1,8 +1,8 @@
 """Exact window pmf via M(t)=L W(t) R: det M(t)/det M(0) = det(I + (W(t)-W(0)) G), G = R M(0)^-1 L computed once in arb."""
 import numpy as np, sys, time
 from flint import arb, arb_mat, ctx
-def pmf(wh,wv,a,b,c,X0,Y0,K=243,prec=None,robust=0):
-    ctx.prec=prec or max(1500,30*(a+b+c)); W=b+c; Y=a+c          # y in 0..a+c-1
+def pmf(wh,wv,a,b,c,X0,Y0,K=243,prec=None,robust=0,ends=None):
+    ctx.prec=prec or max(1500,30*(a+b+c)); W=b+c; ends=ends or [c+j for j in range(a)]; Y=max(ends)+1          # y in 0..a+c-1
     H=[[arb(float(wh[x][y])) for y in range(3)] for x in range(3)]; V=[[arb(float(wv[x][y])) for y in range(3)] for x in range(3)]
     def fwd(rows,x0,x1):                                            # row vectors, columns x0->x1
         for x in range(x0+1,x1+1):
@@ -21,7 +21,7 @@ def pmf(wh,wv,a,b,c,X0,Y0,K=243,prec=None,robust=0):
     xL,xR=X0-1,X0+8
     L=fwd([[arb(1) if y==i else None for y in range(Y)] for i in range(a)],0,xL)
     # backward: cols[j][y] = weight from (xR,y) to end (W,c+j)
-    cols=[[arb(1) if y==c+j else None for y in range(Y)] for j in range(a)]
+    cols=[[arb(1) if y==ends[j] else None for y in range(Y)] for j in range(a)]
     for x in range(W,xR,-1):
         h,v=H[(x-1)%3],V[(x-1)%3]; new=[]
         for r in cols:
