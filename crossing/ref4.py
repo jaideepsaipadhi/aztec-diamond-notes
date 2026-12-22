@@ -6,7 +6,7 @@ from fock import *
 from ref1 import facet
 from ref3pos import pos
 def solve(par,n,y,xs):          # column K^-1(.,y), y=(i,j) white; shooting
-    f=F(*par); ctx.prec=30*n+400; M,W,B=K(f,n); M=M.tocsr(); nc=n+1; Z=arb(0); kk=lambda i,j,a,b: arb(float(M[W[i,j],B[i+a,j+b]])); prev=None; keep={}
+    f=F(*par); ctx.prec=20*n+400; M,W,B=K(f,n); M=M.tocsr(); nc=n+1; Z=arb(0); kk=lambda i,j,a,b: arb(float(M[W[i,j],B[i+a,j+b]])); prev=None; keep={}
     for i in range(0,2*n+1,2):
         cur=[]
         if i<2*n: r=np.array([Z]*nc,dtype=object); r[i//2]=arb(1); cur.append(r)

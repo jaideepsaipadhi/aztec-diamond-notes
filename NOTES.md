@@ -2578,3 +2578,12 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * GAP (repaired): cusps of the facet were not excluded from the average in Step 1.
 * Re-read without finding an error: Lemmas 1, 2, 3; Theorem A; Theorem B; Theorem C(i); the exponent n|Lam''|^3 >= c n^{1/2} in regime I; the rank-one bound against BN's product bounds.
 * Not checked by me: BN's lemmas themselves; that their averages over the facet may include faces at distance n^{-2/3+1/100} from its edge (needed for A in Step 1; follows from their Lemma 3.8 by the same covariance argument).
+
+## 12.56 Lemma 4(b) tested; rectangle condition removed; several dents (Theorem D)
+* Lemma 4(b) (ref5.py, exact K^-1 in high precision, exact finite-n exponents, n=50,100,200). log|K| minus loop value, non-interlaced pairs: -11.2 -6.3 -11.8; -10.1 -7.4 -11.5; -5.62 -5.90 -7.21 (two-periodic, the cleanest);
+  control pair (a): -3.27 -3.38 -3.64, as a loop term with prefactor n^{-1/2} should. log|K| minus the bound of (b) does not grow: ..., -5.30 -5.22 -5.79. Supports (b); the two unsymmetric pairs fluctuate a lot.
+  (ref4.py, slopes with rounded positions, could not separate the two rates in (b).)
+* Lemma 5: no condition on where the bubble sits relative to the dents. Theorems B and C(ii) extended accordingly. The blind tests of 12.53 at (5/8,5/8), (3/4,1/2) had the centre outside the old rectangle.
+* Theorem D: k black + k white dents, all s_w < all s_b: shift = sum s_w - sum s_b. BLIND TEST k=2 (prereg_multi.json, 5e0627f; no free parameter), complex misfit n=32,64,128:
+    two-periodic .0149 .0118 .0074; .0104 .0070 .0042; .0509 .0315 .0168;  unsymmetric .210 .118 .057; .164 .085 .053; .221 .118 .062.
+  All six decrease by a factor 1.4-2.1 per doubling; still 5-6% off at n=128 for the unsymmetric weights.

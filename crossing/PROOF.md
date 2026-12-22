@@ -109,7 +109,8 @@ strictly between its two maxima. By interlacing U contains at most one of the mi
 maxima of Λ_X1 gives −gap(X1).
 (b) They do not interlace. Slide a crossing point on A1 from case (a) past its neighbour: the loop is cut at the new intersections, and what is left are paths from an intersection x through the zeros of g on A0 to σx.
 At x, Λ_X2 − Λ_X1 ≤ m(X2) − M(X1), so Lemma 2 bounds them like the double integral. ∎
-(ref3.py: in (a) no violation among all pairs of grid points for 12 weight sets. In (b) the loop integral alone would be too large for some pairs near different cusps, so the case distinction is needed.)
+(ref3.py: in (a) no violation among all pairs of grid points for 12 weight sets. In (b) the loop integral alone would be too large for some pairs near different cusps, so the case distinction is needed; ref5.py: for three
+such pairs, n = 50, 100, 200, the exact entry falls away from the loop value and stays below the bound claimed here.)
 
 **Step 1, only faces next to the boundary of the facet matter.** Fix ρ > 0 and let F be the faces of the gas facet at distance ≥ n^{−2/3+1/100} from its boundary and ≥ ρ from its cusps. Take edge faces f_j in F at distance
 n^{−2/3+1/100} from regular boundary points, and f in F. Let f, g in F and f_j, f_k be joined by two paths in F, f_j to f and f_k to g, at distance ≥ n^{−1/16} from each other. Then
@@ -162,9 +163,31 @@ With Step 1, and [BN]'s identification of these limits for A with the moments of
 
 At tangency s_w = s_b the shift is 0, matching Theorem B. The gas/liquid position of f plays no role in the shift: it is the distance on the outer oval between the two critical points.
 
+## Lemma 5 (removing the rectangle) and extensions
+**Lemma 5.** Let X lie in the liquid region or a gas facet, or in a frozen region near a regular arctic point, at positive distance from the top and left sides. Use the contours above: the η-region N meets A0 in an arc containing β,
+the ζ-region N' in an arc containing a. If s_b is in N, then K⁻¹(b,y) is a double integral plus single integrals over paths from intersections x of the two contours to an angle where g_{b,y} has no pole, and their conjugates.
+So its exponent is at most (level of the η-contour) − c_b. If s_w is in N', the same holds for K⁻¹(x,w) with c_w − (level of the ζ-contour). No condition X1 > p or Y > r is needed.
+*Proof for b.* Let C_b first cross A0 at a point s0 of N in (a,β). If the exact exponent of g_{b,y} at a is ≥ 0, this is the argument of Theorem B (paths to a or δ). If it is negative, a and β are poles and the formula contains
+−(1/2πi)∮_a g_{b,y}. Around a one can use C_b itself (a is the only pole inside), and subtracting the arc of C_b in N leaves the paths from x to δ; now H = −∞ at the neighbours g and δ. In both cases δ is available
+(its coefficient is Y > 0), so the estimate is uniform as X crosses the line X1 = p; there the integer exponent at a is what decides which case applies. Finally slide the crossing point from s0 to s_b inside N: ω has no
+ζ-pole at β. The proof for w is the mirror image (coefficient of g: X1 > 0). ∎
+In the liquid region and in gas facets the contours end near the angles, so N contains [a+,g−] and N' contains [δ+,β−] on A0, hence s_b and s_w always. At the frozen end of a cut to the bottom side choose the end on the side of
+the turning point where the double critical point lies in (g,δ); then the same is true.
+
+**Theorem B, extended.** If s_b < s_w, the conclusion of Theorem B holds for every f in the liquid region or in a gas facet, wherever it lies relative to b and w. (Take a cut through the liquid region to the bottom side.)
+**Theorem C(ii), extended.** The assumption that part of the boundary of the facet lies in (p,1)×(r,1) can be dropped.
+
+**Theorem D (several dents).** Let b_1..b_k be black dents on the top side and w_1..w_k white dents on the left side, at distinct fixed positions, with every s_{w_j} < every s_{b_i}. Then (i) and (ii) of Theorem C hold with
+
+    z' = z + Σ_j s_{w_j} − Σ_i s_{b_i}.
+
+*Proof.* Z(A')/Z(A) = |det K⁻¹(b_i,w_j)|. By Theorem C(i) its entries are, up to row and column factors, S_z(s_{b_i}, s_{w_j})(1+o(1)). Fay's identity for k points gives
+det S_z(s_{b_i}, s_{w_j}) = [θ(z')/θ(z)] ∏_{i<j} E(s_{b_i},s_{b_j})E(s_{w_j},s_{w_i}) / ∏_{i,j} E(s_{b_i},s_{w_j}) up to sign, which is not 0. So the matrix is invertible uniformly in n, the correction to K⁻¹ has rank k with the
+same bounds as before (in Step 1 bound R(x1,y2)R(x2,y1) entrywise by the levels), and the kernel S_z becomes S_{z'}(ζ,η)∏_i c_i(ζ)/c_i(η). ∎
+
 ## Limits
 * One angle per strand family; several angles per family should work with intervals for points, not written.
-* f in (p,1)×(r,1); dents at fixed macroscopic distance from the corner; the crossing point s_b = s_w itself is not treated.
-* Before the crossing P goes round the bubble with positive probability; the shift is Theorem C; (ii) uses the lemmas of Berggren–Nicoletti as a black box and needs their assumptions and part of the bubble's
-  edge inside (p,1)×(r,1). Other positions of the bubble relative to the dents should follow with other cuts; not written.
+* Dents at fixed macroscopic distance from the corner; the crossing point s_b = s_w itself is not treated; mixed families of crossed and uncrossed pairs are not treated.
+* Theorem C(ii) uses the lemmas of Berggren–Nicoletti as a black box and needs their assumptions on the weights.
+* Dents on the bottom and right sides are not written (same argument at each corner).
 * Lemma 1 holds for the hexagon too. The bounds used for Theorems A and B do not, since the finite-size kernel there is not explicit.
