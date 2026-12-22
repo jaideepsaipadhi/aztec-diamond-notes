@@ -2392,3 +2392,19 @@ The four pre-registered predictions were MISSED. The deconvolution assumes the r
 not have (excess fluctuation), so e is not reliably measured there. Two readings remain: (i) the bubble shrinks as sides become
 unequal and the 9x9 window reaches its edge (then errors must fall at larger N, fixed shape); (ii) the cut changes type (ramified, as
 van Horssen–Kuijlaars warn) and the law fails. Not decided.
+
+## 12.42 Unequal hexagons: gas centre has a sharp boundary, predicted blind (Kuijlaars class)
+* fastpmf.py: det M(θ)/det M(0) = det(I + (W(θ)−W(0))G), G = R M(0)^{-1} L computed once in arb. ~1.7 s instead of ~7 min at N=54;
+  equals old runs to 1e-14. CAUTION: double-precision determinants failed for kc_4.0 at N=108, |δ| large (negative variances);
+  robust= option (acb, error bounds) fixes it. No negative probabilities in the other stored runs.
+* Shape 8:9:10 (hexw4), closed form with no refit: errors −6.9e-4, −8.0e-5, −1.0e-5 at N scale 1, 2, 3. Law holds as N grows.
+* Criterion (heuristic, not proved): F(x) = Re∫ω on the bounded oval of C/(2Z+τZ), charges −(a+b)/2, +(b+c)/2, −(a+c)/2 at 1/6, 1/2, 5/6
+  (opposite on the other sheet), modes n odd weighted 1/(n sinh(πn Im τ/2)). Centre is gas iff F has 6 real zeros. Derived after
+  seeing hexw4; blind for the other two sets (prereg_phase.txt, commit 1722165). Threshold in c for (54,54,54+δ); "seen" = where
+  excess local variance switches from falling to rising between N=54 and N=108:
+    hexw4   +10.81 / −25.43    seen  +10..+12  / −24..−30   (used to find the criterion)
+    kc_4.0  +20.21 / −39.51    seen  +20..+21  / −40..−42   BLIND
+    kc_1.5   +7.70 / −19.35    seen   +8..+9   / −20..−22   BLIND
+  Three of the four blind brackets sit just outside the predicted value (by under 1 unit in 54), consistent with but not proving a finite-size drift.
+* Explains §12.41: (45,54,60) and (46,53,61) are past the boundary for hexw4, so there is no gas bubble at the centre and the
+  closed form does not apply. hexw2 (generic) at those shapes is not covered by the criterion.
