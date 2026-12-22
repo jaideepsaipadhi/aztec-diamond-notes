@@ -2377,3 +2377,18 @@ Same weights rerun at N = 36 and 54 (three exact runs each; windows (33,33), (51
   (1.5,0.7)  −0.40508     −0.40473   −0.40510   −0.40508    3.5e-4, 2e-5, <1e-5
 So the formula matches all six measured members of the class to ~1e-5 once N is large enough. (N=27 values shifted by ½.)
 Hence size-independence of e0 holds only up to corrections that are visible at N = 27 when the bubble is small.
+
+## 12.41 Non-regular hexagons: law holds where the window is clean; strongly unequal shapes undecided
+Prediction = closed form with e0 from (54,54,54) only. The four strong shapes were pre-registered (prereg_nonreg.json, commit 4030464)
+with window (54,48); the two mild ones (prediction e0 exactly) were stated before running but not committed.
+  weights shape        predicted   measured (mod 1)  error     Fourier residual   main-peak sd (base)
+  hexw4  (51,54,57)    −0.38092    −0.38092          <1e-5     4.5e-6             5.3834 (5.3833)   clean PASS
+  hexw4  (48,54,60)    −0.38092    −0.38161          7e-4      2.0e-3             5.446             marginal
+  hexw4  (45,54,60)    +0.11908    +0.15501          0.036     2.4e-3             5.454             kernel mismatch
+  hexw4  (46,53,61)    −0.04759    −0.17197          0.124     7.2e-3             5.595             kernel mismatch
+  hexw2  (45,54,60)    +0.35164    +0.36853          0.017     4.0e-2             6.554 (5.447)     kernel mismatch
+  hexw2  (46,53,61)    +0.12482    +0.26605          0.141     2.7e-2             6.181             kernel mismatch
+The four pre-registered predictions were MISSED. The deconvolution assumes the regular-hexagon local kernel, which these windows do
+not have (excess fluctuation), so e is not reliably measured there. Two readings remain: (i) the bubble shrinks as sides become
+unequal and the 9x9 window reaches its edge (then errors must fall at larger N, fixed shape); (ii) the cut changes type (ramified, as
+van Horssen–Kuijlaars warn) and the law fails. Not decided.
