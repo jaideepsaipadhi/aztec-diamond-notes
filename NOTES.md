@@ -2499,3 +2499,22 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
     not crossed (predicted 0): B(20,48) +.0120 (gap only −.02, slow), B(10,20) +.0022, C(30,20) −.0036.
   Largest miss when crossed 7.1e-4. Close to crossing convergence is slow: B(20,48) went .0177 -> .0120 and is not settled.
 * Not tested: other pairs at a corner than types B and C; dents with d > 1 here; dents at O(1) distance from a corner. Not proved.
+
+## 12.50 Why dents cancel past the crossing: one inverse-Kasteleyn entry, two competing terms; decay rate with no free parameter
+* Exact (standard minor identity): let U = hexagon with the two outer strips added and no dents. The two-dent region R is U minus one white
+  and one black triangle, so Z_R(θ)/Z_U(θ) = ± (K_U(θ)^{-1})(ρ,α), θ = twist round the gas bubble. (kernel.py asserts the set identity.)
+* Heuristic (steepest descent on the double integral expected for K^{-1}, not proved): two terms.
+    round-the-bubble term: saddles s_R, s_L separately, depends on θ;
+    direct term: residue at u = v, exponent Φ_R − Φ_L. The non-rational parts of the two actions cancel, so this is a combination of
+    dlog z, dlog λ, with its own critical point u* between s_L and s_R. It does not depend on θ (up to a fixed integer height shift).
+  The residue is picked up exactly when s_L and s_R cross, and then dominates by exp(N r):
+    **r = |∫_{u*}^{s_R} dΦ_R| + |∫_{u*}^{s_L} dΦ_L|**   (rate.py; nothing fitted).
+* Consequence: past the crossing the law of the bubble height in R is that of U, shifted by an integer, up to e^{-rN}. So the positions of the dents
+  drop out and only the strip (reference-tentacle) terms remain: this is the crossing rule of 12.49.
+* Test 1, hexs102, the 9 positions of 12.49. θ-dependence of the ratio at N=54/108/162: crossed pairs decay (C(6,48): 1.7e-7, 1.6e-10, 1.7e-13;
+  B(6,50): 2.1e-5, 4.4e-8, 3.6e-10); uncrossed pairs stay at .022, .069, .011. Rates agree with r, but scatter up to ~20% per step, which I attribute
+  to k mod 3 changing with N (prefactor). These rates were measured before the formula was computed.
+* Test 2, BLIND (prereg_rate.json, 2c12d31): 12 new crossed pairs, all k multiples of 3, hexw2 and hexs102. Measured with an assumed N^{-1/2} prefactor
+  from N=108 -> 162: all 12 within 1.6% of r, 11 within 1%, 6 within 0.3% (r from .036 to .086).
+* To make this a proof one needs: the double-integral formula for K_U^{-1} on U (periodic weights, strips added), steepest descent with a boundary
+  saddle for each dent, and a non-vanishing leading coefficient of the direct term. None of these has been done here.

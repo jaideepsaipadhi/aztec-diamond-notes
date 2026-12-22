@@ -1,0 +1,15 @@
+done 54
+done 108
+done 162
+hexw2 B 6 45     predicted 0.04560 measured 0.04471 0.04527  values 2.68e-04 1.69e-05 1.20e-06
+hexw2 B 9 48     predicted 0.05037 measured 0.04987 0.05018  values 2.15e-04 1.03e-05 5.60e-07
+hexw2 B 3 45     predicted 0.06476 measured 0.06288 0.06417  values 6.64e-05 1.57e-06 4.02e-08
+hexw2 C 9 48     predicted 0.06664 measured 0.06715 0.06671  values 5.01e-07 9.42e-09 2.10e-10
+hexw2 C 6 42     predicted 0.03560 measured 0.03436 0.03505  values 2.32e-06 2.56e-07 3.15e-08
+hexw2 C 9 45     predicted 0.04038 measured 0.04014 0.04017  values 2.29e-06 1.85e-07 1.73e-08
+hexs102 B 6 45   predicted 0.05375 measured 0.05355 0.05367  values 5.08e-04 1.99e-05 8.96e-07
+hexs102 B 9 48   predicted 0.04593 measured 0.04560 0.04579  values 7.63e-04 4.60e-05 3.17e-06
+hexs102 B 3 45   predicted 0.08562 measured 0.08549 0.08560  values 8.07e-05 5.64e-07 4.53e-09
+hexs102 C 9 48   predicted 0.08269 measured 0.08334 0.08288  values 1.61e-06 1.27e-08 1.18e-10
+hexs102 C 6 42   predicted 0.04781 measured 0.04810 0.04787  values 9.47e-06 4.99e-07 3.07e-08
+hexs102 C 9 45   predicted 0.05206 measured 0.05260 0.05220  values 8.21e-06 3.39e-07 1.65e-08
