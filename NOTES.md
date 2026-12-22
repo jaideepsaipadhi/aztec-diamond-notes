@@ -2185,6 +2185,7 @@ at N = 54; a periodic (Abel) term would make the k=30 and k=27 shifts equal at e
 limit-shape term (first variation of F1) + Abel corner terms.
 
 ## 12.23 Where the smooth term must come from (reasoning, no new runs)
+> **UPDATE (22 Dec 2026): for notches of fixed depth this is now tested without a limit-shape solver, see §12.43. The claim below that it cannot be tested holds only for macroscopic notches.**
 For zig-zag-bounded (AZ) domains the "smooth" velocity term is itself an Abel combination: in the Aztec diamond 16V is the period
 average of the one-step law, i.e. a sum of tentacle images. A notch with a concave corner is different: in the Kenyon–Okounkov /
 Bobenko–Bobenko picture a concave boundary corner maps to a point on the real oval X0 of R̂ whose location is fixed by the limit
