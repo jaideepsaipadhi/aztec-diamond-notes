@@ -1,0 +1,13 @@
+hexw4 Im tau 0.7176 c-54 thresholds: +10.81 -25.43
+kc_4.0 Im tau 0.4974 c-54 thresholds: +20.21 -39.51
+kc_1.5 Im tau 0.8308 c-54 thresholds: +7.70 -19.35
+hexw4 (51, 54, 57) GAS
+hexw4 (48, 54, 57) GAS
+hexw4 (48, 54, 60) GAS
+hexw4 (45, 54, 60) not gas
+hexw4 (46, 53, 61) not gas
+hexw4 (45, 54, 63) not gas
+hexw4 (54, 54, 63) GAS
+hexw4 (63, 54, 54) GAS
+hexw4 (54, 63, 54) GAS
+hexw4 (54, 54, 66) not gas
