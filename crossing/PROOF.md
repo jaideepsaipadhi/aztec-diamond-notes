@@ -1,72 +1,82 @@
-# Two boundary dents on the periodic Aztec diamond: the crossing theorem
+# Two boundary dents on the periodic Aztec diamond: crossing theorem and bubble height
 
-**Status.** Written argument, numerically checked, not refereed. Input taken from the literature: the exact inverse Kasteleyn formula
-(Boutillier–de Tilière; Berggren–Borodin–George arXiv 2605.03896, eq. (4.5)). No search has been made for an earlier version of the theorem.
+**Status.** Written argument, numerically checked, not refereed; no search made for earlier versions. Input from the literature: the exact inverse Kasteleyn formula
+(Boutillier–de Tilière; Berggren–Borodin–George arXiv 2605.03896, eq. (4.5)). This version removes hypothesis (H) of the first version (51bc6cc).
 
 ## Setting
-Σ = C/(Z+iTZ), outer oval A0 = R/Z, inner oval A1 = {Im u = T/2}, Σ+ the annulus between them, σ = complex conjugation.
-E(x,u) = θ1(u−x)/θ1'(0), θ = θ3. Fock weights with angles a < β < g < δ < a+1 on A0 and t real (quarter-spaced angles: the two-periodic
-Aztec diamond). Size n, vertices as in `fock.py`. Dents: a black vertex b on the top side at distance 2np from the top-left corner, a white vertex
-w on the left side at distance 2nr from it, 0 < p, r < 1 fixed. A = Aztec diamond, A' = A minus {b,w}; |K⁻¹(b,w)| = Z(A')/Z(A).
+Σ = C/(Z+iTZ), outer oval A0 = R/Z, inner oval A1 = {Im u = T/2}, Σ+ the closed annulus between them, σ = conjugation. E(x,u) = θ1(u−x)/θ1'(0), θ = θ3.
+Fock weights, one angle per strand family, a < β < g < δ < a+1 on A0, t real (quarter-spaced angles: the two-periodic Aztec diamond).
+Size n. Position X = (X1,Y) in [0,1]²: X1 from the left side, Y from the top. Dents: black b at (p,0), white w at (0,r), 0 < p,r < 1. A the diamond, A' = A minus {b,w}.
 
-    Λ_b = p log|E(a,·)| + (1−p) log|E(g,·)| − log|E(δ,·)|
-    Λ_w = log|E(g,·)| − r log|E(β,·)| − (1−r) log|E(δ,·)|,      h = Λ_w − Λ_b.
+    Λ_X = X1 log|E(a,·)| + (1−X1) log|E(g,·)| − Y log|E(β,·)| − (1−Y) log|E(δ,·)|,   Λ_b = Λ_(p,0),  Λ_w = Λ_(0,r),   h = Λ_w − Λ_b.
 
-The coefficients in each sum add to 0 and the angles are real, so Λ_b, Λ_w, h are single-valued harmonic functions on Σ off the angles, σ-invariant.
+Coefficients sum to 0 and angles are real, so these are single-valued, harmonic off the angles, σ-invariant.
+s_b = the maximum of Λ_b on (a,g), s_w = the minimum of Λ_w on (δ−1,β), u* = the minimum of h on (a,β); each is the only critical point of its function there
+(3, 3, 4 zeros in all, at least two on A1; h has its remaining one in (g,δ)). c_b = Λ_b(s_b), c_w = Λ_w(s_w).
+For x black, y white, g_{x,y} is the whole-plane form: a bounded prefactor times exp n(Λ_y − Λ_x + i·conj). J = −(1/2πi)∮_a g_{b,w}.
 
-**Critical points.** Each is the real part of a form with 3 (for h: 4) simple poles, so it has 3 (4) zeros. At least two lie on A1 (max and min there).
-* Λ_b → −∞ at both ends of (a,g): the remaining zero s_b is there, the maximum of Λ_b on (a,g).
-* Λ_w → +∞ at both ends of (δ−1,β): the remaining zero s_w is there, the minimum of Λ_w on (δ−1,β).
-* h → +∞ at a, β and −∞ at g, δ: one zero u* in (a,β), the minimum there; one zero v* in (g,δ), the maximum there.
-Put c_b = Λ_b(s_b), c_w = Λ_w(s_w), J = −(1/2πi)∮_a g_{b,w}, where g_{b,w} = O(1)·exp n(h + i·conjugate) is the whole-plane one-form.
+**Theorem A.** r := [Λ_b(s_b) − Λ_b(u*)] + [Λ_w(u*) − Λ_w(s_w)] > 0 whenever s_b ≠ s_w.
+(1) If s_b < s_w: K⁻¹(b,w) = J(1 + O(√n e^{−nr})), J ≍ n^{−1/2} e^{n h(u*)}.  (2) If a < s_w < s_b < β: K⁻¹(b,w) = O(e^{n(c_w−c_b)}).
 
-## Theorem
-Assume (H): h(v*) < h(u*).
-1. If s_b < s_w then K⁻¹(b,w) = J (1 + O(√n e^{−n r0})), J ≍ n^{−1/2} e^{n h(u*)}, with r0 = min( r, h(u*) − h(v*) ) and
-   **r = [Λ_b(s_b) − Λ_b(u*)] + [Λ_w(u*) − Λ_w(s_w)] > 0**.
-2. If s_w < s_b and both lie in (a,β), then K⁻¹(b,w) = O(e^{n max(c_w − c_b, h(v*))}), exponentially smaller than J.
-(H) holds automatically for quarter-spaced angles.
+**Theorem B.** Let s_b < s_w and let f be a face at a fixed position in the open rectangle (p,1)×(r,1). Heights in A and A' are normalised on the bottom-right part of the boundary.
+Then for every ε > 0, the total variation distance between the laws of the height at f in A and in A' is O(e^{−n(r−ε)}).
+In particular the dents leave the law of the bubble height, including its discrete-Gaussian shift, unchanged up to an exponentially small error.
 
-J depends only on the weights and on b, w, not on the rest of the domain: past the crossing Z(A')/Z(A) is a local quantity.
+## Lemma 1 (swap coupling; any finite planar bipartite graph with positive weights, b and w on the outer face)
+There is a coupling of random tilings M of A and M' of A' and a simple path P from b to w such that the heights differ by one unit, of fixed sign, on the side of P away from
+the reference arc, and agree on the other side. So with q(f) = P(P separates f from the reference arc),
 
-## Proof
-**Step 0, exact formula.** K⁻¹(b,w) = −∬ ω_{b,w}(ζ,η) + J, ζ on a small circle round a, η on a small disjoint circle round β. Here
-|ω| ≤ C |E(ζ,η)|⁻¹ exp n(Λ_w(η) − Λ_b(ζ)) away from the angles, C independent of n: the denominator θ(−t+D) has a real argument, so it is bounded below.
-In ζ the poles are a, g; in η they are β, δ; besides these only the diagonal ζ = η.
+    TV(h(f), h'(f)) ≤ q(f) = |E h'(f) − E h(f)|.
 
-**Step 1, dominance is automatic.** u* lies in (a,β), which is contained in both (a,g) and (δ−1,β). So Λ_b(u*) ≤ c_b and Λ_w(u*) ≥ c_w, with both equalities only
-if s_b = u* = s_w. Hence c_w − c_b < h(u*), i.e. r > 0.
+*Proof.* Take M, M' independent. M ∪ M' consists of double edges, loops, and one path P from b to w (b and w are covered only by M). Given the superposition, P is split between M and M' in
+the only possible way, and each loop is split in one of two ways, independently with probability 1/2, since swapping a loop does not change the product of weights.
+Let M' use on every loop the same choice as M instead of the opposite one: both marginals are unchanged, and the tilings now differ only along P. ∎
 
-**Step 2, contours.** Let Ω = {Λ_b > c_b}. By the maximum principle every component of Ω contains a point where Λ_b = +∞, and δ is the only one, so Ω is connected.
-Near s_b, Ω has two sectors, exchanged by σ. Join s_b to δ inside Ω and fold the path into Σ+ by σ (Ω is σ-invariant): this gives p_b ⊂ Σ+ from s_b to δ with
-Λ_b ≥ c_b. In the same way {Λ_w < c_w} is connected, g being the only point where Λ_w = −∞, which gives p_w ⊂ Σ+ from s_w to g with Λ_w ≤ c_w.
-Put C_b = p_b − σp_b, C_w = p_w − σp_w. The part of A0 cut off by C_b contains the ζ-pole a and not g; that cut off by C_w contains the η-pole β and not δ.
-So the circles deform to C_b, C_w. A path in the annulus is fixed only up to loops ℓ round A1; these change C by ℓ − σℓ, which is null-homologous.
-On C_b × C_w, |ω| ≤ C|E|⁻¹ e^{n(c_w − c_b)}, and 1/|ζ−η| is integrable at transversal crossings, so the double integral is O(e^{n(c_w − c_b)}).
+q(f) is a first moment. Summing edge probabilities over a cut from f to the reference arc, and using K_{A'}⁻¹(x,y) = K⁻¹(x,y) − K⁻¹(x,w)K⁻¹(b,y)/K⁻¹(b,w):
 
-**Step 3, residues.** Deforming across ζ = η adds ∫ g_{b,w} over the arcs of C_b lying inside the region cut off by C_w.
-The endpoints of p_b, p_w on A0 are s_b, δ and s_w, g.
-* s_b < s_w: the pairs do not interlace, so p_b begins and ends outside the region of p_w and the extra arcs run from p_w to p_w. Total: J + (extra arcs).
-* s_w < s_b: the pairs interlace. Combining J with the arc through s_b leaves arcs from C_b ∩ C_w through δ to the conjugate point, plus extra arcs. No closed loop
-  separating a from β remains.
-At an endpoint x of any such arc, h(x) ≤ c_w − c_b. By the maximum principle the component of {h < h(x)} at x contains g or δ. So x is joined to g or δ inside
-{h ≤ c_w − c_b}, and g, δ are joined along A0 with h ≤ h(v*). Replacing an arc by such a path changes it by loops round A1, which cancel against their conjugates.
-Hence every arc contributes O(e^{n max(c_w − c_b, h(v*))}).
+    q(f) = | Σ_{(y,x) in cut} ± K(y,x) K⁻¹(x,w) K⁻¹(b,y) | / |K⁻¹(b,w)|.                                  (*)
 
-**Step 4, the leading term.** Near u*, {h < h(u*)} has a sector in Σ+; its component contains g or δ, which gives a path from u* to g or δ below h(u*). With its conjugate
-it separates a from β, so it computes ∮_a up to sign. u* is a simple zero, and the prefactor θ(t+u+d(w))θ(−t+u−d(b)) is a product of θ3 at real points, hence
-positive and bounded below. Laplace's method gives J ≍ n^{−1/2} e^{n h(u*)}, non-zero. With steps 1–3 this proves both parts.
+## Lemma 2 (reflection)
+Let G be a meromorphic form on Σ, and C = π − σπ for a path π in Σ+ with ends on A0. Then ∫_C G does not change if (i) loops round A1 are added to π, or (ii) an end of π is moved along A0
+without crossing a pole of G. *Proof.* σ fixes A0 and A1 pointwise, so the added pieces cancel against their images. ∎
 
-**(H) for quarter-spaced angles.** u → u+1/2 exchanges a with g and β with δ, so h(u+1/2) = −h(u) and h(v*) = −h(u*). On (0,1/4), |θ1| is larger at the farther angle, so
-|E(g,u)| > |E(a,u)| and |E(δ,u)| > |E(β,u)|, giving h > 0 on (0,1/4). So h(u*) > 0 > h(v*). ∎
+**Consequence.** Let H be a combination of the Λ's, G = O(1)e^{n(H + i conj)}, and suppose the two angles where H = −∞ are neighbours on A0. Let π run between points x1, x2 with H(x_i) ≤ M, or
+from such a point x1 to a point of A0 that can be moved to these angles without crossing a pole. Then ∫_{π−σπ} G = O(e^{nM}). *Proof.* By the maximum principle the component of
+{H < H(x_i)} next to x_i contains one of the two angles. Replace π by paths from x_i to them inside {H ≤ M}; by Lemma 2 the piece of A0 between them contributes nothing. ∎
 
-## What this does and does not give for the bubble height
-Exactly, K_{A'}⁻¹(x,y) = K⁻¹(x,y) − K⁻¹(x,w)K⁻¹(b,y)/K⁻¹(b,w). Moments of the bubble height along a path of faces are finite sums of cyclic products of such entries.
-If, along some path from the boundary to the bubble, the last term is O(e^{−cn}) relative to polynomially bounded gauge-fixed entries, all moments in A' and A differ by O(e^{−c'n}):
-the dents leave the discrete Gaussian unchanged. That uniform bound (of the kind proved by Berggren–Nicoletti for A) has NOT been proved here. Numerically
-(`hp.out`) the θ-dependence of the ratio does decay at rate r.
+## Lemma 3 (contours for every X)
+Let c_X = inf{c : a and g are joined in {Λ_X ≤ c}}. For c < c_X there is a σ-invariant region N' containing a but not g with Λ_X ≥ c on ∂N'. For c > c_X there is a σ-invariant region N containing
+β but not δ with Λ_X ≤ c on ∂N. *Proof.* First: a small neighbourhood of the component of {Λ_X ≤ c} containing a (of a itself if Λ_X(a) > c). Second: a and g are joined in {Λ_X ≤ c'} for some
+c' < c. Were β, δ joined in {Λ_X ≥ c}, fold both paths into Σ+; their ends interlace on A0, so they would meet. Take a neighbourhood of the component of {Λ_X ≥ c} containing β. ∎
+The boundaries can be moved off the angles. Then they work, with c changed by ε, for all positions near X; by compactness finitely many contours, with constants c̃_X, serve for all X in [0,1]².
+No distinction between frozen, rough and gas positions is needed.
 
-## Gaps and limits
-* (H) can fail for unsymmetric angles (11 of 700 random cases); it is used only for extra arcs in step 3 and may be removable.
-* One angle per strand family. Several angles per family should work the same way with intervals for points; not written.
-* p, r fixed in (0,1). Aztec diamond only: for the hexagon the finite-size kernel involves matrix orthogonal polynomials, and the crossing rule there is still numerical.
+## Proof of Theorem A
+*Formula.* K⁻¹(x,y) = −∬ω_{x,y} − 1{a and β are both poles of g_{x,y}} (1/2πi)∮_a g_{x,y}, ζ on a small circle round a, η on one round β,
+|ω| ≤ C|E(ζ,η)|⁻¹ e^{n(Λ_y(η) − Λ_x(ζ))} away from the angles; ζ-poles a, g; η-poles β, δ. (θ(−t+D) in the denominator has real argument, hence is bounded below.)
+*r > 0.* u* lies in (a,β), inside both (a,g) and (δ−1,β). So Λ_b(u*) ≤ c_b, Λ_w(u*) ≥ c_w, not both equalities.
+*Contours.* {Λ_b > c_b} is connected (δ is the only point where Λ_b = +∞) and has two conjugate sectors at s_b. Join s_b to δ in it and fold: p_b in Σ+ with Λ_b ≥ c_b. Likewise p_w from s_w to g
+with Λ_w ≤ c_w. C_b = p_b − σp_b cuts off a from g, C_w = p_w − σp_w cuts off β from δ. The double integral over C_b × C_w is O(e^{n(c_w−c_b)}).
+*Residues.* These are ∫g_{b,w} over the parts of C_b inside the region of C_w. h = −∞ at the neighbouring angles g, δ, and h ≤ c_w − c_b where the contours meet.
+If s_b < s_w, both ends of p_b are outside that region, and the consequence of Lemma 2 bounds every part by O(e^{n(c_w−c_b)}), leaving J. If s_w < s_b, the part through s_b combines with J into a
+path from an intersection point to δ and its conjugate, bounded in the same way.
+*Leading term.* From u* there is a path to g or δ in {h < h(u*)}; with its conjugate it separates a from β, so it computes ∮_a up to sign. u* is a simple critical point, and the prefactor is a product
+of θ3 at real points, bounded below. Laplace's method gives J ≍ n^{−1/2}e^{n h(u*)}. ∎
+
+## Proof of Theorem B
+Since a < s_b < s_w < β, the zero s_b lies in (a,β), and so does s_w. Take a cut from f to the bottom side with X1 ≥ p+κ and Y ≥ r+κ. Claim, uniformly on the cut:
+
+    |K⁻¹(b,y)| ≤ C e^{n(c̃_X − c_b + 2ε)},     |K⁻¹(x,w)| ≤ C e^{n(c_w − c̃_X + 2ε)}.
+
+*First bound.* g_{b,y} has poles only at β, g (X1 > p), so the single-integral term is absent. Move η to ∂N (Lemma 3) with ζ still near a: a residue here is a multiple of ∮_a g_{b,y} = 0. Then move ζ
+to C_b; the only ζ-pole inside is a. The double integral is as claimed. The residues are ∫g_{b,y} over C_b ∩ N. There H = Λ_X − Λ_b equals −∞ at the neighbouring angles δ, a, and H ≤ c̃_X − c_b + ε
+at the points of C_b ∩ ∂N. The part through s_b, if any, ends on A0 at s_b in (a,β), and can be moved to a without crossing a pole. Lemma 2 applies to every part.
+*Second bound.* The same with roles exchanged: g_{x,w} has poles only at a, δ (Y > r); H = Λ_w − Λ_X is −∞ at the neighbours β, g; s_w in (a,β) can be moved to β.
+In (*) the constants c̃_X cancel. There are O(n) terms, so by Theorem A
+q(f) = O(n^{3/2} e^{n(c_w − c_b + 4ε) − n h(u*)}) = O(n^{3/2} e^{−n(r−4ε)}). Lemma 1 finishes the proof. ∎
+
+## Limits
+* One angle per strand family; several angles per family should work with intervals for points, not written.
+* f in (p,1)×(r,1); dents at fixed macroscopic distance from the corner; the crossing point s_b = s_w itself is not treated.
+* Before the crossing Theorem B does not apply: P goes round the bubble with positive probability and shifts the height. The value of that shift is not proved here.
+* Lemma 1 holds for the hexagon too. The bounds used for Theorems A and B do not, since the finite-size kernel there is not explicit.

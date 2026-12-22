@@ -8,6 +8,17 @@ def J(f,n,b,w):
     eb,ew=f.ex(*b,n),f.ex(*w,n); A=(f.a,f.b,f.g,f.b2); N=4000; ph=np.exp(2j*np.pi*(np.arange(N)+.5)/N); best=None
     r=.5*(f.b-f.a); u=f.a+r*ph; v=f.th(f.t+u+f.d(*w))*f.th(-f.t+u-f.d(*b)); l=sum((q-p)*np.log(f.E(x,u).astype(complex)) for x,p,q in zip(A,eb,ew)); m=l.real.max()
     return -(v*np.exp(l-m)*r*ph).mean().real, m
+def Jhp(f,n,b,w,N=1200):   # same integral in ball arithmetic, any circle round a inside (delta-1,beta)
+    from flint import acb
+    ctx.prec=30*n+300; pi=arb.pi(); q=(-pi*arb(f.T)).exp(); eb,ew=f.ex(*b,n),f.ex(*w,n); A=(f.a,f.b,f.g,f.b2); r=arb(.5*min(f.b-f.a,f.a-f.b2+1)); s=acb(0)
+    E=lambda u: sum(((-1)**k*2*(q**(arb(2*k+1)**2/4))*((2*k+1)*pi*u).sin() for k in range(16)),acb(0))/sum(((-1)**k*2*(q**(arb(2*k+1)**2/4))*(2*k+1)*pi for k in range(16)),arb(0))
+    th=lambda z: 1+sum((2*q**(k*k)*(2*pi*k*z).cos() for k in range(1,16)),acb(0))
+    dd=lambda v: sum((arb(k)*arb(x) for k,x in zip(f.ex(*v,0),A)),arb(0)); db,dw=dd(b),dd(w)   # exact offsets
+    for m in range(N):
+        e=(acb(2*m+1)/N).exp_pi_i(); u=arb(f.a)+r*e; v=th(arb(f.t)+u+dw)*th(-arb(f.t)+u-db)*r*e
+        for x,p,q_ in zip(A,eb,ew): v=v*E(u-arb(x))**(q_-p)
+        s+=v
+    return -(s/N).real
 if __name__=='__main__':
     for k in P:
         f=F(*P[k]); Q=json.load(open('prereg_aztec.json'))[k]

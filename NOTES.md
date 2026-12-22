@@ -2530,3 +2530,16 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
   (3/8,1/4) and (1/2,1/8) there are too close to critical to test the rate. All 9 uncrossed pairs do not decay.
 * The first run in double precision (aztec.out) was rounding noise and is superseded by hp.out; the predictions were not changed.
 * Not proved: that the bubble-height law itself is unchanged (needs uniform kernel bounds along a path); the hexagon.
+
+## 12.52 Bubble height: dents past the crossing change nothing (crossing/PROOF.md, Theorem B)
+* Lemma (swap coupling): superpose tilings of A and A'. They can be coupled to differ only along one path P from b to w. So TV(h(f),h'(f)) <= P(P separates f from the reference arc)
+  = |E h'(f) - E h(f)|: the whole law is controlled by a first moment. Holds for any planar bipartite graph, hexagon included. Exact enumeration n=3 (coupling.py): identity to 1e-12.
+  So "direct" vs "round the bubble" (12.50) is literally on which side of the bubble P passes.
+* Theorem B: on the periodic Aztec diamond, past the crossing, the law of the height at any face of (p,1)x(r,1) changes by O(e^{-n(r-eps)}).
+* Hypothesis (H) of 12.51 is REMOVED. It fails in 86 of 900 crossed random cases (stress.py), but on 6 such cases J is still right with error e^{-rn} (hfail.py). Reason: the contour is a path
+  minus its mirror image, and the piece that needed (H) lies on the real oval, where the two copies cancel.
+* q(centre), n=8..32 (coupling.out, double precision): two-periodic (1/8,1/8) 1.5e-4 -> 9.8e-8, (1/4,1/8) 6.7e-4 -> 1.1e-5; uncrossed pairs do not decay. n is too small for a sharp rate test here.
+* Bug found on the way: J evaluated in double precision, or with face offsets rounded to double, is wrong for lopsided angles (relative error 1.0 at n=48). Fixed with exact offsets (Jhp). The table in
+  12.51 used the double-precision J, for n<=64 and mild angles; its errors shrink at the predicted rate, so it is not affected.
+* hx.py checks conditions that the final proof no longer needs.
+* Open: value of the shift before the crossing on the Aztec diamond; the hexagon; several angles per family; an independent reading of the proof.
