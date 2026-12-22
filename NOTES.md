@@ -2556,3 +2556,13 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * K^-1 against (i) (fay.out): within 0.5-6.5% at n=128 and improving, except the same near-tangent pair (-30%).
 * The law of the height at ONE face is not a pure discrete Gaussian (local gas noise is added, lawA.py); it cancels in the ratio R. Berggren–Nicoletti average over the facet for this reason.
 * This is the Aztec counterpart of the hexagon formulas 12.44-12.48, where a dent moves the shift by half a difference of Abel images because the kernel there lives on the double cover.
+
+## 12.54 Theorem C(ii) closed, on top of Berggren–Nicoletti's lemmas
+* PROOF.md, Theorem C(ii), now has a written proof. New ingredients: (1) the dents move the whole gas facet as one block (coupling + exponentially small rank-one diagonal inside the facet), so only faces
+  next to the facet boundary are needed; (2) the frozen parts of the cuts are deterministic and dropped; (3) one-point lemma: K^-1(x,w), K^-1(b,y) have one fixed simple saddle, so only a fold (Airy) integral is
+  left across the arctic curve; (4) the rank-one term obeys the same product bound as BN's entries, so the sums converge, and Fay's identity replaces z by z'.
+* Used as black boxes: BN Lemmas 3.4, 3.6, 3.7 and Section 4, and the Berggren–Borodin contours. Assumes BN's conditions on the weights and part of the facet edge in (p,1)x(r,1).
+* Checks. onept.py (T=.4): rank-one diagonal inside the facet 1e-3 -> 3e-7 for n=16->40 at the centre; sum over the cut bounded (.158,.152,.127,.126); max*n^(2/3) bounded; E xi equal to 1e-4 across the facet at n=40.
+  cov.py (T=.5, faces .24 apart): covariance of two facet heights against Var of the shifted discrete Gaussian, no free parameter. No dents and past tangency: .0070 vs .0070, .0693 vs .0694 at n=40.
+  Before tangency it moves toward the prediction but is not there yet at n=40: t=.1: .1267/.1145, .1163/.1145, .1846/.2107, .2196/.2461; t=.3: .1738/.2269, .2215/.2269, .0236/.0328, .0354/.0558.
+  Errors shrink roughly like 1/n or slower in this range; the sharper confirmation is the blind test of 12.53 at n up to 128.

@@ -89,17 +89,59 @@ Let s_w < s_b, z = −t + n(g − β), z' = z + s_w − s_b, and S_z(x,y) = θ(z
 e^{n(c_w−c_b)}. Laplace's method at the two simple saddles gives the claim. All factors are real and non-zero. ∎
 Since θ(z) = T^{−1/2} Σ_k e^{−π(k+z)²/T}, the factor θ(z')/θ(z) is the ratio of the partition functions of two discrete Gaussians, with scale 1/T and shifts differing by s_w − s_b.
 
-**(ii) Bubble height (derived, NOT fully proved).** The discrete Gaussian of A' has the same scale as that of A, and its shift moves by exactly s_w − s_b:
-P(k) ∝ e^{−π(k+z)²/T} becomes P(k) ∝ e^{−π(k+z')²/T}.
-*Derivation.* Doing the integrals at s_w and s_b in K⁻¹(x,w), K⁻¹(b,y), the entries of K_{A'}⁻¹ have to leading order the same double-integral form as those of A, with S_z(ζ,η) replaced by
-S_z(ζ,η) − S_z(ζ,s_w)S_z(s_b,η)/S_z(s_b,s_w). By Fay's identity (genus one, checked to 5e-15) this equals S_{z'}(ζ,η) c(ζ)/c(η), c(x) = E(x,s_b)/E(x,s_w). The factor c(ζ)/c(η) cancels in cyclic
-products, so all centred moments are those of Berggren–Nicoletti (arXiv 2502.07241, Theorem 1.2) with z' for z, and these determine the shift modulo 1.
-*Missing.* Their estimates near the arctic curve and for nearby points, redone for the entries of A'.
+**(ii) Bubble height.** Assume in addition that the weights are periodic and satisfy the assumptions of Berggren–Nicoletti [BN] (arXiv 2502.07241); this includes the two-periodic Aztec diamond. Assume that
+part of the boundary of the gas facet lies in (p,1)×(r,1). Let Z, Z' be the discrete components of A and A' ([BN]: centred spatial average of the height over the gas facet). Then all moments of Z' are,
+up to o(1), those of the centred discrete Gaussian P(k) ∝ e^{−π(k+z')²/T}; those of Z are the same with z ([BN] Theorem 1.2). So the scale is unchanged and the shift moves by exactly s_w − s_b.
+
+*Inputs from the literature:* [BN] Lemmas 3.4, 3.6, 3.7 (entries of K⁻¹ for two separated points in the bulk, near the edge, at the edge: regimes I, II, III), the algebra of [BN] Section 4, and the
+steepest-descent contours of Berggren–Borodin for single points. The proof below is given on top of these; it does not reprove them.
+
+**Step 1, the dents move the bubble as one block.** Let F be the set of faces inside the gas facet at distance ≥ n^{−2/3+1/100} from its boundary, and h' = h + ξ the coupling of Lemma 1. For f, f' in F joined
+by a path inside F, |E ξ(f) − E ξ(f')| is at most the sum over the path of |K(y,x)K⁻¹(x,w)K⁻¹(b,y)/K⁻¹(b,w)|. By Lemma 3 the ζ- and η-contours at a gas position X can be taken at different levels:
+Λ_X ≥ c⁺ on the first, Λ_X ≤ c⁻ on the second, where on A1 c⁺ is the smaller maximum and c⁻ the larger minimum. The gap satisfies c⁺ − c⁻ ≥ const·dist^{3/2} (fold at the boundary), so
+n(c⁺ − c⁻) ≥ const·n^{3/200}. With the residue argument of Theorem B each term is O(e^{−c n^{3/200}}), relative to |K⁻¹(b,w)| ≍ e^{n(c_w−c_b)}/n. The same path P separates f from f' or not, so
+
+    P(ξ is not constant on F) = O(e^{−n^{1/100}}).
+
+Hence Z' = Z + ξ_F − E ξ_F up to a negligible error, ξ_F in {0,1} (up to sign). In particular moments of Z' are bounded, and Z' has the same limiting moments as the height at faces of F next to
+the boundary of the facet: for A this is [BN] Theorem 3.1 (all faces of a facet have the same limiting joint moments), and by the coupling the differences h(f) − h(f') inside F are the same in A and A'.
+
+**Step 2, cuts.** Take m faces f_1..f_m of F at distance n^{−2/3+1/100} from regular points of the facet boundary, macroscopically apart, inside (p,1)×(r,1), and vertical cuts from them to the bottom side
+which avoid cusps, tangency points, vertical tangents, and the points where the parameter of the arctic curve is s_b or s_w. In the frozen region at the end, the type of each edge on the cut is
+deterministic with probability 1 − O(e^{−n^{c}}) in A, hence also in A' (its rank-one correction is bounded as in Step 1). Heights are polynomially bounded, so the cuts may be stopped at distance
+n^{−2/3+1/100} beyond the arctic curve. All remaining edges are in regimes I, II, III.
+
+**Step 3, one-point lemma.** On these cuts, with c_X = Λ_X(ζ_X), ζ_X the critical point in Σ+ (the double point of the nearest arctic position in regime III),
+
+    |K⁻¹(x,w)| ≤ C n^{−1/2} e^{n(c_w − c_X)} α(X),   |K⁻¹(b,y)| ≤ C n^{−1/2} e^{n(c_X − c_b)} α(X),   α(X) = min( n^{−1/2}|Λ''_X(ζ_X)|^{−1/2}, n^{−1/3} ),
+
+and in regime I both are given by Laplace's method at ζ_X, σζ_X and s_w (resp. s_b), with relative error O(n^{−1/2}).
+*Proof.* As in Theorem B the double integral runs over (contour of X) × C_w. The region bounded by the X-contour contains s_w (resp. s_b), since the contour meets A0 only near the zeros of its integrand or, for
+frozen X, near one real critical point between g and δ (choose the end of the cut on the matching side of the turning point). The single integrals are bounded as in Lemma 2 by the value of the exponent at the
+intersections of the two contours. These stay away from s_w (resp. s_b), because the cut avoids the arctic point with that parameter; there Λ_w < c_w − κ (resp. Λ_b > c_b + κ), so they are smaller by a
+factor e^{−κn}. In the double integral 1/E(ζ,η) is smooth near the pair of saddles, for the same reason. The integral at the fixed simple saddle gives n^{−1/2}. What is left is a one-variable
+integral of e^{±nΛ_X} with a smooth amplitude: two simple saddles merging at a fold. The uniform method of Chester–Friedman–Ursell reduces it to Airy functions, which gives α(X) and, where
+n|Λ''|³ ≥ c n^{1/2} (regime I), Laplace's formula with relative error O((n|Λ''|³)^{−1}). ∎
+
+**Step 4, summation.** By the Schur complement, K_{A'}⁻¹(x,y) = K⁻¹(x,y) − K⁻¹(x,w)K⁻¹(b,y)/K⁻¹(b,w). By (i) and Step 3 the last term is at most C e^{n(c_Y − c_X)} α(X)α(Y); by [BN] Lemmas 3.4, 3.6, 3.7 so is
+the first, for points on different cuts. So
+
+    E' ∏(h'(f_i) − E'h'(f_i)) = Σ over permutations without fixed points and over edges of cyclic products of entries of K_{A'}⁻¹,
+
+each product is at most C ∏ α(X_i)², and Σ_{cut} α² ≤ C: near the arctic curve α² ≤ C/(n·dist^{1/2}), which is integrable, and regime III contributes O(n^{1/3+1/100}·n^{−2/3}) = o(1). Parts of the cuts within ε of
+the arctic curve contribute O(ε^{1/2}), uniformly in n. On the rest all points are in regime I, and the entries of K_{A'}⁻¹ have the leading form of [BN] Lemma 3.4 with S_z(ζ,η) replaced by
+
+    S_z(ζ,η) − S_z(ζ,s_w)S_z(s_b,η)/S_z(s_b,s_w) = S_{z'}(ζ,η) c(ζ)/c(η),    c(x) = E(x,s_b)/E(x,s_w)      (Fay's identity in genus one; checked to 5e-15).
+
+As in [BN], products with mismatched saddles at some point oscillate and sum to o(1); in the others ζ and η at each point are the same saddle, so the factors c cancel round every cycle. What remains is a Riemann sum
+for the right-hand side of [BN] Theorem 3.1 with z' in place of z. The algebra of [BN] Section 4 holds for every real argument of the theta function and gives the moments of the discrete Gaussian with z'.
+With Step 1 this proves (ii). ∎
 
 At tangency s_w = s_b the shift is 0, matching Theorem B. The gas/liquid position of f plays no role in the shift: it is the distance on the outer oval between the two critical points.
 
 ## Limits
 * One angle per strand family; several angles per family should work with intervals for points, not written.
 * f in (p,1)×(r,1); dents at fixed macroscopic distance from the corner; the crossing point s_b = s_w itself is not treated.
-* Before the crossing P goes round the bubble with positive probability; the shift is Theorem C, with (ii) resting on estimates not redone here.
+* Before the crossing P goes round the bubble with positive probability; the shift is Theorem C; (ii) uses the lemmas of Berggren–Nicoletti as a black box and needs their assumptions and part of the bubble's
+  edge inside (p,1)×(r,1). Other positions of the bubble relative to the dents should follow with other cuts; not written.
 * Lemma 1 holds for the hexagon too. The bounds used for Theorems A and B do not, since the finite-size kernel there is not explicit.
