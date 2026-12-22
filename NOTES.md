@@ -2369,3 +2369,11 @@ base fibre along the bounded oval.
   Same numbers as before: agrees to 1e-5 at (2,.7), (3,.7), (.6,1.8) and the blind point (4,.5); off by 3.5e-4 at (1.5,.7) and
   8.5e-4 at (.5,.7), the two smallest bubbles (finite size suspected, not confirmed).
 * Not affected (do not use this code): scale 2/Im B, half-period law, step laws, corner law.
+
+## 12.40 The two small-bubble mismatches are finite-size effects
+Same weights rerun at N = 36 and 54 (three exact runs each; windows (33,33), (51,51)), against e0 = −Re A(Q*), no refitting:
+  (α1,α2)    prediction   N=27       N=36       N=54        errors
+  (0.5,0.7)  +0.25792     +0.25707   +0.25812   +0.25793    8.5e-4, 2.0e-4, 1e-5
+  (1.5,0.7)  −0.40508     −0.40473   −0.40510   −0.40508    3.5e-4, 2e-5, <1e-5
+So the formula matches all six measured members of the class to ~1e-5 once N is large enough. (N=27 values shifted by ½.)
+Hence size-independence of e0 holds only up to corrections that are visible at N = 27 when the bubble is small.
