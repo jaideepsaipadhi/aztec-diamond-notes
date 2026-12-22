@@ -2587,3 +2587,14 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem D: k black + k white dents, all s_w < all s_b: shift = sum s_w - sum s_b. BLIND TEST k=2 (prereg_multi.json, 5e0627f; no free parameter), complex misfit n=32,64,128:
     two-periodic .0149 .0118 .0074; .0104 .0070 .0042; .0509 .0315 .0168;  unsymmetric .210 .118 .057; .164 .085 .053; .221 .118 .062.
   All six decrease by a factor 1.4-2.1 per doubling; still 5-6% off at n=128 for the unsymmetric weights.
+
+## 12.57 Mixed dents (Theorem E), tangency (Theorem F), corner-side faces; all predictions committed first (6d64946)
+* Theorem E: match crossed dents so that sum r_ij is maximal; matched dents drop out, the others shift the bubble by sum s_w - sum s_b. Misfit n=32,64,128 (no free parameter):
+    two-periodic: .127 .070 .037;  .030 .016 .008;  .0051 .0034 .0023;  three pairs .473 .281 .159
+    unsymmetric:  .018 .036 .012;  .019 .021 .007;  .012 .009 .005;    three pairs .208 .114 .085.
+  The three-pair cases still have a large error at n=128. The case dents (1/8,3/8),(1/4,3/8) is a weak test (shift -.03, R close to 1 anyway).
+* Corner-side faces (cornerq.py), the risky part of the extended Theorem B: q(f) for f = (a,a), a = .14 ... .5, dents (1/8,1/8): from 6e-4 (n=16) to 4-7e-7 (n=40) in the liquid region between dents and bubble; dents (1/4,1/8):
+  7e-3 to 1-4e-4. Decays everywhere, as claimed.
+* Theorem F (tang.py): at exact tangency (two-periodic, T=.63595, dents (3/8,1/4)) K^-1/J = .5631 .5453 .5321 .5262 at n=32,64,128,192; (value-1/2)*sqrt(n) = .357 .362 .363 .363. |R-1| = .0108 .0084 .0063 .0053.
+  Near tangency the erfc formula has the right shape on both sides, with errors of order n^{-1/2} (.900 vs .884, .125 vs .100, .069 vs .058 at n=192).
+* This explains the near-tangent pair (1/2,1/8) of 12.53, whose misfit did not decrease: |R-1| there is governed by erfc/n^{-1/2} corrections at these n.

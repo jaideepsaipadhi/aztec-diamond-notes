@@ -185,9 +185,28 @@ the turning point where the double critical point lies in (g,δ); then the same 
 det S_z(s_{b_i}, s_{w_j}) = [θ(z')/θ(z)] ∏_{i<j} E(s_{b_i},s_{b_j})E(s_{w_j},s_{w_i}) / ∏_{i,j} E(s_{b_i},s_{w_j}) up to sign, which is not 0. So the matrix is invertible uniformly in n, the correction to K⁻¹ has rank k with the
 same bounds as before (in Step 1 bound R(x1,y2)R(x2,y1) entrywise by the levels), and the kernel S_z becomes S_{z'}(ζ,η)∏_i c_i(ζ)/c_i(η). ∎
 
+**Theorem E (mixed dents).** Let b_1..b_k be on the top side and w_1..w_k on the left side at distinct fixed positions, no pair tangent. Put r_ij = r(b_i,w_j) > 0 (Theorem A) if s_{b_i} < s_{w_j}, and call such a pair
+crossed. Assume that exactly one set M* of disjoint crossed pairs maximises Σ_{M} r_ij. Then the dents in M* have no effect on the discrete component in the limit; Theorem C(ii) holds with z' = z + Σ s_w − Σ s_b over the
+dents not in M*.
+*Proof.* Normalise T_ij = e^{−n(c_{w_j} − c_{b_i})} K⁻¹(b_i,w_j). By Theorems A and C(i), T_ij ≍ n^{−1/2}e^{n r_ij} for crossed pairs, and T_ij = O(1/n) with leading part S_z(s_{b_i},s_{w_j})·(row and column factors)/n otherwise.
+Two dents outside M* are never crossed with each other (the pair could be added to M*), so D and its Fay determinant apply to them. In the expansion of det T the terms containing M* dominate exponentially, and their sum is
+∏_{M*} T_ij times the determinant over the remaining dents, which is non-zero by Theorem D: det T ≠ 0. The correction to K⁻¹ is Σ_{i,j} (T⁻¹)_{ji} times normalised one-point factors for w_j and b_i. (T⁻¹)_{ji} is a cofactor over
+det T. If b_i or w_j belongs to M*, every matching avoiding both has total strictly below the maximum, by uniqueness, so this entry is exponentially small. For b_i, w_j both outside M* it converges, after scaling, to the
+inverse of the matrix over the remaining dents. So the kernel is, up to exponentially small terms, the one of Theorem D for the remaining dents. ∎
+
+**Theorem F (tangency).** Let the positions of b and w depend on n with s_b − s_w → 0 (exact tangency included). Then
+(i) K⁻¹(b,w) = J · ½ erfc(∓√(nr)) (1 + O(n^{−1/2}) relative to the larger of the two terms), upper sign for s_b < s_w, lower sign for s_b > s_w; J is then defined by its saddle u*. At tangency K⁻¹(b,w)/J → ½.
+(ii) For s_b − s_w = O(n^{−1/2}) and f in the liquid region or a gas facet, the law of the height at f in A' is within O(n^{−1/2}) in total variation of that in A.
+*Proof.* (i) Away from the common saddle the integrand is exponentially small. Near it use parallel vertical contours, the η-line to the left of the ζ-line. With α = |Λ_b''|/2, β' = Λ_w''/2 and δ = √n(s_b − s_w) one gets a positive
+constant times n^{−1/2}e^{n(c_w−c_b)} ∬ e^{−αx²−β'y²}(δ + i(x−y))⁻¹ dx dy = const·∫_0^∞ e^{−δt − t²(1/4α + 1/4β')} dt, continued analytically to δ ≤ 0, where it picks up the pole. This is erfc in δ, positive for every δ, and the exponent
+δ²αβ'/(α+β') equals nr to leading order. For δ → −∞ it tends to J, which fixes the constant.
+(ii) By (i), |K⁻¹(b,w)| ≥ c n^{−1/2}e^{n(c_w−c_b)}: a factor √n more than before the crossing. The one-point bounds (Step 3, Lemma 5) are unaffected, since their second saddle is far from s_b, s_w. So the sum (*) for q(f) is
+O(n^{−1/2}) Σ_{cut} α² = O(n^{−1/2}), and Lemma 1 gives the claim. ∎
+So the shift s_w − s_b goes to 0 continuously at tangency, and Theorems B, C, F cover all positions of one pair of dents at fixed distance from the corner.
+
 ## Limits
 * One angle per strand family; several angles per family should work with intervals for points, not written.
-* Dents at fixed macroscopic distance from the corner; the crossing point s_b = s_w itself is not treated; mixed families of crossed and uncrossed pairs are not treated.
+* Dents at fixed macroscopic distance from the corner. Several dents: ties between optimal matchings, and tangent pairs inside a larger family, are not treated.
 * Theorem C(ii) uses the lemmas of Berggren–Nicoletti as a black box and needs their assumptions on the weights.
 * Dents on the bottom and right sides are not written (same argument at each corner).
 * Lemma 1 holds for the hexagon too. The bounds used for Theorems A and B do not, since the finite-size kernel there is not explicit.
