@@ -2458,3 +2458,14 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The exception, hexs102 depth 3 (k=16 -> 32), is a residue change: over N=54,108,162, N·err is constant at fixed k mod 3
   (≈ +0.33, +0.27, +0.91 for k ≡ 0, 1, 2). So the error is c(k mod 3)/N.
 * Numerical evidence only; m = O(1), one side.
+
+## 12.47 Notches on both vertical sides add
+* Left notch (bottom k starts lowered by one):  de = −½[A(s(1−k/N)) − A(Y_{−1})], sign and reference point read off from the a-step and
+  translation laws (§12.13, §12.16); s is the same function as on the right by central symmetry. Adds to the right-side formula §12.46.
+* All predictions committed first (prereg_lr.json, commit da52071): hexw2 and hexs102, 7 configurations each (3 left only, 4 both sides),
+  N=54, 108; 28 runs, all done. Max error N=54 9.2e-3, N=108 8.4e-3 (hexw2 (56,56)); next largest at N=108 5.6e-3.
+* The hexw2 mid/mid case is a residue change, not a failure: N·err for (k,k), N=54,108,162: k≡0: .51 .43 .41; k≡1: .48 .54 .55;
+  k≡2: .84 .91 .90. So error ~ c(k mod 3)/N.
+* Combined statement (conjecture, m fixed, N -> ∞, regular hexagon with gas centre):
+    de = ½ Σ_{right units j} [A(s_j) − A(Y_{a+c+j})] − ½ Σ_{left units i} [A(s_i) − A(Y_{−1−i})].
+  Left side tested for one unit only (i = 0). The other four sides (columns, diagonals) are NOT tested.
