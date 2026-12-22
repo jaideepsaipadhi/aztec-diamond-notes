@@ -2518,3 +2518,15 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
   from N=108 -> 162: all 12 within 1.6% of r, 11 within 1%, 6 within 0.3% (r from .036 to .086).
 * To make this a proof one needs: the double-integral formula for K_U^{-1} on U (periodic weights, strips added), steepest descent with a boundary
   saddle for each dent, and a non-vanishing leading coefficient of the direct term. None of these has been done here.
+
+## 12.51 The crossing rule as a theorem on the Aztec diamond (crossing/PROOF.md)
+* Literature: Kuijlaars 2412.03115 has the asymptotics of the orthogonal polynomials for his hexagon class but leaves the kernel to a follow-up paper. The Aztec diamond has an
+  explicit inverse (Boutillier–de Tilière; Berggren–Borodin–George 2605.03896). Checked here for all 144 pairs at n=3 with generic angles (chk.py).
+* Theorem (statement and hypothesis (H) in PROOF.md): for dents b, w at a corner, past the crossing Z(A')/Z(A) = J(1+O(√n e^{-n r0})), J an explicit single contour integral;
+  before the crossing it is exponentially smaller than J. The crossing = two pairs of points on the outer oval start or stop interlacing. (H) is automatic for the two-periodic case.
+* Check of the theorem, K^{-1}/J − 1 (jcheck.py): two-periodic, (p,r)=(1/8,1/8): -1.0e-3, -8.9e-6, -1.0e-9 at n=16,32,64; uncrossed pairs: -0.44 to -1.0, tending to -1.
+* Bubble dependence (committed first, caf4570; hp.py): two-periodic, n=96->160: predicted .27137 .12227 .02507 .04901, measured .27149 .12209 .02519 .04886; (3/8,1/4), nearly
+  critical, .0037 vs .0041. Unsymmetric weights: same decay plus a bounded oscillation in n (over 32->160: .298 vs .297, .149 vs .147, .043 vs .042, .065 vs .062);
+  (3/8,1/4) and (1/2,1/8) there are too close to critical to test the rate. All 9 uncrossed pairs do not decay.
+* The first run in double precision (aztec.out) was rounding noise and is superseded by hp.out; the predictions were not changed.
+* Not proved: that the bubble-height law itself is unchanged (needs uniform kernel bounds along a path); the hexagon.
