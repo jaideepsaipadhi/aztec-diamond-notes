@@ -1,0 +1,36 @@
+sym (0.5, 0.125) pred |R| 0.9987 0.9957 0.9932
+    n  32 |R| 0.9984 0.9949 0.9919  complex misfit 0.0014 sign -1 m 0
+    n  64 |R| 0.9983 0.9943 0.9910  complex misfit 0.0023 sign -1 m 0
+    n 128 |R| 0.9983 0.9945 0.9913  complex misfit 0.0020 sign -1 m 0
+sym (0.5, 0.5) pred |R| 0.9585 0.8560 0.7618
+    n  32 |R| 0.9522 0.8328 0.7202  complex misfit 0.0436 sign -1 m 0
+    n  64 |R| 0.9557 0.8456 0.7434  complex misfit 0.0193 sign -1 m 0
+    n 128 |R| 0.9572 0.8512 0.7533  complex misfit 0.0088 sign -1 m 0
+sym (0.375, 0.625) pred |R| 0.9585 0.8560 0.7618
+    n  32 |R| 0.9543 0.8405 0.7342  complex misfit 0.0289 sign -1 m 0
+    n  64 |R| 0.9562 0.8478 0.7472  complex misfit 0.0152 sign -1 m 0
+    n 128 |R| 0.9573 0.8517 0.7543  complex misfit 0.0078 sign -1 m 0
+sym (0.625, 0.625) pred |R| 0.9197 0.7024 0.4522
+    n  32 |R| 0.9318 0.7531 0.5660  complex misfit 0.1271 sign -1 m 0
+    n  64 |R| 0.9260 0.7290 0.5142  complex misfit 0.0701 sign -1 m 0
+    n 128 |R| 0.9229 0.7160 0.4846  complex misfit 0.0369 sign -1 m 0
+sym (0.75, 0.5) pred |R| 0.9050 0.6366 0.2571
+    n  32 |R| 0.9207 0.7068 0.4628  complex misfit 0.2806 sign -1 m 0
+    n  64 |R| 0.9099 0.6590 0.3343  complex misfit 0.1233 sign -1 m 0
+    n 128 |R| 0.9067 0.6444 0.2863  complex misfit 0.0528 sign -1 m 0
+gen (0.5, 0.5) pred |R| 0.9835 0.9432 0.9072
+    n  32 |R| 0.9875 0.9566 0.9286  complex misfit 0.0217 sign -1 m 0
+    n  64 |R| 0.9869 0.9574 0.9362  complex misfit 0.0307 sign -1 m 0
+    n 128 |R| 0.9853 0.9484 0.9142  complex misfit 0.0095 sign -1 m 0
+gen (0.375, 0.625) pred |R| 0.9801 0.9313 0.8873
+    n  32 |R| 0.9801 0.9303 0.8841  complex misfit 0.0208 sign -1 m 0
+    n  64 |R| 0.9838 0.9464 0.9175  complex misfit 0.0315 sign -1 m 0
+    n 128 |R| 0.9820 0.9369 0.8946  complex misfit 0.0094 sign -1 m 0
+gen (0.625, 0.625) pred |R| 0.9322 0.7471 0.5400
+    n  32 |R| 0.9355 0.7552 0.5464  complex misfit 0.0180 sign -1 m 0
+    n  64 |R| 0.9380 0.7681 0.5752  complex misfit 0.0357 sign -1 m 0
+    n 128 |R| 0.9355 0.7555 0.5474  complex misfit 0.0124 sign -1 m 0
+gen (0.75, 0.5) pred |R| 0.9250 0.7164 0.4685
+    n  32 |R| 0.9299 0.7316 0.4918  complex misfit 0.0236 sign -1 m 0
+    n  64 |R| 0.9310 0.7380 0.5045  complex misfit 0.0360 sign -1 m 0
+    n 128 |R| 0.9286 0.7259 0.4781  complex misfit 0.0110 sign -1 m 0

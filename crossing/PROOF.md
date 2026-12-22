@@ -1,6 +1,11 @@
 # Two boundary dents on the periodic Aztec diamond: crossing theorem and bubble height
 
-**Status.** Written argument, numerically checked, not refereed; no search made for earlier versions. Input from the literature: the exact inverse Kasteleyn formula
+**Status.** Written argument, numerically checked, not refereed.
+**Earlier work.** Ciucu–Krattenthaler (with an appendix by Larsen), "Boundary dents, the arctic circle and the arctic ellipse", arXiv 2308.06863, prove for UNIFORM weights that the ratio Z(A')/Z(A) has two
+regimes, according to whether the segment b–w avoids or crosses the arctic circle; in the first it is asymptotically a Delannoy number, i.e. the direct term J. Theorem A is the genus-one periodic analogue
+of that dichotomy, by a different method. The condition is the same: s_b = s_w = u says dΛ_b(u) = dΛ_w(u) = 0, i.e. the segment lies on the tangent line of the arctic curve with parameter u
+(tangent.py: agrees with tangency to the inscribed circle to 4 digits in the uniform limit). The swap in Lemma 1 is the usual double-dimer argument. Theorems B and C were not found in a short search
+(two web searches and one arXiv-type search), which is not proof that they are new. Input from the literature: the exact inverse Kasteleyn formula
 (Boutillier–de Tilière; Berggren–Borodin–George arXiv 2605.03896, eq. (4.5)). This version removes hypothesis (H) of the first version (51bc6cc).
 
 ## Setting
@@ -16,7 +21,7 @@ s_b = the maximum of Λ_b on (a,g), s_w = the minimum of Λ_w on (δ−1,β), u*
 For x black, y white, g_{x,y} is the whole-plane form: a bounded prefactor times exp n(Λ_y − Λ_x + i·conj). J = −(1/2πi)∮_a g_{b,w}.
 
 **Theorem A.** r := [Λ_b(s_b) − Λ_b(u*)] + [Λ_w(u*) − Λ_w(s_w)] > 0 whenever s_b ≠ s_w.
-(1) If s_b < s_w: K⁻¹(b,w) = J(1 + O(√n e^{−nr})), J ≍ n^{−1/2} e^{n h(u*)}.  (2) If a < s_w < s_b < β: K⁻¹(b,w) = O(e^{n(c_w−c_b)}).
+(1) If s_b < s_w: K⁻¹(b,w) = J(1 + O(√n e^{−nr})), J ≍ n^{−1/2} e^{n h(u*)}.  (2) If s_w < s_b: K⁻¹(b,w) = O(e^{n(c_w−c_b)}).
 
 **Theorem B.** Let s_b < s_w and let f be a face at a fixed position in the open rectangle (p,1)×(r,1). Heights in A and A' are normalised on the bottom-right part of the boundary.
 Then for every ε > 0, the total variation distance between the laws of the height at f in A and in A' is O(e^{−n(r−ε)}).
@@ -59,7 +64,8 @@ No distinction between frozen, rough and gas positions is needed.
 with Λ_w ≤ c_w. C_b = p_b − σp_b cuts off a from g, C_w = p_w − σp_w cuts off β from δ. The double integral over C_b × C_w is O(e^{n(c_w−c_b)}).
 *Residues.* These are ∫g_{b,w} over the parts of C_b inside the region of C_w. h = −∞ at the neighbouring angles g, δ, and h ≤ c_w − c_b where the contours meet.
 If s_b < s_w, both ends of p_b are outside that region, and the consequence of Lemma 2 bounds every part by O(e^{n(c_w−c_b)}), leaving J. If s_w < s_b, the part through s_b combines with J into a
-path from an intersection point to δ and its conjugate, bounded in the same way.
+path from an intersection point to δ and its conjugate, bounded in the same way. (First take the crossing points of C_b, C_w with A0 inside (a,β); sliding them to s_b > β or s_w < a
+changes nothing, because ω has no ζ-pole at β, no η-pole at a, and the remaining single integral stays away from both.)
 *Leading term.* From u* there is a path to g or δ in {h < h(u*)}; with its conjugate it separates a from β, so it computes ∮_a up to sign. u* is a simple critical point, and the prefactor is a product
 of θ3 at real points, bounded below. Laplace's method gives J ≍ n^{−1/2}e^{n h(u*)}. ∎
 
@@ -75,8 +81,25 @@ at the points of C_b ∩ ∂N. The part through s_b, if any, ends on A0 at s_b i
 In (*) the constants c̃_X cancel. There are O(n) terms, so by Theorem A
 q(f) = O(n^{3/2} e^{n(c_w − c_b + 4ε) − n h(u*)}) = O(n^{3/2} e^{−n(r−4ε)}). Lemma 1 finishes the proof. ∎
 
+## Theorem C (before the crossing: the shift)
+Let s_w < s_b, z = −t + n(g − β), z' = z + s_w − s_b, and S_z(x,y) = θ(z+y−x)/(θ(z)E(x,y)).
+
+**(i) Partition function (proved).** Z(A')/Z(A) = |K⁻¹(b,w)| = (1+o(1)) · [θ(z')/θ(z)] · C_{b,w} e^{n(c_w−c_b)}/n, where C_{b,w} is explicit and does not involve z (fay.py).
+*Proof.* In Theorem A(2) the contours leave s_b and s_w strictly downhill, so at their intersections, and hence on the single integrals, h < c_w − c_b strictly: these are exponentially smaller than
+e^{n(c_w−c_b)}. Laplace's method at the two simple saddles gives the claim. All factors are real and non-zero. ∎
+Since θ(z) = T^{−1/2} Σ_k e^{−π(k+z)²/T}, the factor θ(z')/θ(z) is the ratio of the partition functions of two discrete Gaussians, with scale 1/T and shifts differing by s_w − s_b.
+
+**(ii) Bubble height (derived, NOT fully proved).** The discrete Gaussian of A' has the same scale as that of A, and its shift moves by exactly s_w − s_b:
+P(k) ∝ e^{−π(k+z)²/T} becomes P(k) ∝ e^{−π(k+z')²/T}.
+*Derivation.* Doing the integrals at s_w and s_b in K⁻¹(x,w), K⁻¹(b,y), the entries of K_{A'}⁻¹ have to leading order the same double-integral form as those of A, with S_z(ζ,η) replaced by
+S_z(ζ,η) − S_z(ζ,s_w)S_z(s_b,η)/S_z(s_b,s_w). By Fay's identity (genus one, checked to 5e-15) this equals S_{z'}(ζ,η) c(ζ)/c(η), c(x) = E(x,s_b)/E(x,s_w). The factor c(ζ)/c(η) cancels in cyclic
+products, so all centred moments are those of Berggren–Nicoletti (arXiv 2502.07241, Theorem 1.2) with z' for z, and these determine the shift modulo 1.
+*Missing.* Their estimates near the arctic curve and for nearby points, redone for the entries of A'.
+
+At tangency s_w = s_b the shift is 0, matching Theorem B. The gas/liquid position of f plays no role in the shift: it is the distance on the outer oval between the two critical points.
+
 ## Limits
 * One angle per strand family; several angles per family should work with intervals for points, not written.
 * f in (p,1)×(r,1); dents at fixed macroscopic distance from the corner; the crossing point s_b = s_w itself is not treated.
-* Before the crossing Theorem B does not apply: P goes round the bubble with positive probability and shifts the height. The value of that shift is not proved here.
+* Before the crossing P goes round the bubble with positive probability; the shift is Theorem C, with (ii) resting on estimates not redone here.
 * Lemma 1 holds for the hexagon too. The bounds used for Theorems A and B do not, since the finite-size kernel there is not explicit.

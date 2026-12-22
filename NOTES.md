@@ -2543,3 +2543,16 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
   12.51 used the double-precision J, for n<=64 and mild angles; its errors shrink at the predicted rate, so it is not affected.
 * hx.py checks conditions that the final proof no longer needs.
 * Open: value of the shift before the crossing on the Aztec diamond; the hexagon; several angles per family; an independent reading of the proof.
+
+## 12.53 Before the crossing: the shift is s_w - s_b; earlier work by Ciucu–Krattenthaler
+* EARLIER WORK: Ciucu–Krattenthaler, arXiv 2308.06863: same dents, uniform weights, same dichotomy (segment b-w avoids / crosses the arctic circle). So the uniform case of Theorem A is theirs.
+  Our crossing condition is tangency of the segment to the arctic curve; it matches the inscribed circle to 4 digits in the uniform limit (tangent.py).
+* Theorem C (crossing/PROOF.md): (i) Z(A')/Z(A) carries the factor theta(z+s_w-s_b)/theta(z): proved. (ii) the discrete Gaussian keeps its scale and its shift moves by s_w - s_b: derived from Fay's
+  identity plus Berggren–Nicoletti's moment method; their estimates near the arctic curve were not redone for the dented diamond.
+* BLIND TEST (prereg_shift.json, ed3c745), |R| = |K_phi^-1/K_0^-1| at phi=2pi m/7, no free choice; phase needs one global sign, integer m = 0 throughout. Complex misfit at n = 32, 64, 128:
+    two-periodic (1/2,1/2) .044 .019 .009; (3/8,5/8) .029 .015 .008; (5/8,5/8) .127 .070 .037; (3/4,1/2) .281 .123 .053;
+    unsymmetric (1/2,1/2) .022 .031 .010; (3/8,5/8) .021 .032 .009; (5/8,5/8) .018 .036 .012; (3/4,1/2) .024 .036 .011 (not monotone in n).
+  Exception: two-periodic (1/2,1/8), close to tangency (shift -.036): misfit .0014 .0023 .0020, small but not decreasing.
+* K^-1 against (i) (fay.out): within 0.5-6.5% at n=128 and improving, except the same near-tangent pair (-30%).
+* The law of the height at ONE face is not a pure discrete Gaussian (local gas noise is added, lawA.py); it cancels in the ratio R. Berggren–Nicoletti average over the facet for this reason.
+* This is the Aztec counterpart of the hexagon formulas 12.44-12.48, where a dent moves the shift by half a difference of Abel images because the kernel there lives on the double cover.
