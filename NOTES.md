@@ -2624,3 +2624,10 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Reason: two s_w (or s_b) are closer than a saddle width and the integrand vanishes where they coincide; Laplace's method is not yet valid at n<=128.
 * quadk.py: evaluate the 2k-fold integral on the vertical contours numerically, with the twisted theta sum. No parameter, no 1/n expansion. Misfits at n=128: between 1e-8 and 3e-5 in all 14 cases (1 and 2 pairs, two-periodic and
   unsymmetric "deep" weights); at n=32 at most 2.5e-3. This is by far the strongest check of the shift formula and of Theorem D.
+
+## 12.61 The theory integral is exact up to e^{-kappa n}: high-precision test and proof (two-periodic case)
+* 12.60 called the error "very small, apparently exponential" although some entries of quadk.out grow with n. That was rounding/quadrature in double precision. With everything in high precision and a real twist l=.7 (precise_run.py, precise.out),
+  relative errors at n=16,32,48,64,96: two-periodic (1/2,1/2) 3.5e-5 1.9e-6 6.7e-8 2.4e-9 3.7e-12; (5/8,5/8) 3.3e-3 9.0e-5 3.6e-6 1.6e-7 4.1e-10; "deep" weights 5e-9 at n=64 and 1e-11 at n=96. Clean exponential decay in all 8 cases.
+* Theorem G (PROOF.md): proof for two-periodic weights, central face, |l| small, one pair. Independent of Berggren–Nicoletti's lemmas. Not covered: "deep" weights, several pairs, l = .7, although the numbers suggest it holds there too.
+* Checks: parametrix.py (error entries of the approximate inverse on the upper half of the axis, sampled): 7.0e-2 1.3e-2 2.5e-3 5.1e-4 at n=8,16,24,32; times e^{2Mn}: .28 .21 .16 .13. symcheck.py: ingredients of the lemma for T=.15...4.
+* Two slips caught while writing: (1) assumed the inner oval always lies above the level of the dent (false; replaced by reflection); (2) first stated the error with kappa=2M; the single integrals decay at their own rate, so only "some kappa > 0".

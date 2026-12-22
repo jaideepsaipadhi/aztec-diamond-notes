@@ -209,7 +209,14 @@ So the shift s_w − s_b goes to 0 continuously at tangency, and Theorems B, C, 
 Genus one is used only through: (1) Sigma_+ is planar, so folded paths with interlacing ends meet; (2) the critical-point count; (3) Fay's identity. For an M-curve of genus g and N poles there are N+2g-2 critical points: at least two on
 each inner oval and one between neighbouring angles of the same family. This leaves exactly one for L_b, one for L_w and two for h, as in genus one. So Theorems A-F hold for every genus g >= 1 and any number of angles per family, with
 z in R^g, the Abel map A in place of the coordinate u, and shift A(s_w) - A(s_b).
-NOT PROVED, but strongly supported (quadk.out): the twisted ratio R_phi equals the 2k-fold integral with the twisted theta sum up to a very small, apparently exponentially small, error (3e-5 or less at n=128 in 14 cases).
+## Theorem G (two-periodic weights; no input from [BN], no estimate near the arctic curve)
+Let the angles be 0,1/4,1/2,3/4, f the central face, one pair of dents before tangency, p,r != 1/2. For complex |l| <= l0 (independent of n):
+E' e^{l h'(f)} / E e^{l h(f)} = e^{l k0} I(l)/I(0) (1+O(e^{-kappa n})), I(l) = the double integral of K^-1(b,w) with theta(z+eta-zeta)/theta(z) replaced by T_l(z+eta-zeta)/T_l(z), T_l(v) = sum_k exp(l k - pi (k+v)^2/T).
+So all cumulants of the central height change by the difference of the cumulants of the discrete Gaussians with shifts z+s_w-s_b and z, up to O(1/n) (and an integer in the mean).
+*Idea.* K_l: weights e^{+-l} on the vertical axis below f. Approximate inverse P: the exact formula with the twisted theta function, zeta round a on the left half of the diamond, round g on the right half. K_l P = 1 except next to the
+axis, where the mismatch is (e^l - 1) times the integral of zeta over the loop Re = -1/4 (above f) or Re = 1/4 (below f). By symmetry the action at (1/2,y) equals that at the centre on Re = 0, 1/2 for EVERY y, and is <= -M there; it is
+>= M on the zeta loops. So the errors are e^{-2Mn}, except for a term near f that decays with the lattice distance and is O(l). Hence |l| small. The path from s_b to delta is kept in the left half by reflection (L_b is larger there if p < 1/2).
+Full proof: Section 8 of the paper draft (not in this repo yet).
 
 ## Limits
 * Dents at fixed macroscopic distance from the corner. Several dents: ties between optimal matchings, and tangent pairs inside a larger family, are not treated.
