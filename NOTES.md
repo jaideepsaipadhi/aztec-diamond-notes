@@ -2640,3 +2640,11 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * CORRECTIONS: (1) the orientation of the matrix twist has to be opposite to the one first coded; with the wrong sign the same-side entries are of order 1 and grow. The draft now states the orientation. (2) The row of the one white vertex
   next to f has one twisted and one untwisted edge; its entries do not decay with n but are local and O(l). The proof overlooked this row; the conclusion is unchanged.
 * Remark added: several dents, all segments crossing, two-periodic weights: same proof.
+
+## 12.63 The plain hexagon: height law proved in the one-angle class (hexproof/PROOF.md, Theorem H)
+* Approximate inverse of the Kasteleyn matrix from three charts on the double cover; error only on three rays, exponentially small or local (hp_hex.out, steps.out, steps2.out).
+* Theorem H: E e^{l h(f0)} = C(l) e^{l m_N} Th_l(z_N)/Th_0(z_N) (1+O(e^{-kappa N})), z_N = -t+N/2, |l| small, under two explicit inequalities in tau, checked numerically for tau=.1...1.
+* Mechanism: the trace giving d/dl log det telescopes along a straight cut by Fay's identity; a double-pole residue gives d_l log Th_l(z_N).
+* Exact determinants N=2...9 agree (twist.out; prediction committed first; sign and integer label are the only free choices).
+* Dents on the hexagon boundary (dents_hex.out, dents_hex2.out; formula fixed but NOT pre-registered): R agrees with the double integral to 1e-9 (tau=.3), 1e-5 (tau=.45) at N=9 for 8 pairs; tau=.45,l=1 and three t: at most 6e-4 at N=9; without shift .29-.41. Numerical only.
+* Related: van Horssen–Kuijlaars, arXiv 2611.24278 (18 Nov 2026), same model and same double cover: limit shape and rough-phase kernel. As far as I read it, no smooth-phase kernel and no height fluctuations. Must be cited.
