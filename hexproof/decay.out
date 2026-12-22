@@ -1,0 +1,6 @@
+tau 0.3 critical points on inner oval 6, gap at centre 2.1081
+tau 0.2 critical points on inner oval 6, gap at centre 3.8498
+tau 0.45 critical points on inner oval 6, gap at centre 0.9784
+tau 0.2 N 4 best max|KP-1| 2.7e-02 (junctions +-(1, 0, -1))  rel err of P 3.0e-02
+tau 0.2 N 6 best max|KP-1| 6.7e-03 (junctions +-(2, -2, 0))  rel err of P 7.5e-03
+tau 0.2 N 8 best max|KP-1| 2.8e-02 (junctions +-(1, -1, 0))  rel err of P 3.0e-02
