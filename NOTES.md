@@ -2434,3 +2434,13 @@ A(P0) on the unbounded oval, of the action differential ω − dlogλ + (η)dlog
   size, not yet converged. (hexw7 shapes 100: 2.4e-4 -> 1.3e-3 is not monotone.)
 * CAUTION: hexw7 values at N=54, including e0 = 0.07332 quoted in §12.33, are therefore NOT converged at the 1e-3 level.
   Any test in §12.33–12.38 that used it to 4e-4–6e-4 had this second problem as well.
+
+## 12.45 Fixed-depth notch on GENERIC 3x3 weights: de = (d/2)[A(s(η)) − A(Y_{a+c})]
+* Same as §12.43 with each triple charge split into its three tentacles (exact positions, steplaw.py); s(η) is the unique zero of the
+  boundary action differential in (max A(K), min A(Y)). No fitted parameter. Reduces to §12.43 when tentacles merge. gnotch.py.
+* hexw2 (not blind): N=54, 15 positions, max |diff| 7.4e-3; N=108, 7 positions, max 2.9e-3.
+* BLIND hexs102 (prereg_gnotch.json, commit eef9b2a), all 14 cases run: N=54 max 8.6e-3, N=108 max 4.1e-3.
+* Same η, same residue, N=54 -> 108:  hexw2 k/N=1/9: 5.23e-3 -> 2.55e-3; 1/2: −3.56e-3 -> −1.50e-3.
+  hexs102 k/N=1/9: −2.3e-4 -> −1.1e-4; 1/2: −1.56e-3 -> −7.7e-4. I.e. errors halve: O(1/N). Linear extrapolation of these four:
+  −1e-4, +6e-4, +1e-5, +2e-5.
+* Tested only for d=1 on generic weights, right side, regular hexagon. Numerical evidence, not a proof.
