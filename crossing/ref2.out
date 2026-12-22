@@ -1,0 +1,5 @@
+n 8 N 20000 P(round centre) 0.1643 (exact 0.1673)  P(enters box, radius 2) 0.4036  P(passes between faces of the box) 0.0386  num err 6e-13
+n 12 N 8000 P(round centre) 0.1424 (exact 0.1422)  P(enters box, radius 2) 0.0783  P(passes between faces of the box) 0.0079  num err 5e-13
+n 16 N 3000 P(round centre) 0.1247 (exact 0.1288)  P(enters box, radius 2) 0.0147  P(passes between faces of the box) 0.0000  num err 1e-11
+n 20 N 1500 P(round centre) 0.1133 (exact 0.1204)  P(enters box, radius 2) 0.0013  P(passes between faces of the box) 0.0007  num err 7e-11
+n 24 N 700 P(round centre) 0.1043 (exact 0.1147)  P(enters box, radius 2) 0.0000  P(passes between faces of the box) 0.0000  num err 3e-09

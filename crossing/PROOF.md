@@ -1,6 +1,6 @@
 # Two boundary dents on the periodic Aztec diamond: crossing theorem and bubble height
 
-**Status.** Written argument, numerically checked, not refereed.
+**Status.** Written argument, numerically checked, one internal hostile read (NOTES 12.55: one wrong step found and replaced), no outside referee.
 **Earlier work.** Ciucu–Krattenthaler (with an appendix by Larsen), "Boundary dents, the arctic circle and the arctic ellipse", arXiv 2308.06863, prove for UNIFORM weights that the ratio Z(A')/Z(A) has two
 regimes, according to whether the segment b–w avoids or crosses the arctic circle; in the first it is asymptotically a Delannoy number, i.e. the direct term J. Theorem A is the genus-one periodic analogue
 of that dichotomy, by a different method. The condition is the same: s_b = s_w = u says dΛ_b(u) = dΛ_w(u) = 0, i.e. the segment lies on the tangent line of the arctic curve with parameter u
@@ -96,19 +96,40 @@ up to o(1), those of the centred discrete Gaussian P(k) ∝ e^{−π(k+z')²/T};
 *Inputs from the literature:* [BN] Lemmas 3.4, 3.6, 3.7 (entries of K⁻¹ for two separated points in the bulk, near the edge, at the edge: regimes I, II, III), the algebra of [BN] Section 4, and the
 steepest-descent contours of Berggren–Borodin for single points. The proof below is given on top of these; it does not reprove them.
 
-**Step 1, the dents move the bubble as one block.** Let F be the set of faces inside the gas facet at distance ≥ n^{−2/3+1/100} from its boundary, and h' = h + ξ the coupling of Lemma 1. For f, f' in F joined
-by a path inside F, |E ξ(f) − E ξ(f')| is at most the sum over the path of |K(y,x)K⁻¹(x,w)K⁻¹(b,y)/K⁻¹(b,w)|. By Lemma 3 the ζ- and η-contours at a gas position X can be taken at different levels:
-Λ_X ≥ c⁺ on the first, Λ_X ≤ c⁻ on the second, where on A1 c⁺ is the smaller maximum and c⁻ the larger minimum. The gap satisfies c⁺ − c⁻ ≥ const·dist^{3/2} (fold at the boundary), so
-n(c⁺ − c⁻) ≥ const·n^{3/200}. With the residue argument of Theorem B each term is O(e^{−c n^{3/200}}), relative to |K⁻¹(b,w)| ≍ e^{n(c_w−c_b)}/n. The same path P separates f from f' or not, so
+**Step 0, Lemma 4 (two points of the gas facet).** For X in the gas facet Λ_X has on A1 two maxima and two minima, which alternate. Let M(X) be the smaller maximum, m(X) the larger minimum,
+gap(X) = M(X) − m(X) > 0; near a regular point of the facet boundary gap ≥ const·dist^{3/2} (fold). The ζ-contour at X can be taken as two loops through β, δ and the two maxima (Λ_X ≥ M(X)), the η-contour as two
+loops through a, g and the two minima (Λ_X ≤ m(X)). Let x1 be at X1, y2 at X2, X1 ≠ X2. Then, up to e^{o(n)} replaced by a constant,
 
-    P(ξ is not constant on F) = O(e^{−n^{1/100}}).
+    e^{n m(X1)} · |K⁻¹(x1,y2)| · e^{−n M(X2)} ≤ C e^{−n max(gap(X1), gap(X2))}.
 
-Hence Z' = Z + ξ_F − E ξ_F up to a negligible error, ξ_F in {0,1} (up to sign). In particular moments of Z' are bounded, and Z' has the same limiting moments as the height at faces of F next to
-the boundary of the facet: for A this is [BN] Theorem 3.1 (all faces of a facet have the same limiting joint moments), and by the coupling the differences h(f) − h(f') inside F are the same in A and A'.
+*Proof.* The double integral is ≤ C e^{n(m(X2) − M(X1))}, which gives −gap(X1) − gap(X2). For the single integral there are two cases.
+(a) The maxima of Λ_X1 and the minima of Λ_X2 interlace on A1. The four loops can be taken disjoint and the single integral is the whole-plane gas inverse: g_{x1,y2} over one loop crossing A0 where g has its zeros
+and A1 at an arbitrary point u. By the maximum principle and Lemma 2 it is O(e^{n(Λ_X2 − Λ_X1)(u)}) for every u in A1. The set U = {u in A1: Λ_X1(u) < m(X1)} is one arc round the smaller minimum of Λ_X1 and lies
+strictly between its two maxima. By interlacing U contains at most one of the minima of Λ_X2; take u the other one: Λ_X1(u) ≥ m(X1), Λ_X2(u) ≤ m(X2), so the total exponent is ≤ −gap(X2). The same argument with the
+maxima of Λ_X1 gives −gap(X1).
+(b) They do not interlace. Slide a crossing point on A1 from case (a) past its neighbour: the loop is cut at the new intersections, and what is left are paths from an intersection x through the zeros of g on A0 to σx.
+At x, Λ_X2 − Λ_X1 ≤ m(X2) − M(X1), so Lemma 2 bounds them like the double integral. ∎
+(ref3.py: in (a) no violation among all pairs of grid points for 12 weight sets. In (b) the loop integral alone would be too large for some pairs near different cusps, so the case distinction is needed.)
 
-**Step 2, cuts.** Take m faces f_1..f_m of F at distance n^{−2/3+1/100} from regular points of the facet boundary, macroscopically apart, inside (p,1)×(r,1), and vertical cuts from them to the bottom side
+**Step 1, only faces next to the boundary of the facet matter.** Fix ρ > 0 and let F be the faces of the gas facet at distance ≥ n^{−2/3+1/100} from its boundary and ≥ ρ from its cusps. Take edge faces f_j in F at distance
+n^{−2/3+1/100} from regular boundary points, and f in F. Let f, g in F and f_j, f_k be joined by two paths in F, f_j to f and f_k to g, at distance ≥ n^{−1/16} from each other. Then
+
+    Cov'( h'(f) − h'(f_j), h'(g) − h'(f_k) ) = −Σ ± K(y1,x1)K(y2,x2) K_{A'}⁻¹(x1,y2) K_{A'}⁻¹(x2,y1)
+
+over pairs of edges on the two paths. Write K_{A'}⁻¹ = K⁻¹ − R, R(x,y) = K⁻¹(x,w)K⁻¹(b,y)/K⁻¹(b,w), and expand.
+* K⁻¹K⁻¹: this is the covariance in A, O(e^{−n^{1/200}}) by [BN] Lemma 3.8.
+* RR: R has rank one, so R(x1,y2)R(x2,y1) = R(x1,y1)R(x2,y2), and |R(x_i,y_i)| ≤ C n e^{−n gap(X_i)}, because the contours for x_i and y_i run at the levels M(X_i) and m(X_i).
+* K⁻¹R: |K⁻¹(x1,y2)R(x2,y1)| is the left side of Lemma 4 up to a factor Cn.
+On F, n·gap ≥ const·n^{3/200}. So these covariances are O(e^{−n^{1/200}}) in total. Quadruples without such separated paths are a fraction O(n^{−1/16}) of all, and the covariances are bounded there, since |h' − h| ≤ 1 in the
+coupling and the variances in A are bounded ([BN]). Averaging, (mean of h' over F) − (mean of h' over the edge faces f_j) − its expectation → 0 in L²(A'), and, all moments being bounded, in every L^p.
+So the limiting moments of Z' (ρ → 0 after n → ∞) are those of the mean of h' over edge faces, i.e. averages of E' ∏(h'(f_i) − E'h'(f_i)) over edge faces a macroscopic distance apart.
+
+*Correction.* Version 6ad63f6 claimed here that the coupling variable ξ = h' − h is constant on F, because E ξ(f) − E ξ(f') is exponentially small. That does not follow: the path P could separate f from f' in either
+order with equal probability. Exact sampling (ref2.py) indicates that the claim itself is true (P enters a box at the centre with probability .40, .078, .015, .001, 0 at n = 8, 12, 16, 20, 24), but it is no longer used.
+
+**Step 2, cuts.** Take m edge faces f_1..f_m as in Step 1, macroscopically apart, inside (p,1)×(r,1), and vertical cuts from them to the bottom side
 which avoid cusps, tangency points, vertical tangents, and the points where the parameter of the arctic curve is s_b or s_w. In the frozen region at the end, the type of each edge on the cut is
-deterministic with probability 1 − O(e^{−n^{c}}) in A, hence also in A' (its rank-one correction is bounded as in Step 1). Heights are polynomially bounded, so the cuts may be stopped at distance
+deterministic with probability 1 − O(e^{−n^{c}}) in A, hence also in A' (P'(e) = P(e) ± R-diagonal, which is exponentially small there: the two real critical points of a frozen X give the levels, with a gap as in Lemma 4). Heights are polynomially bounded, so the cuts may be stopped at distance
 n^{−2/3+1/100} beyond the arctic curve. All remaining edges are in regimes I, II, III.
 
 **Step 3, one-point lemma.** On these cuts, with c_X = Λ_X(ζ_X), ζ_X the critical point in Σ+ (the double point of the nearest arctic position in regime III),
@@ -118,7 +139,9 @@ n^{−2/3+1/100} beyond the arctic curve. All remaining edges are in regimes I, 
 and in regime I both are given by Laplace's method at ζ_X, σζ_X and s_w (resp. s_b), with relative error O(n^{−1/2}).
 *Proof.* As in Theorem B the double integral runs over (contour of X) × C_w. The region bounded by the X-contour contains s_w (resp. s_b), since the contour meets A0 only near the zeros of its integrand or, for
 frozen X, near one real critical point between g and δ (choose the end of the cut on the matching side of the turning point). The single integrals are bounded as in Lemma 2 by the value of the exponent at the
-intersections of the two contours. These stay away from s_w (resp. s_b), because the cut avoids the arctic point with that parameter; there Λ_w < c_w − κ (resp. Λ_b > c_b + κ), so they are smaller by a
+intersections of the two contours. (Theorem B used a < s_b, s_w < β here; before the crossing s_b may exceed β and s_w may be below a. For K⁻¹(b,y) start with C_b crossing A0 at a point of (a,β) and slide it to s_b.
+Since ω has no ζ-pole at β for b on the top side, and the crossing stays inside the region bounded by the X-contour, which contains [a+,g−], neither the double integral nor the single integrals, written as paths from
+the intersections to a or δ, change. Symmetrically for K⁻¹(x,w) and a.) These stay away from s_w (resp. s_b), because the cut avoids the arctic point with that parameter; there Λ_w < c_w − κ (resp. Λ_b > c_b + κ), so they are smaller by a
 factor e^{−κn}. In the double integral 1/E(ζ,η) is smooth near the pair of saddles, for the same reason. The integral at the fixed simple saddle gives n^{−1/2}. What is left is a one-variable
 integral of e^{±nΛ_X} with a smooth amplitude: two simple saddles merging at a fold. The uniform method of Chester–Friedman–Ursell reduces it to Airy functions, which gives α(X) and, where
 n|Λ''|³ ≥ c n^{1/2} (regime I), Laplace's formula with relative error O((n|Λ''|³)^{−1}). ∎
@@ -135,7 +158,7 @@ the arctic curve contribute O(ε^{1/2}), uniformly in n. On the rest all points 
 
 As in [BN], products with mismatched saddles at some point oscillate and sum to o(1); in the others ζ and η at each point are the same saddle, so the factors c cancel round every cycle. What remains is a Riemann sum
 for the right-hand side of [BN] Theorem 3.1 with z' in place of z. The algebra of [BN] Section 4 holds for every real argument of the theta function and gives the moments of the discrete Gaussian with z'.
-With Step 1 this proves (ii). ∎
+With Step 1, and [BN]'s identification of these limits for A with the moments of the discrete component, this proves (ii). ∎
 
 At tangency s_w = s_b the shift is 0, matching Theorem B. The gas/liquid position of f plays no role in the shift: it is the distance on the outer oval between the two critical points.
 

@@ -2566,3 +2566,15 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
   cov.py (T=.5, faces .24 apart): covariance of two facet heights against Var of the shifted discrete Gaussian, no free parameter. No dents and past tangency: .0070 vs .0070, .0693 vs .0694 at n=40.
   Before tangency it moves toward the prediction but is not there yet at n=40: t=.1: .1267/.1145, .1163/.1145, .1846/.2107, .2196/.2461; t=.3: .1738/.2269, .2215/.2269, .0236/.0328, .0354/.0558.
   Errors shrink roughly like 1/n or slower in this range; the sharper confirmation is the blind test of 12.53 at n up to 128.
+
+## 12.55 Internal referee report on PROOF.md
+* ERROR (serious, repaired): Theorem C(ii), Step 1. "E xi(f) - E xi(f') exponentially small, so xi is constant on the bubble" is a non sequitur (signed difference of two probabilities). onept.py and the "one block" check in 12.54
+  tested only that difference, so they were no evidence for the claim. Replaced by a second-moment argument with a new Lemma 4 on pairs of points in the gas facet (interlacing of critical points on the inner oval).
+  - A first repair without the interlacing distinction would have been wrong as well: the exponent is >= 0 for some pairs near different cusps (ref1.py).
+  - Lemma 4(a) checked on all grid pairs for 12 weight sets: 0 violations (ref3.py). 4(b) is argued, not separately tested.
+  - The original claim seems to be true: exact sampling, two-periodic T=.4, dents (1/2,1/2): P(path enters a radius-2 box at the centre) = .4036 .0783 .0147 .0013 .0000 at n = 8,12,16,20,24 (20000,8000,3000,1500,700 samples);
+    the sampler reproduces the exact q within noise. A first attempt with Markov-chain sampling did not mix and was thrown away.
+* GAP (repaired): Step 3 reused Theorem B's residue argument, which needs s_b, s_w in (a,beta); false for many uncrossed pairs. Fixed by sliding the contour across the angle, where the integrand has no pole.
+* GAP (repaired): cusps of the facet were not excluded from the average in Step 1.
+* Re-read without finding an error: Lemmas 1, 2, 3; Theorem A; Theorem B; Theorem C(i); the exponent n|Lam''|^3 >= c n^{1/2} in regime I; the rank-one bound against BN's product bounds.
+* Not checked by me: BN's lemmas themselves; that their averages over the facet may include faces at distance n^{-2/3+1/100} from its edge (needed for A in Step 1; follows from their Lemma 3.8 by the same covariance argument).

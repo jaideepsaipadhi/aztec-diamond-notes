@@ -1,0 +1,12 @@
+sym .5 pairs 27225 interlaced 26617 E>=0 40 | interlaced and E > -max gap: 0 max of E+max gap 2.8e-17
+sym .3 pairs 142129 interlaced 141905 E>=0 4 | interlaced and E > -max gap: 0 max of E+max gap 1.1e-16
+gen pairs 6561 interlaced 6505 E>=0 4 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand3 pairs 5625 interlaced 5573 E>=0 6 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand4 pairs 3249 interlaced 3226 E>=0 0 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand5 pairs 16900 interlaced 16821 E>=0 1 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand6 pairs 27889 interlaced 27760 E>=0 5 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand7 pairs 676 interlaced 672 E>=0 0 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand8 pairs 5625 interlaced 5574 E>=0 5 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand9 pairs 38809 interlaced 38574 E>=0 16 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand10 pairs 100 interlaced 98 E>=0 0 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
+rand11 pairs 1681 interlaced 1660 E>=0 0 | interlaced and E > -max gap: 0 max of E+max gap 0.0e+00
