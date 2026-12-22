@@ -3,8 +3,8 @@ import numpy as np
 from fock import *
 from aztec import P
 from ref1 import facet
-def pos(L):
-    s=np.sign(np.r_[L[1:],L[0]]-L); k=[i for i in range(len(L)) if s[i-1]!=s[i]]; return [i for i in k if s[i-1]>0],[i for i in k if s[i-1]<0]
+from ref3pos import pos
+
 rng=np.random.default_rng(5); fs=[('sym .5',F(.5,(0,.25,.5,.75),0)),('sym .3',F(.3,(0,.25,.5,.75),0)),('gen',F(*P['gen']))]
 while len(fs)<12:
     a=np.sort(rng.random(4)); a-=a[0]
