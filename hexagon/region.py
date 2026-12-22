@@ -13,12 +13,14 @@ def oldb(p,N,r):         # frame-r black b'_{p'} : 1-edge partner; r-th frame: b
     return p
 def right(R,N,k,r=0,d=0):   # top k ends of the right side of frame r raised by 1; side sits at X=2N+d
     W,B=set(R[0]),set(R[1]); w=lambda *p: old(p,N,r); b=lambda *p: oldb(p,N,r); S=2*N+d
-    B.remove(b(S,2*N-k)); B.add(b(S,2*N))
+    if k is not None: B.remove(b(S,2*N-k))
+    B.add(b(S,2*N))
     for X in range(N+1,S): W.add(w(X,2*N)); B.add(b(X,2*N))
     return W,B
 def left(R,N,k,r=0,d=0):    # bottom k starts of the left side lowered by 1; side at X=-d
     W,B=set(R[0]),set(R[1]); w=lambda *p: old(p,N,r); b=lambda *p: oldb(p,N,r)
-    W.remove(w(-d,k-1)); W.add(w(-d,-1))
+    if k is not None: W.remove(w(-d,k-1))
+    W.add(w(-d,-1))
     for X in range(-d+1,N): W.add(w(X,-1)); B.add(b(X,-1))
     return W,B
 def shift(R,s=3): return tuple({(x+s,y+s) for x,y in A} for A in R)
