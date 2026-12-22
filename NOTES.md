@@ -2408,3 +2408,16 @@ van Horssen–Kuijlaars warn) and the law fails. Not decided.
   Three of the four blind brackets sit just outside the predicted value (by under 1 unit in 54), consistent with but not proving a finite-size drift.
 * Explains §12.41: (45,54,60) and (46,53,61) are past the boundary for hexw4, so there is no gas bubble at the centre and the
   closed form does not apply. hexw2 (generic) at those shapes is not covered by the criterion.
+
+## 12.43 Smooth notch term identified (Kuijlaars class, regular hexagon, notch depth d = O(1))
+Notch: top k of the a = N right-hand endpoints raised by d; η = 1 − k/N. Let s(η) ∈ (1/6, 5/6) be the unique zero, between A(P∞) and
+A(P0) on the unbounded oval, of the action differential ω − dlogλ + (η)dlogz at that boundary point (notchpt.py; charges as in vH–K Table 1).
+**Conjecture:  Δe = d·[ s(η)/2 − 5/12 ]  mod 1, as N → ∞**   (5/12 = A(P0)/2, so Δe = (d/2)[A(s) − A(P0)]).
+* Found on hexw4 N=54 d=1 (19 positions; the constant 5/12 and coefficient ½ read off there). Max deviation 0.0101 (midpoint).
+* Convergence at fixed η, N = 54, 108, 162:  hexw4 η=.5: −.0101, −.0043, −.0027;  kc_4.0 η=.5: −.0333, −.0167, −.0099;
+  kc_4.0 η=.278: −.0031, −.0017, −.0011. Consistent with O(1/N) or faster.
+* BLIND (prereg_notch.json, commit 95466cc), N=108: kc_4.0 d=1, five positions: misses 4e-5, 2e-5, 1.7e-2 (midpoint), 1.7e-3, 3.4e-4;
+  kc_4.0 (k30,d2) 5e-4, (k78,d3) 9.6e-3; hexw4 d=2: 9e-4, 1.4e-2 (mid), 1.0e-2; d=3: 1.5e-3, 1.1e-2.
+  The other pre-registered entries (30 in all, incl. hexw4 d=1 which were already known) were not run or were not blind.
+* This is §12.23's guess with P_notch = s(η) and ν = P0. Not proved. Macroscopic notches (d ~ N) are NOT covered: there the limit shape
+  itself changes and s, ω must be recomputed. Generic weights not tested.
