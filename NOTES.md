@@ -2618,3 +2618,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
   Refined misfits at n=32,48,64,80,96: (1/2,1/2) .0072 .0020 .0023 .0054 .0007 (leading .015 .025 .657 .018 .010); (3/8,5/8) .0058 .0016 .0009 .0029 .0007; (5/8,5/8) .0500 .0013 .0004 .0009 .0007; (3/4,1/2) .0148 .0017 .0018 .0107 .0028.
   19 of 20 improve; (5/8,5/8) at n=32 gets worse (.006 -> .050), not understood.
 * Same refinement in genus 1, two-periodic, n=32,64,128 (refined1.out): (1/2,1/2) .0053 .0012 .0001; (3/8,5/8) .0002 .0000 .0000; (5/8,5/8) .0128 .0032 .0008; (3/4,1/2) .0574 .0152 .0015.
+
+## 12.60 Several dents again; the theory's integral without Laplace
+* deepdents.out (valid unsymmetric weights): leading order passes for mixed/matched cases, but for two crossing pairs it is poor: (5/8,3/4),(3/8,1/2): .65 .52 .27; (3/8,5/8),(5/8,3/4): .059 .052 .069 (not decreasing).
+* Reason: two s_w (or s_b) are closer than a saddle width and the integrand vanishes where they coincide; Laplace's method is not yet valid at n<=128.
+* quadk.py: evaluate the 2k-fold integral on the vertical contours numerically, with the twisted theta sum. No parameter, no 1/n expansion. Misfits at n=128: between 1e-8 and 3e-5 in all 14 cases (1 and 2 pairs, two-periodic and
+  unsymmetric "deep" weights); at n=32 at most 2.5e-3. This is by far the strongest check of the shift formula and of Theorem D.

@@ -205,8 +205,13 @@ constant times n^{−1/2}e^{n(c_w−c_b)} ∬ e^{−αx²−β'y²}(δ + i(x−y
 O(n^{−1/2}) Σ_{cut} α² = O(n^{−1/2}), and Lemma 1 gives the claim. ∎
 So the shift s_w − s_b goes to 0 continuously at tangency, and Theorems B, C, F cover all positions of one pair of dents at fixed distance from the corner.
 
+## Remark: any genus, several angles per family, and a sharper finite-n statement
+Genus one is used only through: (1) Sigma_+ is planar, so folded paths with interlacing ends meet; (2) the critical-point count; (3) Fay's identity. For an M-curve of genus g and N poles there are N+2g-2 critical points: at least two on
+each inner oval and one between neighbouring angles of the same family. This leaves exactly one for L_b, one for L_w and two for h, as in genus one. So Theorems A-F hold for every genus g >= 1 and any number of angles per family, with
+z in R^g, the Abel map A in place of the coordinate u, and shift A(s_w) - A(s_b).
+NOT PROVED, but strongly supported (quadk.out): the twisted ratio R_phi equals the 2k-fold integral with the twisted theta sum up to a very small, apparently exponentially small, error (3e-5 or less at n=128 in 14 cases).
+
 ## Limits
-* One angle per strand family; several angles per family should work with intervals for points, not written.
 * Dents at fixed macroscopic distance from the corner. Several dents: ties between optimal matchings, and tangent pairs inside a larger family, are not treated.
 * Theorem C(ii) uses the lemmas of Berggren–Nicoletti as a black box and needs their assumptions on the weights.
 * Dents on the bottom and right sides are not written (same argument at each corner).
