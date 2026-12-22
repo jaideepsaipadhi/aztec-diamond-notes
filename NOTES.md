@@ -2469,3 +2469,14 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Combined statement (conjecture, m fixed, N -> ∞, regular hexagon with gas centre):
     de = ½ Σ_{right units j} [A(s_j) − A(Y_{a+c+j})] − ½ Σ_{left units i} [A(s_i) − A(Y_{−1−i})].
   Left side tested for one unit only (i = 0). The other four sides (columns, diagonals) are NOT tested.
+
+## 12.48 Single notches on all six sides (exact 120-degree rotation)
+* rot.py: relabelling edges (h, v, 1) -> (1, h, v), (X',Y') = (y−x+N, 2N−1−x), wh' = wv/wh, wv' = 1/wh, maps the regular N-hexagon (3|N) to
+  itself with rotated weights. EXACT up to gauge: checked in rational arithmetic, Z = (Π wh)·Z(rot) for N=3, 6, once and twice.
+  Tentacles rotate as K' = Y − 1, X' = K, Y' = X. So on the next pair of sides the notch reference point is a column tentacle X, and
+  on the last pair a diagonal tentacle K, in place of the row tentacle Y; s is the matching zero.
+* This is the same conjecture applied to rotated weights, so it tests it on four further weight sets rather than being a new law.
+* BLIND (prereg_sixsides.json, commit ae86ebb): hexs102, hexw2, both rotations, 3 right + 3 left one-unit notches each; 48 runs, all done.
+  Max error N=54 1.00e-2, N=108 5.8e-3. 22 of 24 cases shrink; not shrinking: [('hexs102r1', 2, -23, -24), ('hexs102r2', 5, -5, -7)] (units 1e-4, N=54 then 108).
+  Residue of k changes between sizes in the k=28 and k=41 cases, as in §12.46–47; not separately checked here.
+* Not tested: two notches on ADJACENT (non-opposite) sides at once; notches next to a corner; more than one unit on the rotated sides.
