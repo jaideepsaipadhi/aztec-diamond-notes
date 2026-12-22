@@ -2422,3 +2422,15 @@ A(P0) on the unbounded oval, of the action differential ω − dlogλ + (η)dlog
   The other pre-registered entries (30 in all, incl. hexw4 d=1 which were already known) were not run or were not blind.
 * This is §12.23's guess with P_notch = s(η) and ν = P0. Not proved. Macroscopic notches (d ~ N) are NOT covered: there the limit shape
   itself changes and s, ω must be recomputed. Generic weights not tested.
+
+## 12.44 Generic step laws re-tested with exact Abel images, all 27 residues
+* steplaw.py: tentacles labelled exactly from the transfer curve. X_x: λ=0 at z=−Π_y wh[x]/Π_y wv[x]; Y_y: z=0, λ=Π_x wh[x][y];
+  K_k: z=∞, λ/z=Π_x wv[x][x−k]. All nine lie on one interval (R1, R1+1) and the "cut tentacle" rule of §12.13 is not needed.
+* Known sets, N=54, 26 steps each: hexw2 max error 1.0e-5, hexw 1.1e-5 (old closed form: 5e-5, 8e-5). The 1e-4 a-side error of §12.13
+  was the old Abel pipeline, as suspected.
+* BLIND (prereg_steps.json, commit 48b0aea; a, b and c steps, mixed): N=54, 26 steps each:
+    hexs102 max 6.3e-5 (window fit 1e-6);  hexs101 max 4.4e-2 (fit 5e-4);  hexw7 max 1.9e-2 (fit 2e-4).
+  The two misses shrink at N=108 on 7 test shapes: hexs101 max 1.7e-2 -> 3.0e-3, hexw7 max 1.8e-2 -> 2.1e-3. Consistent with finite
+  size, not yet converged. (hexw7 shapes 100: 2.4e-4 -> 1.3e-3 is not monotone.)
+* CAUTION: hexw7 values at N=54, including e0 = 0.07332 quoted in §12.33, are therefore NOT converged at the 1e-3 level.
+  Any test in §12.33–12.38 that used it to 4e-4–6e-4 had this second problem as well.

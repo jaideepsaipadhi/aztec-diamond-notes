@@ -1,0 +1,2 @@
+hexw2 min prob 5e-10 fit-res max 1e-06 cycle-1 -2e-09 label err 1e-04 | 26 steps from e(54^3): max err 1.0e-05 at (56, 56, 54) rms 5.4e-06
+hexw min prob 3e-13 fit-res max 8e-06 cycle-1 -7e-09 label err 3e-04 | 26 steps from e(54^3): max err 1.1e-05 at (56, 54, 54) rms 8.6e-06
