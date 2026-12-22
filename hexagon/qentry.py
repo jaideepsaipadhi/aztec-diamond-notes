@@ -1,3 +1,4 @@
+# WARNING: wrong sign on one bounded-oval branch; use signfix.py (NOTES 12.39)
 import numpy as np
 from scipy.integrate import quad
 from scipy.optimize import brentq

@@ -2265,6 +2265,7 @@ divisor of Σ; with no Kasteleyn operator on R̂ there is no combinatorial recip
   identified.
 
 ## 12.30 ε found (Kuijlaars class), confirmed blind:  e0 = Re[A(Q*) − 2A(B1)]
+> **CORRECTION (22 Dec 2026): the formula simplifies to e0 = −Re A(Q*); the B1 term came from a sign slip, see §12.39.**
 The remainder g of §12.29 is exactly A(R1), R1 = (z_max, λ1(z_max)) on the unbounded oval: matches to 1e-5 on the three
 best-resolved scan points ((2,0.7), (3,0.7), (0.6,1.8)); 3.5e-4 and 8.4e-4 on the two small-bubble points (β ≈ 0.13–0.16).
 Since z − z_max has divisor 2B1 + R1 − 3P∞ and A(P∞) = 1/6, 2A(B1) + A(R1) ≡ ½, so
@@ -2286,6 +2287,7 @@ not credible. The general pipeline's Abel data are too coarse at degenerate tent
 should coincide spread by 0.03), so the gauge transplant itself is unverified. Open: generic-weight ε. Kuijlaars class: closed.
 
 ## 12.32 Exact transfer-curve Abel tool for generic weights; ε transplant still not found
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 * tcurve.py / genE0.py / unb.py: for any 3×3 weights, the curve det(λI − W(z)) = 0 (coefficients fitted exactly), bounded oval
   located between the branch-point pair where the same roots merge, adjugate points Q on it, and the unbounded oval traced arc by
   arc through P∞ (z→±∞), P1 (λ→0) tentacles. Normalisation: bounded-oval period = 1. Reproduces Kuijlaars-class D values exactly.
@@ -2299,6 +2301,7 @@ should coincide spread by 0.03), so the gauge transplant itself is unverified. O
   not captured by integer/half-integer tentacle combinations; the τ-function on R̂ for generic weights is needed to say which.
 
 ## 12.33 Exact oval tracing; generic ε candidate found and falsified blind
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 * unb.py fixed: a branch point at z = −1.0e-5 (hexw2) / 2.3e-6 (hexw) had been filtered out; with it the unbounded oval threads the
   three z = 0 tentacles through two small loops and the full cycle integrates to 1 − 2e-9 (hexw2), 1 − 7e-9 (hexw). Family sums
   ΣP∞ ≡ ΣP1 ≡ ΣP0 (mod 1) hold, as Abel requires. positions.py gives all 9 tentacles relative to R1.
@@ -2309,6 +2312,7 @@ should coincide spread by 0.03), so the gauge transplant itself is unverified. O
   1e-5). **Falsified** (error 5.4e-3). Generic ε remains open; Kuijlaars-class ε (§12.30) stands.
 
 ## 12.34 Generic ε is not Abel-linear in the available data
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 Extended candidate points: adjugate zeros of all three cyclic transfer products W_s = T_s T_{s+1} T_{s+2} (18 points on the bounded
 oval, qall.py, refined by 1-D minimisation), coefficients ±½, ±1, ±2; tentacle combinations n ∈ {0,±½,±1,±3/2}^9 with |n|_1 ≤ 3;
 offsets in {0, ±1/6, ±1/3, ½}. Requiring hexw2, hexw and hexw7 simultaneously within 4e-4: 47M hypotheses, ZERO hits (chance 0.02).
@@ -2317,6 +2321,7 @@ infinity. In Kuijlaars' class it is (§12.30); generically some non-Abel constan
 of the Riemann–Hilbert analysis, which reduces to Abel data only under his symmetries) must enter.
 
 ## 12.35 Branch points added: still no Abel formula for generic ε
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 All six z-branch points of the transfer curve located exactly (positions2.py): B1 (z_max), B3 (z_min) on the bounded oval and four on
 the unbounded oval; each unbounded one checked by 2A(B_b) + A(R_b) ≡ ΣA(P∞) (holds to 1e-5 on all three sets). Search
 e0 = s_Q u(Q) + Σ_b c_b u(B_b) + h, degree 0, Q over 18 adjugate points, c_b ∈ {−2..2}, h ∈ {0, ±¼, ±1/6, ±1/3, ½}, both lifts of
@@ -2324,6 +2329,7 @@ B1: 2.0M hypotheses on hexw2 + hexw + hexw7, zero within 6e-4 (chance 0.003). To
 not a low-integer combination of Abel images of any of the curve's distinguished real points.
 
 ## 12.36 Generic parametrix, step 1: the pole data contain no new points
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 Kuijlaars' parametrix rows have poles at zeros of individual eigenvector entries. qentry.py locates the zeros of every adjugate entry
 adj_ij(λI − W_s(z)) on the bounded oval (27 entries, brentq): each entry vanishes at exactly two points, the common zero of column j
 and the common zero of row i (hexw4 and hexw2; agreement 3e-5, limited by the earlier column/row localisation). So the parametrix
@@ -2333,6 +2339,7 @@ distinct points at infinity (all equal to 1 in Kuijlaars' class, where P∞ is a
 (supp μ_eq), which fixes which lift of each point is used. Neither is Abel data of a fixed point; the first is the natural candidate.
 
 ## 12.37 Generalising Kuijlaars' Lemma 8.4: divisor count (no closed formula reached)
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 Class case: f_j on R̂ = C/(2Z+τZ), multiplier −1 under u -> u+2; poles at both lifts of Q*_j; zeros at the σ-lift of P∞ (forces
 φ_j(P∞)=0) and one free zero Z_j = 2x_j − 1/6 (+τ/2) fixed by Abel. Generic case: φ_j must vanish at the σ-lifts of the THREE points
 P∞,k, so f_j needs ≥3 fixed zeros; the only allowed poles are lifts of zeros of the eigenvector entries, i.e. the row-j point
@@ -2346,7 +2353,19 @@ identification is where the non-Abel piece lives. Closing this needs the full ge
 symmetric equilibrium support); not attempted further here.
 
 ## 12.38 Moving the base fibre (z_max -> general z): no solution
+> **CORRECTION (22 Dec 2026): affected by the branch-sign bug, see §12.39. Conclusions about generic ε below are RETRACTED.**
 Generalising the class formula's z_max fibre to the fibre over an arbitrary z in (z_min, z_max): e0(z) = −D(Q*_c1) + u(R_z) + u(P1)
 − ½Σu(P∞) − ½ (equals §12.30 at z = z_max). For hexw2, hexw, hexw7 and each of the three λ=0 tentacles as P1: no z in
 (z_min, z_max) reproduces the measured e0 (no sign change of the residual). The generic non-Abel piece is not a relocation of the
 base fibre along the bounded oval.
+
+## 12.39 Correction: branch-sign bug on the bounded oval
+* On the bounded oval u(Q) − u(B1) = −c∫_{z0}^{zmax} dz/P_λ on BOTH branches. genE0.py, qall.py and qentry.py multiplied one branch by
+  an extra −1, so divisor points on that branch were misplaced. signfix.py has the correct sign.
+* Retracted: every conclusion in §12.32–12.38 about generic ε that rests on those points, including the 47M and 2M null searches, the
+  hexw7 "falsified" candidate as a statement about the true points, and the claim that a non-Abel constant is needed.
+  Generic ε is OPEN; nothing is currently known to exclude an Abel formula.
+* Kuijlaars class: §12.30 used x = x(B1) + D instead of x(B1) − D. With 2A(B1) + A(R1) = ½ the formula becomes e0 = −Re A(Q*).
+  Same numbers as before: agrees to 1e-5 at (2,.7), (3,.7), (.6,1.8) and the blind point (4,.5); off by 3.5e-4 at (1.5,.7) and
+  8.5e-4 at (.5,.7), the two smallest bubbles (finite size suspected, not confirmed).
+* Not affected (do not use this code): scale 2/Im B, half-period law, step laws, corner law.
