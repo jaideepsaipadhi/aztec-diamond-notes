@@ -2436,6 +2436,7 @@ A(P0) on the unbounded oval, of the action differential ω − dlogλ + (η)dlog
   Any test in §12.33–12.38 that used it to 4e-4–6e-4 had this second problem as well.
 
 ## 12.45 Fixed-depth notch on GENERIC 3x3 weights: de = (d/2)[A(s(η)) − A(Y_{a+c})]
+> **CORRECTION: valid for d = 1 only; for d > 1 see §12.46.**
 * Same as §12.43 with each triple charge split into its three tentacles (exact positions, steplaw.py); s(η) is the unique zero of the
   boundary action differential in (max A(K), min A(Y)). No fitted parameter. Reduces to §12.43 when tentacles merge. gnotch.py.
 * hexw2 (not blind): N=54, 15 positions, max |diff| 7.4e-3; N=108, 7 positions, max 2.9e-3.
@@ -2444,3 +2445,16 @@ A(P0) on the unbounded oval, of the action differential ω − dlogλ + (η)dlog
   hexs102 k/N=1/9: −2.3e-4 -> −1.1e-4; 1/2: −1.56e-3 -> −7.7e-4. I.e. errors halve: O(1/N). Linear extrapolation of these four:
   −1e-4, +6e-4, +1e-5, +2e-5.
 * Tested only for d=1 on generic weights, right side, regular hexagon. Numerical evidence, not a proof.
+
+## 12.46 Several notches add; corrected depth formula on generic weights
+Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m fixed, regular hexagon, right side:
+    de = ½ Σ_{j=0}^{m−1} [ A(s(1 − k_{j+1}/N)) − A(Y_{a+c+j}) ]   mod 1,   N → ∞.
+* CORRECTION to §12.45: the "(d/2)[A(s) − A(Y_{a+c})]" form is wrong for d > 1 on generic weights; each further unit uses the next row
+  tentacle. (Same thing for d=1, and in the Kuijlaars class where the three Y coincide, so §12.43 stands.)
+* Predictions for both forms committed before running (prereg_twonotch.json, commit d996043): hexw2 and hexs102, 7 configurations each,
+  N=54 and 108 (28 runs, all done). Two- and three-notch, depth 2 and depth 3.
+    new form: max error N=54 2.6e-2, N=108 1.1e-2.   old form at N=108: 3.9e-2 to 8.5e-2 (ruled out).
+  13 of 14 configurations improve from N=54 to 108.
+* The exception, hexs102 depth 3 (k=16 -> 32), is a residue change: over N=54,108,162, N·err is constant at fixed k mod 3
+  (≈ +0.33, +0.27, +0.91 for k ≡ 0, 1, 2). So the error is c(k mod 3)/N.
+* Numerical evidence only; m = O(1), one side.
