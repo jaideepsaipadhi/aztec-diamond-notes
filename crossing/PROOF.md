@@ -98,7 +98,7 @@ steepest-descent contours of Berggren–Borodin for single points. The proof bel
 
 **Step 0, Lemma 4 (two points of the gas facet).** For X in the gas facet Λ_X has on A1 two maxima and two minima, which alternate. Let M(X) be the smaller maximum, m(X) the larger minimum,
 gap(X) = M(X) − m(X) > 0; near a regular point of the facet boundary gap ≥ const·dist^{3/2} (fold). The ζ-contour at X can be taken as two loops through β, δ and the two maxima (Λ_X ≥ M(X)), the η-contour as two
-loops through a, g and the two minima (Λ_X ≤ m(X)). Let x1 be at X1, y2 at X2, X1 ≠ X2. Then, up to e^{o(n)} replaced by a constant,
+loops through a, g and the two minima (Λ_X ≤ m(X)). Let x1 be at X1, y2 at X2, X1 ≠ X2. Then, with C independent of n,
 
     e^{n m(X1)} · |K⁻¹(x1,y2)| · e^{−n M(X2)} ≤ C e^{−n max(gap(X1), gap(X2))}.
 
