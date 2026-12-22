@@ -2605,3 +2605,16 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem D: Lemma 1 for k pairs of dents was used but not stated (k disjoint paths, each from a black to a white dent; |h'-h| <= k). Added.
 * Theorem E: no error found. Not covered: ties, tangent pairs in a larger family.
 * None of these changes a stated shift or a numerical comparison.
+
+## 12.59 Correction (invalid unsymmetric tests), higher genus, refined finite-n prediction
+* **CORRECTION.** In 12.53, 12.56 and 12.57 the rows for the unsymmetric weights "gen" (T=.6, angles 0,.2,.45,.8) are NOT tests of the bubble height: the test face (1/2,1/2) lies in the rough region (gendepth.py; the facet's best point is
+  (.64,.56) with gap only .078). They must not be counted as evidence. Same for the "gen" rows of the blind predictions prereg_shift, prereg_multi, prereg_mixed. The partition-function checks with "gen" (hp.out, jcheck, fay.out) do not
+  use a face in the facet and stand. Replacement: unsymmetric weights "deep" (T=.35, same angles, t=.13, gap .169 at the centre), genbig.out and deepdents.out. These were run after the theory was fixed, not pre-registered.
+* HIGHER GENUS. The proofs use only: an M-curve (folding by sigma onto a planar domain), two critical points of the action per inner oval, and Fay's identity. So they extend to any genus g>=1:
+  the vector discrete Gaussian of all gas facets has its shift z in R^g moved by A(s_w) - A(s_b), A the Abel map. Also any number of angles per strand family.
+* Test in genus 2 (genus2.py: real Schottky group; two facets; joint characteristic function at 5 frequencies; prereg badac6c, n=32,64,128 leading order). Kernel formula in genus 2: 1.6e-5 at n=3 (truncated products). Leading-order
+  misfits (1/2,1/2): .015 .54 .32; (3/8,5/8): .013 .11 .024; (5/8,5/8): .006 .007 .002; (3/4,1/2): .020 .28 .10. So two pairs FAIL to look converged at leading order.
+* Explanation, found after the fact but without free parameters (g2refined.py): each level k of the discrete Gaussian has its own saddle point. The induced factor is 1+O(|k+z'|^2/n) with a large constant, visible when z' is near a tie.
+  Refined misfits at n=32,48,64,80,96: (1/2,1/2) .0072 .0020 .0023 .0054 .0007 (leading .015 .025 .657 .018 .010); (3/8,5/8) .0058 .0016 .0009 .0029 .0007; (5/8,5/8) .0500 .0013 .0004 .0009 .0007; (3/4,1/2) .0148 .0017 .0018 .0107 .0028.
+  19 of 20 improve; (5/8,5/8) at n=32 gets worse (.006 -> .050), not understood.
+* Same refinement in genus 1, two-periodic, n=32,64,128 (refined1.out): (1/2,1/2) .0053 .0012 .0001; (3/8,5/8) .0002 .0000 .0000; (5/8,5/8) .0128 .0032 .0008; (3/4,1/2) .0574 .0152 .0015.

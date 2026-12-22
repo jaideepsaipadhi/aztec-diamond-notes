@@ -1,0 +1,15 @@
+p,r 0.125 0.125
+  n  32 |R| meas 1.000 1.000 1.000 1.000 1.000 pred 1.000 1.000 1.000 1.000 1.000 | complex misfit 0.0000 sign -1 m (0, 0) | misfit if no shift 0.000
+  n  64 |R| meas 1.000 1.000 1.000 1.000 1.000 pred 1.000 1.000 1.000 1.000 1.000 | complex misfit 0.0000 sign -1 m (0, 0) | misfit if no shift 0.000
+p,r 0.5 0.5
+  n  32 |R| meas 1.087 0.975 1.090 1.034 1.480 pred 1.086 0.972 1.084 1.032 1.468 | complex misfit 0.0152 sign -1 m (0, 0) | misfit if no shift 0.759
+  n  64 |R| meas 0.958 0.917 0.826 0.936 0.718 pred 0.903 0.914 0.692 0.958 0.331 | complex misfit 0.5426 sign 1 m (0, -1) | misfit if no shift 1.580
+p,r 0.375 0.625
+  n  32 |R| meas 1.084 0.969 1.076 1.030 1.453 pred 1.083 0.967 1.072 1.030 1.442 | complex misfit 0.0125 sign -1 m (0, 0) | misfit if no shift 0.758
+  n  64 |R| meas 0.970 0.923 0.859 0.937 0.788 pred 0.952 0.918 0.811 0.942 0.686 | complex misfit 0.1123 sign -1 m (-1, 0) | misfit if no shift 1.664
+p,r 0.625 0.625
+  n  32 |R| meas 1.050 0.941 0.974 1.009 1.193 pred 1.050 0.941 0.972 1.009 1.186 | complex misfit 0.0063 sign -1 m (0, -1) | misfit if no shift 0.794
+  n  64 |R| meas 0.997 0.956 0.949 0.958 0.943 pred 0.995 0.956 0.946 0.960 0.936 | complex misfit 0.0074 sign -1 m (-1, -1) | misfit if no shift 1.856
+p,r 0.75 0.5
+  n  32 |R| meas 1.087 0.944 1.054 1.002 1.432 pred 1.084 0.943 1.048 1.003 1.412 | complex misfit 0.0201 sign -1 m (0, 0) | misfit if no shift 0.886
+  n  64 |R| meas 0.989 0.956 0.932 0.963 0.910 pred 0.944 0.929 0.801 0.966 0.655 | complex misfit 0.2752 sign -1 m (-1, -1) | misfit if no shift 1.824

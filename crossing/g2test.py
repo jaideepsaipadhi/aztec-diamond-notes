@@ -40,7 +40,7 @@ if __name__=='__main__':
         for _ in range(12): z=rng.random(2); x,y,sb,sw=rng.uniform(-3,3,4); l=S(z,x,y)-S(z,x,sw)*S(z,sb,y)/S(z,sb,sw); q=S(z+f.A(sw)-f.A(sb),x,y)*f.Er(x,sb)/f.Er(x,sw)*f.Er(y,sw)/f.Er(y,sb); er=max(er,abs(l-q)/(abs(l)+abs(q)))
         print("Fay err %.1e"%er); o={'%g %g n%d'%(p,r,n):[round(float(abs(x)),4) for x in pred(f,p,r,n)] for p,r in D for n in (32,64,128)}; json.dump(o,open('prereg_genus2.json','w'),indent=0); [print(k,v) for k,v in o.items() if 'n64' in k]
     else:
-        ns=(32,64,128); J=[(n,q) for n in ns[::-1] for q in [(0,0)]+Q]
+        ns=tuple(map(int,sys.argv[2:])); J=[(n,q) for n in ns for q in [(0,0)]+Q]
         with ProcessPoolExecutor(2) as ex: V=dict(zip(J,ex.map(solve,J)))
         ctx.prec=130; c=lambda t:acb(arb(t[0]),arb(t[1])); lev=[]
         R={(n,i):np.array([complex(c(V[n,q][i])/c(V[n,(0,0)][i])) for q in Q]) for n in ns for i in range(len(D))}

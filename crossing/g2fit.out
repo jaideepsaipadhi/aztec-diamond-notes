@@ -1,0 +1,24 @@
+p,r 0.5 0.5
+  n  32 misfit 0.0152 | after offset delta=(-0.0106,+0.0010), n*delta=(-0.34,+0.03): misfit 0.0092
+  n  48 misfit 0.0250 | after offset delta=(-0.1371,-0.0494), n*delta=(-6.58,-2.37): misfit 0.0003
+  n  64 misfit 0.6567 | after offset delta=(-0.1388,-0.0381), n*delta=(-8.88,-2.44): misfit 0.0005
+  n  80 misfit 0.0181 | after offset delta=(+0.0129,+0.0032), n*delta=(+1.03,+0.25): misfit 0.0000
+  n  96 misfit 0.0102 | after offset delta=(+0.0458,+0.0145), n*delta=(+4.40,+1.39): misfit 0.0046
+p,r 0.375 0.625
+  n  32 misfit 0.0125 | after offset delta=(+0.0243,+0.0088), n*delta=(+0.78,+0.28): misfit 0.0028
+  n  48 misfit 0.0023 | after offset delta=(-0.0372,-0.0269), n*delta=(-1.79,-1.29): misfit 0.0005
+  n  64 misfit 0.1123 | after offset delta=(-0.0454,-0.0111), n*delta=(-2.91,-0.71): misfit 0.0004
+  n  80 misfit 0.0995 | after offset delta=(-0.0221,-0.0085), n*delta=(-1.76,-0.68): misfit 0.0003
+  n  96 misfit 0.0024 | after offset delta=(-0.0009,-0.0008), n*delta=(-0.08,-0.07): misfit 0.0002
+p,r 0.625 0.625
+  n  32 misfit 0.0063 | after offset delta=(+0.0015,+0.0007), n*delta=(+0.05,+0.02): misfit 0.0036
+  n  48 misfit 0.0015 | after offset delta=(-0.0243,-0.0124), n*delta=(-1.17,-0.59): misfit 0.0008
+  n  64 misfit 0.0074 | after offset delta=(-0.0252,-0.0051), n*delta=(-1.61,-0.33): misfit 0.0002
+  n  80 misfit 0.0467 | after offset delta=(-0.0087,+0.0056), n*delta=(-0.70,+0.45): misfit 0.0001
+  n  96 misfit 0.0046 | after offset delta=(-0.0009,-0.0002), n*delta=(-0.09,-0.02): misfit 0.0004
+p,r 0.75 0.5
+  n  32 misfit 0.0201 | after offset delta=(+0.0722,+0.0204), n*delta=(+2.31,+0.65): misfit 0.0108
+  n  48 misfit 0.0098 | after offset delta=(-0.1144,-0.0358), n*delta=(-5.49,-1.72): misfit 0.0002
+  n  64 misfit 0.2752 | after offset delta=(-0.1357,-0.0395), n*delta=(-8.69,-2.53): misfit 0.0003
+  n  80 misfit 0.0411 | after offset delta=(+0.0154,+0.0051), n*delta=(+1.23,+0.41): misfit 0.0001
+  n  96 misfit 0.0301 | after offset delta=(+0.0629,+0.0189), n*delta=(+6.04,+1.82): misfit 0.0011

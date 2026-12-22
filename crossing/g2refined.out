@@ -1,0 +1,24 @@
+p,r 0.5 0.5
+   n  32 leading-order misfit 0.0152  refined misfit 0.0072
+   n  48 leading-order misfit 0.0250  refined misfit 0.0020
+   n  64 leading-order misfit 0.6567  refined misfit 0.0023
+   n  80 leading-order misfit 0.0181  refined misfit 0.0054
+   n  96 leading-order misfit 0.0102  refined misfit 0.0007
+p,r 0.375 0.625
+   n  32 leading-order misfit 0.0125  refined misfit 0.0058
+   n  48 leading-order misfit 0.0023  refined misfit 0.0016
+   n  64 leading-order misfit 0.1123  refined misfit 0.0009
+   n  80 leading-order misfit 0.0995  refined misfit 0.0029
+   n  96 leading-order misfit 0.0024  refined misfit 0.0007
+p,r 0.625 0.625
+   n  32 leading-order misfit 0.0063  refined misfit 0.0500
+   n  48 leading-order misfit 0.0015  refined misfit 0.0013
+   n  64 leading-order misfit 0.0074  refined misfit 0.0004
+   n  80 leading-order misfit 0.0467  refined misfit 0.0009
+   n  96 leading-order misfit 0.0046  refined misfit 0.0007
+p,r 0.75 0.5
+   n  32 leading-order misfit 0.0201  refined misfit 0.0148
+   n  48 leading-order misfit 0.0098  refined misfit 0.0017
+   n  64 leading-order misfit 0.2752  refined misfit 0.0018
+   n  80 leading-order misfit 0.0411  refined misfit 0.0107
+   n  96 leading-order misfit 0.0301  refined misfit 0.0028

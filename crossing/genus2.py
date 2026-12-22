@@ -38,8 +38,10 @@ class F2:
     def lam(s,m,u): return sum(q*np.log(np.abs(s.E(x,u))) for q,x in zip(m,s.ang) if q)
 PAR=dict(c=(-.75+1.0j,.9+1.15j),r=(.42,.5),ang=(-1.9,-.25,.55,2.6),t=(.1,.27))
 class Kf:   # adapter for fock.K
-    def __init__(s,f): s.f=f; s.a,s.b,s.g,s.b2=f.ang; s.t=f.t
-    def E(s,x,y): return s.f.Er(x,y)
+    def __init__(s,f): s.f=f; s.c={}; s.a,s.b,s.g,s.b2=f.ang; s.t=f.t
+    def E(s,x,y):
+        if (x,y) not in s.c: s.c[x,y]=s.f.Er(x,y)
+        return s.c[x,y]
     def th(s,v): return s.f.th(v)
     def d(s,i,j): return s.f.d(i,j)
 arc=lambda lo,hi,N=6001: np.tan(np.linspace(np.arctan(lo),np.arctan(hi)+(np.pi if hi<lo else 0),N)[1:-1])
