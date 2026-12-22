@@ -1,0 +1,4 @@
+hexw2 N 54 alt1:+0.0044 alt2:-0.0051 alt3:+0.0021 adjB1:+0.0148 adjB2:+0.0229 adjB3:+0.0142 adjC1:+0.0014 adjC2:+0.0034 adjC3:-0.0020 three1:-0.0076 three2:+0.0085  maxresid 1.1e-06
+hexs102 N 54 alt1:+0.0024 alt2:-0.0078 alt3:-0.0051 adjB1:+0.0170 adjB2:+0.0091 adjB3:+0.0176 adjC1:-0.0011 adjC2:-0.0012 adjC3:-0.0091 three1:-0.0057 three2:+0.0066  maxresid 6.6e-05
+hexw2 N 108 alt1:+0.0022 alt2:+0.0014 alt3:+0.0010 adjB1:+0.0082 adjB2:+0.0096 adjB3:+0.0125 adjC1:+0.0020 adjC2:+0.0010 adjC3:-0.0010 three1:+0.0031 three2:+0.0048  maxresid 3.1e-07
+hexs102 N 108 alt1:-0.0018 alt2:+0.0004 alt3:-0.0012 adjB1:+0.0060 adjB2:+0.0078 adjB3:+0.0119 adjC1:-0.0022 adjC2:+0.0016 adjC3:-0.0033 three1:+0.0023 three2:+0.0010  maxresid 7e-05

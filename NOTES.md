@@ -2480,3 +2480,22 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
   Max error N=54 1.00e-2, N=108 5.8e-3. 22 of 24 cases shrink; not shrinking: [('hexs102r1', 2, -23, -24), ('hexs102r2', 5, -5, -7)] (units 1e-4, N=54 then 108).
   Residue of k changes between sizes in the k=28 and k=41 cases, as in §12.46–47; not separately checked here.
 * Not tested: two notches on ADJACENT (non-opposite) sides at once; notches next to a corner; more than one unit on the rotated sides.
+
+## 12.49 Notches on several sides: additive, except that dents close across a corner cancel (crossing rule)
+* region.py: exact window pmf for ANY region given as white/black triangle sets. Checks (regchk.py): seven dented N=6 regions, Z > 0 and
+  equal in all three rotated frames in exact arithmetic; N=54 right notch equals the old solver to 5e-16.
+* Additivity committed first (prereg_multiside.json, 26aabcc), hexw2 and hexs102, N=54 / 108, 11 configurations each:
+    alternate sides    max 7.8e-3 / 2.2e-3      three sides at once  max 8.5e-3 / 4.8e-3
+    adjacent, type C   max 9.1e-3 / 3.3e-3      adjacent, type B     max 2.3e-2 / 1.25e-2
+* Type B is NOT always additive: for (kL,kR) = (15,42)/54, N·err grows (hexw2 .96, 1.49, 1.91; hexs102 1.08, 1.57, 1.95 at N=54,108,162).
+  Other type B cases are clean 1/N.
+* **Crossing rule** (found on hexw2, type B, 9 positions). s_L, s_R = critical points of the two dents, lifts as in rot.py:
+    type B (left dent of frame 1, right dent of frame 0):  de = additive + ½ max(0, s_L − s_R)
+    type C (right dent of frame 0, left dent of frame 2):  de = additive − ½ max(0, s_R − s_L − 1)
+  I.e. once the points cross, the two s-terms cancel and only the reference-tentacle terms remain. Reading: the two dents are then joined
+  by a direct path that no longer goes round the bubble (heuristic).
+* BLIND (prereg_cross.json, 93313f3), hexs102, N=108, measured − additive vs predicted correction:
+    crossed B: .04146/.04122, .03721/.03650, .07123/.07123;  crossed C: −.08828/−.08826, −.05345/−.05319, −.05783/−.05771, −.08746/−.08744
+    not crossed (predicted 0): B(20,48) +.0120 (gap only −.02, slow), B(10,20) +.0022, C(30,20) −.0036.
+  Largest miss when crossed 7.1e-4. Close to crossing convergence is slow: B(20,48) went .0177 -> .0120 and is not settled.
+* Not tested: other pairs at a corner than types B and C; dents with d > 1 here; dents at O(1) distance from a corner. Not proved.
