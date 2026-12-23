@@ -1,0 +1,7 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) pairs (x,y) 50 | counts (type, expected, found): {('oval', 0): 16, ('arc', 0, 0): 14, ('arc', 1, 1): 12} | violations 0
+RES   CASE x [-0.115  0.956 -0.842] y [-1.879  0.724  1.154] k 1 pair [0, 2] neg [0, 1] net if one end in P suffices [0, 0] | min of H-h on the arc 2.997 ['....................................................................', 'BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBQQQQQQQQQ']
+RES   CASE x [ 1.603 -0.524 -1.079] y [ 1.069 -1.723  0.654] k 0 pair [1, 2] neg [0, 1] net if one end in P suffices [0, 0] | min of H-h on the arc 2.748 ['QQQQQBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB', '....................................................................']
+RES tau 0.4 a (2.0, 1.75, 1.25) pairs (x,y) 50 | counts (type, expected, found): {('arc', 1, 0): 2, ('arc', 0, 0): 15, ('oval', 0): 6, ('arc', 1, 1): 6} | violations 2
+RES   CASE x [ 1.202 -0.449 -0.753] y [ 0.802 -1.477  0.675] k 0 pair [1, 2] neg [0, 1] net if one end in P suffices [0, 0] | min of H-h on the arc 1.359 ['QQQQQQQQBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB', '....................................................................']
+RES tau 0.65 a (1.5, 1.5, 1.0) pairs (x,y) 50 | counts (type, expected, found): {('oval', 0): 16, ('arc', 0, 0): 13, ('arc', 1, 1): 16, ('arc', 1, 0): 1} | violations 1
+RES tau 0.4 a (2.0, 1.75, 1.25) pairs (x,y) 50 | counts (type, expected, found): {('arc', 0, 0): 12, ('arc', 1, 1): 11, ('oval', 0): 26} | violations 0

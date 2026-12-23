@@ -2795,3 +2795,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem D' (merge levels in frozen and gas parts, c- <= c+) and Lemma G (partition into charts reaching the right sides) proved.
 * Join at the centre: estimate O(N^{-1/3}) written as a detailed sketch.
 * Left: a bound for the local (residue) terms on the interfaces. Tested only for N=8, 12.
+
+## 12.94 Local terms (unequal/KERNEL2.md, Lemma H)
+* Bound for the residue terms on the interfaces proved by a homology argument on the base curve (conjugation symmetry; two integer counts). Checked on 200 random pairs: 163 of 166 counts as claimed, 3 not resolved by the grid.
+* So the inverse Kasteleyn matrix with two gas regions is complete up to two standard expansions; not yet re-read.
+* Correction: the last step to the two-gas law is not routine. It needs the twisted matrix, whose kernel is not single-valued along the holes. Open.
