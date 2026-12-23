@@ -14,10 +14,11 @@ class Sz:
         # oval period of eta, continued up the line r from the real axis (positive root there)
         pv=r+1j*v; sq=g.sq(pv,s.c0); x=np.linspace(0,1,4001)+r+1j*tau/2; e=g.t1(x-s.f)/g.sq(x,s.c0); e*= (g.t1(pv[-1]-s.f)/sq[-1])/e[0]; s.X=np.real(np.trapezoid(e,x.real)); s.r=r
         # tables along Im u = y0, Re u in [-2.5,4.5]
-        s.y0=.04; s.x=np.linspace(-2.5,4.5,28001); p=s.x+1j*s.y0; s.dx=s.x[1]-s.x[0]; s.eta=lambda u:g.t1(u-s.f)/s.root(u); s.om=lambda u:s.C*s.root(u)*np.real(1)*g.t4(u-s.P[1]-s.P[2])*g.t4(u-s.P[1]+s.P[2])/np.prod([g.t1(u-b) for b in AL],axis=0)
+        s.y0=.04; s.x=np.linspace(-2.65,4.5,28601); p=s.x+1j*s.y0; s.dx=s.x[1]-s.x[0]; s.eta=lambda u:g.t1(u-s.f)/s.root(u); s.om=lambda u:s.C*s.root(u)*np.real(1)*g.t4(u-s.P[1]-s.P[2])*g.t4(u-s.P[1]+s.P[2])/np.prod([g.t1(u-b) for b in AL],axis=0)
         om0=s.om; o1=np.real(om0(np.array([1/6+1e-3+0j]))[0]); sig=-1. if o1>0 else 1.; s.om=lambda u:sig*om0(u); s.resq=[float(np.real(s.om(np.array([c+1e-4+0j]))[0])*1e-4) for c in Q6+P6]
         cs=lambda f:np.concatenate([[0],np.cumsum((f(p[1:])+f(p[:-1])+4*f((p[1:]+p[:-1])/2))/6)])*s.dx
-        s.Ie=cs(s.eta); s.Io=cs(s.om);
+        y_=s.y0*(np.polynomial.legendre.leggauss(30)[0]+1)/2; w_=np.polynomial.legendre.leggauss(30)[1]*s.y0/2; up=lambda f:1j*(w_*f(s.x[0]+1j*y_)).sum()
+        s.Ie=cs(s.eta)+up(s.eta); s.Io=cs(s.om)+up(s.om);      # start on the real axis, so that conjugation is exact
         K=np.arange(-4,5); s.k=np.array([(i,j) for i in K for j in K],float)
         d=np.array([.5,0.]); m=s.k+d; w=np.exp(-.5*np.einsum('ni,ij,nj->n',m,s.Q,m))*(-1.)**s.k[:,0]; gr=-(w[:,None]*(m@s.Q)).sum(0); s.gr=gr
         s.h2=lambda u:gr[0]*(1+s.eta(u)/s.X)/2+gr[1]*(1-s.eta(u)/s.X)/2; s.hp=np.unwrap(np.angle(s.h2(p)))

@@ -2785,3 +2785,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The components of the sublevel sets merge only at c(x) and c_0. Comparing F(c(x)) with F(c_0) decides which poles are isolated. Proof by counting; the unproved condition (C4'') is no longer needed.
 * The gap on the junctions is exactly F(c_0)-F(c(x)) > 0, and the weight (c+lambda)/2 makes the double part of the error matrix small for all pairs of junction points. Checked: 199 of 199 points.
 * Open: local terms, frozen and gas points, the centre.
+
+## 12.92 The centre (unequal/KERNEL2.md, step 3)
+* Lemmas E, F: at the triple point the saddle, the critical value, the amplitude and the type-dependent 1/N corrector are all smooth in x. The cancellation of the singular factors needs exactly the sqrt(du) in the kernel. Residual O(N^-2) uniformly, also at the centre (checked to N=320).
+* Entries near the centre against exact values: errors .43 -> .10 (N=12 -> 36), nothing adjusted.
+* Two-gas law: the obstacle is removed, but the gluing estimate, local terms and outer charts are not written.
