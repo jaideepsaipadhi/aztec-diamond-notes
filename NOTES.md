@@ -2821,3 +2821,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Equivalent form (T'): the zero level line of F_0 from the branch point to the hole starts in a direction whose straight continuation in the amoeba hits the hole.
 * In many shapes no level line reaches a hole; then there are no bad terms at the centre and nothing is needed. (Correction of 12.97, which assumed the other case.)
 * True at all 2711 scanned branch points where it is needed, tau from .15 to 1.8; the reserve is small at the edge (a fraction of a degree). Not proved: my attempts by zero counting and by convexity do not decide it.
+
+## 12.99 Hostile read of steps 2, 3, Theorems Z and W (unequal/KERNEL2.md, end)
+* No error found in Theorem Z, Theorem W, Theorem D/D', Lemma G. Three repairs in the join: columns need the dual partition; a strict form of Lemma H; the explicit kernel must be used without its scalar corrector near the diagonal, and then no uniform saddle expansion with a pole is needed.
+* Theorem AA: the (untwisted) inverse Kasteleyn matrix for every hexagon beyond the threshold, error O(N^{-1/3}); corollary: local statistics (liquid, also at the centre; two gas regions; frozen). All steps written; the repairs are not re-read yet.
+* Check: residual of the explicit kernel is 3/r^2, uniformly up to N=2560 and at the branch point.
+* The two-gas law is still a conjecture (needs the twisted matrix).

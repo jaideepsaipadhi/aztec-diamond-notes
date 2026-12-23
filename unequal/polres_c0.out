@@ -1,0 +1,4 @@
+RES N 40 |y| 0 max over 8 directions of r^2*residual, in brackets without corrector: r=2: 4.81 (2.05) r=4: 4.21 (4.32) r=8: 2.60 (9.22)
+RES N 160 |y| 0 max over 8 directions of r^2*residual, in brackets without corrector: r=2: 5.41 (2.06) r=4: 4.18 (4.25) r=8: 2.63 (8.95) r=16: 2.67 (18.45) r=32: 2.36 (37.95)
+RES N 640 |y| 0 max over 8 directions of r^2*residual, in brackets without corrector: r=2: 3.54 (2.07) r=4: 6.93 (4.23) r=8: 2.91 (8.89) r=16: 2.60 (18.22) r=32: 2.43 (36.98)
+RES N 2560 |y| 0 max over 8 directions of r^2*residual, in brackets without corrector: r=2: 2.12 (2.07) r=4: 5.11 (4.23) r=8: 8.36 (8.88) r=16: 10.26 (18.17) r=32: 3.97 (36.77)
