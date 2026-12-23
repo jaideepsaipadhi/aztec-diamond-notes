@@ -1,0 +1,10 @@
+RES tau 0.15 sides (1,1,1+rho): threshold rho_c 0.8014 | proof conditions (a),(b) hold up to 0.8014 | at .98 of that: (a) 0.1122 (b) 0.1122, (c) min Z-H 0.0669
+RES tau 0.15 sides (1,1,1-rho): threshold rho_c 0.9981 | proof conditions (a),(b) hold up to 0.8897 | at .98 of that: (a) 0.1122 (b) 0.1122, (c) min Z-H 0.0356
+RES tau 0.3 sides (1,1,1+rho): threshold rho_c 0.6042 | proof conditions (a),(b) hold up to 0.6042 | at .98 of that: (a) 0.0423 (b) 0.0423, (c) min Z-H 0.0095
+RES tau 0.3 sides (1,1,1-rho): threshold rho_c 0.9372 | proof conditions (a),(b) hold up to 0.7533 | at .98 of that: (a) 0.0422 (b) 0.0422, (c) min Z-H 0.0001
+RES tau 0.45 sides (1,1,1+rho): threshold rho_c 0.4238 | proof conditions (a),(b) hold up to 0.4238 | at .98 of that: (a) 0.0196 (b) 0.0196, (c) min Z-H 0.0000
+RES tau 0.45 sides (1,1,1-rho): threshold rho_c 0.7882 | proof conditions (a),(b) hold up to 0.5953 | at .98 of that: (a) 0.0196 (b) 0.0196, (c) min Z-H 0.0001
+RES tau 0.7 sides (1,1,1+rho): threshold rho_c 0.2110 | proof conditions (a),(b) hold up to 0.2109 | at .98 of that: (a) 0.0059 (b) 0.0059, (c) min Z-H 0.0000
+RES tau 0.7 sides (1,1,1-rho): threshold rho_c 0.4902 | proof conditions (a),(b) hold up to 0.3484 | at .98 of that: (a) 0.0059 (b) 0.0059, (c) min Z-H 0.0000
+RES tau 1.0 sides (1,1,1+rho): threshold rho_c 0.0850 | proof conditions (a),(b) hold up to 0.0850 | at .98 of that: (a) 0.0014 (b) 0.0014, (c) min Z-H 0.0000
+RES tau 1.0 sides (1,1,1-rho): threshold rho_c 0.2288 | proof conditions (a),(b) hold up to 0.1565 | at .98 of that: (a) 0.0015 (b) 0.0015, (c) min Z-H 0.0000

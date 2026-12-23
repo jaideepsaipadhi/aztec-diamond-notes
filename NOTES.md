@@ -2755,3 +2755,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Prediction registered, then tested by exact determinants: the central height is the same gas constant times a discrete Gaussian with z = -t + (1/2) sum(p_k A_k - q_k B_k). Correct to 1e-6...1e-13 for sides changed by 1 or 2. One secondary clause failed (error not smaller at N=11 in two cases).
 * Theorem X: proved for hexagons close enough to regular (delta(tau) not explicit). The proof of Theorem H carries over because the gap is open.
 * Range: my criterion (six critical points) was wrong as stated; a positive gap on the inner oval is what matters, boundary open.
+
+## 12.85 Unequal hexagons: explicit threshold (unequal/)
+* kappa = D(0)/|D(2/3)| in (2,3). Theorem Y: for sides (1,1,1+rho), tau<=.95, the height law with the shift formula holds for all rho < kappa-2 (tau=.3: .604; tau=.45: .424). For (1,1,1-rho): rho < 2(kappa-2)/(kappa-1).
+* Conjecture: the exact range is "six sign changes of log|R| on the inner oval". Registered test: 8 of 8 claims passed, decay rates agree with g to 1-19 percent; beyond the threshold the error does not decay.

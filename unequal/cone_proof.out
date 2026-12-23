@@ -1,0 +1,8 @@
+RES series tau 0.3 0e+00 1e-15
+RES series tau 0.3 9e-16 0e+00
+RES series tau 0.8 0e+00 3e-16
+RES series tau 0.8 7e-16 3e-16
+RES case 0 g>0 for 1e-8<=r<=r(tau=.95): True
+RES case 1 g>0 for 1e-8<=r<=r(tau=.95): True
+RES case 2 g>0 for 1e-8<=r<=r(tau=.95): True
+RES 2<kappa<3 there: True
