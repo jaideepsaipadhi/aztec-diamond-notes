@@ -2735,3 +2735,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The cancellation above tau_0 is explained: the local part of the error lives on the piece of the line inside the eta circle, so its maximum is at the crossing point, where F=c. Product of the two factors is e^{-2MN} exactly. (C5) is not needed.
 * (C4) proved for all tau<=1 (own lines + reflection). So the local statistics of Theorem V hold for 0<tau<=1. The t-surface for .8645<tau<=1 still uses a side condition on gas points, checked numerically with a wide margin.
 * Tested: both factors separately against their bounds, tau=.7 and 1.
+
+## 12.81 Hostile read of 12.80; Theorem V complete for tau<=1
+* One false sentence (which side of the pole the path takes), repaired by a residue argument on the torus.
+* Side condition on gas points proved: Z>=0 by the middle lines, H<U by concavity of F on the inner oval (explicit Fourier series, three one-variable inequalities at tau=.86).
+* Theorem V (local statistics, Delta_ij, limiting t-surface) now holds for all 0<tau<=1, with van Horssen-Kuijlaars Theorem 3.3 as the only outside input. Strict space-likeness still numerical.

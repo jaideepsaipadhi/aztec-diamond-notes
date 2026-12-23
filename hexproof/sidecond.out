@@ -1,0 +1,14 @@
+RES 1 tau 0.5 max dev log|R| 2.0e-12, l_2-l_1 1.6e-15
+RES 1 tau 0.86 max dev log|R| 1.3e-15, l_2-l_1 8.6e-16
+RES 1 tau 1.0 max dev log|R| 1.2e-15, l_2-l_1 6.1e-16
+RES 2 min I1 -1.97e-01 I2 1.80e-02 I3 3.96e-02 (all must be >0)
+RES 3 tau 0.5 gas points 150 min of the three maxima 0.0115 (>=0)  min U-largest minimum 0.7674 (>0)
+RES 3 tau 0.7 gas points 150 min of the three maxima 0.0046 (>=0)  min U-largest minimum 0.2960 (>0)
+RES 3 tau 0.86 gas points 150 min of the three maxima 0.0016 (>=0)  min U-largest minimum 0.1391 (>0)
+RES 3 tau 1.0 gas points 150 min of the three maxima 0.0010 (>=0)  min U-largest minimum 0.0719 (>0)
+RES 4 exponents (-5, 1, 2) sum b 1 |residue|/max|integrand| 3.2e-17
+RES 4 exponents (-9, 0, 7) sum b 1 |residue|/max|integrand| 6.9e-17
+RES 4 exponents (-6, 4, 0) sum b 1 |residue|/max|integrand| 1.0e-17
+RES 4 exponents (-5, -1, 4) sum b 1 |residue|/max|integrand| 2.5e-02
+RES 4 exponents (-7, 8, -3) sum b 1 |residue|/max|integrand| 4.8e-02
+RES 2b normalised I1,I2,I3 (increasing in tau) at tau=.86: 0.7275 0.9973 0.4329; I1>0 from tau=0.4963
