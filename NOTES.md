@@ -2851,3 +2851,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * What remains is one inequality on a segment in each gas region. It holds near a cusp (Lemma 2, proved; checked on 1280 segments, ratio <= .45), and such cusps always exist (Lemma 1).
 * Refuted on the way: "P' n Q is connected" (0 of 113).
 * Status: written once, not re-read, Lemmas 3 and 4 not tested. Still to be called a conjecture.
+
+## 12.104 Two-gas law: first hostile read of the candidate proof (unequal/THEOREM_BB.md, section 6)
+* Test of the main consequence with exact twisted inverses (N=18, 24, 30; six columns, three on "bad" pieces): size .6-1.9 in the predicted gauge, the same as without twist. Uncancelled bad terms would give 700-80000 at N=30.
+* Lemma 3 simplified: K annihilates beta_b(u) pointwise, so double integrals over fixed crossing level curves are small solutions at once.
+* Repaired: columns inside a gas region (target coefficient from the untwisted case); the trace has a universal constant of order 1 that cancels, not an error 1/N.
+* No fatal error found. Still my own read only.

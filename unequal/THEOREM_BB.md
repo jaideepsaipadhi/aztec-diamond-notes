@@ -1,5 +1,5 @@
 # The law of the two gas heights: candidate proof
-Notation and results of THEOREM_AA.md. STATUS: written once, not re-read. Every earlier argument for this statement in KERNEL2.md had an error that a re-read found. Treat the statement as a conjecture until this text has been read critically.
+Notation and results of THEOREM_AA.md. STATUS: written and read critically once by its author (section 6 contains corrections to sections 3-5). Earlier arguments for this statement in KERNEL2.md had errors. Treat it as a candidate proof until somebody else has read it.
 
 **Statement (Theorem BB, candidate).** Fix tau, a shape beyond the threshold, and for j = 1, 2 a face f_j near N x_j, where x_j is a suitable point of the gas region G_j (near one of its cusps, section 2). There are l_0 > 0, functions C_1, C_2 (depending on the local position of the f_j in the lattice, not on N otherwise) and integer vectors m_N with, for complex l = (l_1,l_2), |l| < l_0,
    E e^{l.(h(f_1),h(f_2))} = C_1(l_1) C_2(l_2) e^{l.m_N} Th_{S,l}(z_N)/Th_S(z_N) + o(1),   z_N = (-t+NH, -t-NH),  Th_{S,l}(z) = sum_k e^{l.k} exp(-(k+z)^T Q (k+z)/2)
@@ -59,11 +59,31 @@ d/dl_1 log det K_l = sum over the edges of the cut 1 of K_l K_l^{-1}. Let the cu
    d_{l_1} log Th_{S,l}(z_N) + c_1(l_1) + integer + (terms without l and N) + o(1).
  The coupling of the local contributions at f_1 and f_2 is exponentially small, so c_1 does not depend on l_2. The same for l_2. Integrate from l = 0. End of the candidate proof.
 
-## 6. Points to attack in the next reading
- 1. Lemma 3/4: the combinatorics of minimal linking with twisted coefficients, in particular additivity when the level changes, and the uniqueness used in (d). Not tested numerically.
- 2. Lemma 4(b) at points where two levels coincide with c+ (lambda and max F_j, say).
- 3. Section 4, columns on ell: the continuation across the boundary of G_j.
- 4. Section 5: the size of the corrections in the liquid part of the cut, where the entries decay only like 1/r.
- 5. Other gas points: the statement is for x_j near a cusp. For other points of G_j one needs a curve through them on which the inequality of Lemma 2 holds.
+## 6. First hostile read
+**Numerical test of the main consequence** (excess.out, sizetest.out). If section 4 is right, |K_l^{-1}(b,w)| <= C(l) e^{N(c(y)-c(x))} for liquid x,y, uniformly in N, also for columns on the pieces where the old argument had bad terms. If those terms were real, the left side would exceed this by e^{N excess}, excess(y) = max_x [nu(x,y)-(c(y)-c(x))] = .19 to .36 at the points used.
+ Exact twisted inverses, tau=.4, sides (1,1,2), l=(1,-1), largest value of |entry| e^{-N(c(y)-c(x))} over all liquid b:
+   column at        N=18 (l=0 / twisted)  N=24          N=30          a bad term at N=30 would give
+   bad piece .95    .67 / .67             1.38 / 1.45   1.26 / 1.26   1.2e3
+   bad piece 1.1    .67 / .67             1.67 / 1.70   1.56 / 1.56   1.7e3
+   bad piece 2      1.78 / 1.79           1.00 / 1.03   .64 / .64     1.0e3
+   good piece       1.91 / 1.92           1.01 / 1.05   .82 / .82     8e4
+   near the centre  1.54 / 1.54           .63 / .63     .63 / .63     7e2
+   other            .79 / .79             1.42 / 1.46   1.40 / 1.40   7e4
+ So the bound holds with the untwisted constant. This tests the conclusion, not each lemma. Solver checked by a second solve in reversed order; N=36 is beyond its range (the untwisted columns fail too, sizetest.out) and not used.
+**Simplification of Lemma 3.** K annihilates beta_b(u) for every single u. So every integral over FIXED chains, with or without end points and whether or not the chains cross, solves K u = 0:
+  - the double integral over the fixed, crossing level curves of tau and d (the pole 1/(zeta-eta) is integrable there) is a solution of size <= poly e^{N(c-(y)-u_0)} at once;
+  - so are the integrals of f_{b,w} over fixed arcs.
+ A delta arises only from the b-dependence of a chain (the cone term, or the end points of the local kernel). Hence the small solutions needed for the jumps exist trivially: for two labels i, j take the double integral over dP'(level u_0) x dQ_k. The intersection numbers are needed for one purpose only: to see that an element that is good at x stays good along a path (4(b)).
+**Omission: columns y inside G_j** (on ell, ell'). Target for the total local chain at x: kappa_0(x) V, where kappa_0(x) in {0,1,-1} is the coefficient in the untwisted case (AA, Lemma 10(b)), times the sheet factor, which jumps only on the other segment. kappa_0 = 1 near y, and = 0 outside G_j.
+  Untwisted: P_{ik}(.,w) is one exact function, bounded by e^{Nh}+|kappa_0| e^{N nu}; so kappa_0 can change only where nu <= h. That is a statement about F_x, F_y alone and does not contain l. So the same target is consistent in the twisted case. "Continue by 0" in section 4 is to be read in this way.
+**Coinciding levels** (4(b)): if lambda(x) = max F_j = c+(x) at an isolated x, the class is fixed by the quadrant where both are <= c+; in the neighbouring quadrants one or both choices become free, and they contain this one. No conflict.
+**Trace, precisely.** (i) In the liquid part the telescoped function is R(x) + a universal constant + o(1): two saddles at the same point with a double pole give a number of order 1 that does not depend on N, x or the element. It cancels between neighbouring pieces of the cut. (Section 5 said "up to 1/N", which is wrong.)
+  (ii) The chain of an element may contain extra closed loops V with coefficients like e^{l}-1, compensated by local terms. In the telescoped sum they contribute a constant to each piece, which cancels between the two ends of that piece. So only the motion of the end point c(x) counts, and int nu_m over the swept path, doubled, is int_{V_1} nu_m.
+  (iii) Corrections in the liquid part: an entry of E for a column at distance >= const from the disc is O(N^{-3}) (relative N^{-2}, size N^{-1}) in the gauge, |P_l| = O(1/N), N^2 rows: O(N^{-2}) per edge, O(1/N) for the cut. At the arctic curve the entries are larger by powers N^{1/3} on N^{1/3} edges: still o(1).
+**Result of this read:** no fatal error; one omission and one wrong estimate repaired. This is my own read, directly after writing.
+## 7. Still to be done
+ 1. One continuous text with these changes, and a second read of Lemma 4 with the counts for twisted chains written out.
+ 2. Other gas points: the statement is for x_j near a cusp. For other points of G_j one needs a curve through them on which the inequality of Lemma 2 holds.
+ 3. A test of the trace formula away from cusps is contained in the blind test: there f_j was the *centre* of the gas region, and the law held.
 **What happened to the earlier conditions.** (T), (T'), Lemma K, the weights on "bad" interfaces: not needed if Lemma 4(a) is right. (J1) concerns the local statistics at arbitrary gas points and is not used here.
  A first idea in this session, that the two pieces of P' n Q are connected (so that no term arises), was tested and is false: 0 of 113 (connect.out).
