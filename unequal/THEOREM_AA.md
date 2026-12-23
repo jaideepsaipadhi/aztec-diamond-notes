@@ -1,4 +1,5 @@
 # Hexagons beyond the threshold: the inverse Kasteleyn matrix and the local statistics
+**Newer version of sections 3-5: THEOREM_BB.md (shorter; the condition (J1) is not needed there). Sections 0-2 are still the reference.**
 One continuous proof. It replaces steps 1-3 of KERNEL2.md, which is a working log and contains superseded passages. Not checked by anybody outside the project.
 
 ## 0. Setting

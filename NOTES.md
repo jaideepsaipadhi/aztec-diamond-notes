@@ -2857,3 +2857,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Lemma 3 simplified: K annihilates beta_b(u) pointwise, so double integrals over fixed crossing level curves are small solutions at once.
 * Repaired: columns inside a gas region (target coefficient from the untwisted case); the trace has a universal constant of order 1 that cancels, not an error 1/N.
 * No fatal error found. Still my own read only.
+
+## 12.105 Two gas regions: second version of the proof, around the local kernels J(p) (unequal/THEOREM_BB.md)
+* Master formula: double integral over two crossing cycles + J(p) at every crossing. It depends only on the classes of the cycles, K acts on it by the intersection number, and it is bounded by the levels. All homology counts disappear.
+* Columns in gas and frozen regions: the local kernel with a cutoff is enough, because phi=(c+ + c-)/2 is strictly Lipschitz for the exponent of the gas kernel (Lemma 3). So the conditions (J1), (T'), and the cusp condition are not needed. The gas statistics are unconditional, and the law of the two heights is claimed for all gas points.
+* Checked numerically: K J(p)=delta and |J|<=C|f(p)| (jkernel.out). Read only by me. Weakest point: constants in the trace step are taken over from the one-gas proof.
