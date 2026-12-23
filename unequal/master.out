@@ -1,0 +1,19 @@
+RES global choices (median of max error): [(0.0902, '(-l2,-l1)', -1), (0.1314, '(-l1,-l2)', -1), (0.1377, '(l1,l2)', -1), (0.1784, '(l2,l1)', -1)]
+RES N 12 w bad1 b p1 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 8.6e-02 1.4e-01 1.1e-01 8.8e-02 | if the twist is ignored: 5.8e-02 7.8e-02 1.1e-01 | only integral 9.3e-01 only J 2.0e+00 
+RES N 12 w bad1 b p2 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 4.4e-03 7.9e-03 9.9e-03 2.1e-02 | if the twist is ignored: 1.5e-02 3.1e-02 9.9e-02 | only integral 3.5e-02 only J 9.7e-01 
+RES N 12 w bad1 b p3 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 5.4e-03 6.0e-03 6.0e-03 4.4e-03 | if the twist is ignored: 7.3e-04 3.8e-04 2.0e-04 | only integral 9.4e-01 only J 6.7e-02 
+RES N 12 w bad1 b p4 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 6.3e-02 5.2e-02 6.8e-02 4.1e-02 | if the twist is ignored: 1.4e-02 3.4e-02 1.1e-01 | only integral 1.0e+00 only J 7.7e-02 
+RES N 12 w bad1 b p5 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 3.8e-02 2.3e-02 4.1e-02 1.7e-02 | if the twist is ignored: 1.9e-02 2.0e-02 6.9e-02 | only integral 2.0e-01 only J 8.4e-01 
+RES N 12 w bad1 b p6 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 6.0e-02 4.9e-02 6.4e-02 3.9e-02 | if the twist is ignored: 1.4e-02 3.3e-02 1.0e-01 | only integral 5.3e-01 only J 5.7e-01 
+RES N 12 w bad2 b p1 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 9.4e-03 2.4e-02 1.5e-02 1.1e-02 | if the twist is ignored: 1.6e-02 2.0e-02 3.0e-02 | only integral 2.7e-01 only J 7.3e-01 
+RES N 12 w bad2 b p2 crossings [] | rel err l=0,(1,0),(0,1),(1,-1): 1.1e-01 9.6e-02 1.1e-01 8.7e-02 | if the twist is ignored: 1.7e-02 3.1e-02 1.0e-01 | only integral 1.1e-01 only J 1.0e+00 
+RES N 12 w bad2 b p3 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 3.6e-02 5.0e-02 5.0e-02 1.6e-02 | if the twist is ignored: 1.7e-02 7.7e-03 2.0e-03 | only integral 5.0e-02 only J 1.0e+00 
+RES N 12 w bad2 b p4 crossings [] | rel err l=0,(1,0),(0,1),(1,-1): 1.2e-01 1.1e-01 1.3e-01 1.0e-01 | if the twist is ignored: 1.7e-02 3.7e-02 1.2e-01 | only integral 1.3e-01 only J 1.0e+00 
+RES N 12 w bad2 b p5 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 3.5e-02 2.2e-02 3.8e-02 1.4e-02 | if the twist is ignored: 1.6e-02 1.6e-02 5.6e-02 | only integral 7.3e-01 only J 3.3e-01 
+RES N 12 w bad2 b p6 crossings [] | rel err l=0,(1,0),(0,1),(1,-1): 1.2e-01 1.1e-01 1.3e-01 9.8e-02 | if the twist is ignored: 1.7e-02 3.4e-02 1.1e-01 | only integral 1.3e-01 only J 1.0e+00 
+RES N 12 w top b p1 crossings [] | rel err l=0,(1,0),(0,1),(1,-1): 2.6e-01 2.5e-01 2.7e-01 2.3e-01 | if the twist is ignored: 2.2e-02 1.6e-01 2.4e-01 | only integral 2.7e-01 only J 1.0e+00 
+RES N 12 w top b p2 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 3.9e-03 3.4e-03 5.1e-03 1.0e-03 | if the twist is ignored: 7.0e-04 7.1e-03 1.8e-02 | only integral 9.2e-01 only J 1.0e-01 
+RES N 12 w top b p3 crossings [] | rel err l=0,(1,0),(0,1),(1,-1): 4.1e-01 4.1e-01 3.6e-01 5.3e-01 | if the twist is ignored: 1.7e-02 3.0e-02 5.1e-02 | only integral 5.3e-01 only J 1.0e+00 
+RES N 12 w top b p4 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 4.8e-01 4.7e-01 3.7e-01 2.0e-01 | if the twist is ignored: 6.1e-02 4.1e-01 2.3e+00 | only integral 2.5e+00 only J 3.7e+00 
+RES N 12 w top b p5 crossings [] | rel err l=0,(1,0),(0,1),(1,-1): 5.2e-01 5.2e-01 5.9e-01 4.2e-01 | if the twist is ignored: 3.4e-02 2.3e-01 3.2e-01 | only integral 5.9e-01 only J 1.0e+00 
+RES N 12 w top b p6 crossings [[0, 0]] | rel err l=0,(1,0),(0,1),(1,-1): 1.9e-01 1.7e-01 3.4e-01 4.0e-02 | if the twist is ignored: 2.4e-02 3.8e-01 4.0e-01 | only integral 1.5e+00 only J 2.9e+00 

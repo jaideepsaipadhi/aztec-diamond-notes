@@ -1,0 +1,24 @@
+RES N 12 step 0.003 w (7, -4, -4) b (4, -1, -2) J_V -2.59e-03
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: -1.26467e+00 -1.21968e+00 -1.23746e+00 | integral alone: -4.048e-01 -3.598e-01 | rel. change of E: 0.0e+00 0.0e+00 0.0e+00
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: -1.26358e+00 -1.21869e+00 -1.23643e+00 | integral alone: -3.584e-01 -3.135e-01 | rel. change of E: 8.6e-04 8.1e-04 8.3e-04
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: -1.26438e+00 -1.21944e+00 -1.23720e+00 | integral alone: -4.958e-01 -4.509e-01 | rel. change of E: 2.3e-04 1.9e-04 2.1e-04
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: -1.26400e+00 -1.21908e+00 -1.23683e+00 | integral alone: -4.627e-01 -4.178e-01 | rel. change of E: 5.3e-04 4.9e-04 5.1e-04
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: -1.30193e+00 -1.25596e+00 -1.27436e+00 | integral alone: -4.216e-01 -3.756e-01 | rel. change of E: 2.9e-02 3.0e-02 3.0e-02
+RES N 12 step 0.003 w (9, -4, -6) b (7, -4, -2) J_V -8.78e-03
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.45180e-01 +5.88197e-01 +6.11767e-01 | integral alone: -1.022e-02 -6.721e-02 | rel. change of E: 0.0e+00 0.0e+00 0.0e+00
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.45611e-01 +5.88606e-01 +6.12185e-01 | integral alone: -2.212e-01 -2.782e-01 | rel. change of E: 6.7e-04 7.0e-04 6.8e-04
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.44780e-01 +5.87804e-01 +6.11371e-01 | integral alone: +4.020e-01 +3.450e-01 | rel. change of E: 6.2e-04 6.7e-04 6.5e-04
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.62959e-01 +6.06431e-01 +6.29818e-01 | integral alone: +3.236e-01 +2.670e-01 | rel. change of E: 2.8e-02 3.1e-02 3.0e-02
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.45431e-01 +5.88436e-01 +6.12011e-01 | integral alone: -1.257e-01 -1.827e-01 | rel. change of E: 3.9e-04 4.1e-04 4.0e-04
+RES N 12 step 0.003 w (-4, -5, 8) b (-2, -7, 10) J_V -6.16e-02
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.59973e-01 +6.29808e-01 +6.41933e-01 | integral alone: +1.541e-01 +1.239e-01 | rel. change of E: 0.0e+00 0.0e+00 0.0e+00
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.60021e-01 +6.29863e-01 +6.41986e-01 | integral alone: +7.757e-02 +4.741e-02 | rel. change of E: 7.4e-05 8.8e-05 8.2e-05
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.60047e-01 +6.29880e-01 +6.42006e-01 | integral alone: +2.100e-01 +1.798e-01 | rel. change of E: 1.1e-04 1.1e-04 1.1e-04
+RES    crossings 1 intersection number per twist [1.0, 1.0, 1.0] | E: +6.60065e-01 +6.29899e-01 +6.42025e-01 | integral alone: +1.239e-01 +9.371e-02 | rel. change of E: 1.4e-04 1.4e-04 1.4e-04
+RES    crossings 1 intersection number per twist [-1.0, -1.0, -1.0] | E: +6.37621e-01 +6.09031e-01 +6.20519e-01 | integral alone: +3.613e-01 +3.327e-01 | rel. change of E: 3.4e-02 3.3e-02 3.3e-02
+RES N 12 step 0.003 w (-4, 8, -5) b (1, 6, -6) J_V -1.52e-02
+RES    crossings 1 intersection number per twist [-1.0, -1.0, -1.0] | E: +2.39282e-02 +2.40950e-02 +2.40415e-02 | integral alone: +5.438e-03 +5.605e-03 | rel. change of E: 0.0e+00 0.0e+00 0.0e+00
+RES    crossings 1 intersection number per twist [-1.0, -1.0, -1.0] | E: +2.39277e-02 +2.40946e-02 +2.40410e-02 | integral alone: +5.646e-03 +5.812e-03 | rel. change of E: 2.0e-05 2.0e-05 2.0e-05
+RES    crossings 1 intersection number per twist [-1.0, -1.0, -1.0] | E: +2.39290e-02 +2.40959e-02 +2.40424e-02 | integral alone: +5.230e-03 +5.397e-03 | rel. change of E: 3.4e-05 3.6e-05 3.5e-05
+RES    crossings 1 intersection number per twist [-1.0, -1.0, -1.0] | E: +2.39245e-02 +2.40913e-02 +2.40378e-02 | integral alone: +5.964e-03 +6.131e-03 | rel. change of E: 1.5e-04 1.6e-04 1.6e-04
+RES    crossings 1 intersection number per twist [-1.0, -1.0, -1.0] | E: +2.39283e-02 +2.40951e-02 +2.40416e-02 | integral alone: +6.256e-03 +6.422e-03 | rel. change of E: 7.3e-06 2.6e-06 4.6e-06

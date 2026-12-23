@@ -2869,3 +2869,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Extension to all l (convexity, normal families), so convergence in law; periodicity gives the shift exactly.
 * The points where the arctic curve touches a side, and columns near the centre, are treated.
 * All steps of the proof are now written. Not checked by anybody outside the project.
+
+## 12.107 Two-gas law: direct test of the master formula (unequal/THEOREM_BB.md, section 2)
+* The invariance of (double integral + J at the crossings) under moving the contours, tested on the genus 2 curve with twists: intersection numbers +-1.000; values constant to 1e-3 or better in 13 of 16 comparisons although the integral alone changes completely; two exceptions are the predicted ones (contour on the other side of c_0), one is still converging in the step size.
+* Hostile read of sections 3-6: no new error; two points made explicit (exact columns near f_j, side of c_0).
