@@ -2759,3 +2759,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.85 Unequal hexagons: explicit threshold (unequal/)
 * kappa = D(0)/|D(2/3)| in (2,3). Theorem Y: for sides (1,1,1+rho), tau<=.95, the height law with the shift formula holds for all rho < kappa-2 (tau=.3: .604; tau=.45: .424). For (1,1,1-rho): rho < 2(kappa-2)/(kappa-1).
 * Conjecture: the exact range is "six sign changes of log|R| on the inner oval". Registered test: 8 of 8 claims passed, decay rates agree with g to 1-19 percent; beyond the threshold the error does not decay.
+
+## 12.86 Beyond the threshold: two gas regions (unequal/TWOGAS.md)
+* Sides (N,N,2N): two gas regions with a liquid centre. Joint law of the two gas heights: a correlated two-dimensional discrete Gaussian, one matrix Q for all N and t.
+* Sum rule Q11+Q12 = 2 pi/tau: registered at 2%, passed at both tau; .06-.3% in the later, cleaner run. Other registered criteria (fit quality) failed; the clean fit is exploratory.
+* Open: derive Q11-Q12 and the shift from the genus 2 double cover.

@@ -1,0 +1,19 @@
+RES N 42 accuracy 2e-14 m 48 min G -2e-03
+RES N 44 accuracy 6e-14 m 51 min G -2e-03
+RES N 46 accuracy 2e-11 m 51 min G -1e-03
+RES N 48 accuracy 5e-11 m 54 min G -1e-03
+RES N 50 accuracy 5e-10 m 57 min G -6e-04
+RES tau 0.65 thr 0.02 points 55 params 13 max 0.027 rms 0.0115 (Q12=0 rms 0.2347) Q11 10.636 Q22 10.636 Q12 -1.002 | Q11+Q12 9.6342 vs 9.6664 | Q11-Q12 11.639
+RES tau 0.65 thr 0.01 points 65 params 13 max 0.027 rms 0.0131 (Q12=0 rms 0.2623) Q11 10.625 Q22 10.625 Q12 -0.990 | Q11+Q12 9.6348 vs 9.6664 | Q11-Q12 11.615
+RES tau 0.65 thr 0.005 points 82 params 13 max 0.061 rms 0.0182 (Q12=0 rms 0.2877) Q11 10.615 Q22 10.615 Q12 -0.998 | Q11+Q12 9.6169 vs 9.6664 | Q11-Q12 11.613
+RES z1-z2 mod 1, z1+z2 mod 1: [(42, 0.377, 0.0), (44, 0.727, -0.0), (46, 0.078, 0.0), (48, 0.429, -0.0), (50, 0.782, 0.0)]
+RES N 32 accuracy 1e-16 m 36 min G -1e-04
+RES N 34 accuracy 2e-13 m 39 min G -4e-05
+RES N 36 accuracy 5e-14 m 42 min G -9e-05
+RES N 38 accuracy 2e-14 m 45 min G -7e-05
+RES N 40 accuracy 3e-11 m 45 min G -5e-05
+RES N 42 accuracy 1e-10 m 48 min G -5e-05
+RES tau 0.5 thr 0.02 points 53 params 15 max 0.018 rms 0.0054 (Q12=0 rms 0.3188) Q11 13.826 Q22 13.827 Q12 -1.268 | Q11+Q12 12.5588 vs 12.5664 | Q11-Q12 15.094
+RES tau 0.5 thr 0.01 points 62 params 15 max 0.018 rms 0.0077 (Q12=0 rms 0.3352) Q11 13.834 Q22 13.834 Q12 -1.276 | Q11+Q12 12.5585 vs 12.5664 | Q11-Q12 15.110
+RES tau 0.5 thr 0.005 points 76 params 15 max 0.060 rms 0.0132 (Q12=0 rms 0.3555) Q11 13.822 Q22 13.822 Q12 -1.273 | Q11+Q12 12.5496 vs 12.5664 | Q11-Q12 15.095
+RES z1-z2 mod 1, z1+z2 mod 1: [(32, 0.93, 0.0), (34, 0.24, 0.0), (36, 0.546, 0.0), (38, 0.857, -0.0), (40, 0.165, 0.0), (42, 0.471, -0.0)]
