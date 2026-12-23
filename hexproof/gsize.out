@@ -1,0 +1,5 @@
+RESULT tau 0.1 min (g+(d_b+d_w)X)/(d_b+d_w) = 6.288
+RESULT tau 0.2 min (g+(d_b+d_w)X)/(d_b+d_w) = 2.800
+RESULT tau 0.3 min (g+(d_b+d_w)X)/(d_b+d_w) = 1.688
+RESULT tau 0.4 min (g+(d_b+d_w)X)/(d_b+d_w) = 1.257
+RESULT tau 0.5 min (g+(d_b+d_w)X)/(d_b+d_w) = 1.108

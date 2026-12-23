@@ -45,7 +45,7 @@ So d_l log E e^{l h} = c(l) + integer + d_l log Th_{+-l}(z_N) + O(e^{-kappa N}).
 ## Not covered
 * |l| is small in the theorem; the numbers for l=.5, 1 suggest it holds there too. Large tau (small gap) needs better loops than straight ones.
 * Faces other than f0 in the facet, other angles, hexagons that are not regular, other polygons.
-* Dents at a corner, or with s_b = s_w; several dents; notches.
+* Dents at a corner, or with s_b = s_w; ties between matchings; notches.
 * Not refereed by anyone outside this project.
 
 # Boundary dents on the regular hexagon
@@ -90,3 +90,14 @@ The three interval-arithmetic steps (python-flint balls, bisection) are computer
  Th_l(z+sum(s_w-s_b)/2)/Th_l(z), which is not 0. So the relative error of the determinant is still O(e^{-kappa N}). QED
 **Tests, including two failures.** pairs_blind.py (registered) FAILED: misfit up to .1 at N=9. I blamed the choice of lifts; pairs_blind2.py (registered) FAILED in the same way, so that was not the cause (a common lift is still needed in general). pairs_diag.py: the entries are right to 1e-5...1e-4, but for odd N and those t the determinant cancels
  to 1e-5...5e-4 of its products, which magnifies the error; the constant in O(e^{-kappa N}) is large there. pairs_blind3.py (registered; even N, N=4 dropped because two dents coincide): passed, 12 cases, misfit at most 4e-5 at N=10 and falling. These layouts have an almost integer total shift, so they test the determinant formula and hardly the value of the shift.
+
+# Mixed dents
+For a NEAR pair (b,w) at a corner put g = min over real u between s_w and s_b of (F_w-F_b)(u) and r(b,w) = g-(B-A) > 0.
+**Lemma (size of the single integral; also used in Theorem I, step 2).** Under the distance condition of (C3) the single integral G(b,w) of a NEAR pair is c N^{-1/2} e^{N g}(1+o(1)), c != 0. *Proof.* Take the corner (1,-1,0), distances d_b, d_w (both <= 1/2 for a NEAR pair). The integrand on the vertical line through the minimiser u0 has
+exponents -d_w at al_1, -d_b at al_2, d_b+d_w at al_3. As in (C3a) its modulus is largest at the real point if min(d_b,d_w)/(d_b+d_w) >= 4r/(1+r)^2. With d0 <= d <= 1/2 the left side is >= d0/(d0+1/2) >= d0 >= 4r/(1+r)^2. The other loop of the circle round p_2 can be taken on Re u = al_3, where the integrand has a zero;
+its level is <= (d_b+d_w) max X_ = -(d_b+d_w) X. And g >= 0: for real u between 1/6 and 1/2 the distance (mod 1) to al_3 = 5/6 is >= 1/3 and the distances to al_1, al_2 are <= 1/3, while log|E(0,a)| increases for real 0 < a <= 1/2. So that loop is exponentially smaller. QED (gsize.py agrees: margin >= 1.1 per unit of d_b+d_w for tau <= 1/2.)
+**Theorem K.** One-angle class, dents as in Theorem I with distinct saddles, any numbers of NEAR and CROSSING pairs, on any sides. Suppose one partial matching of NEAR pairs maximises the sum of r (no tie). Then the matched dents have no effect on the law of the central height (up to an integer), and the others move the shift by sum(s_w-s_b)/2, with error O(1/N) for the shift formula.
+*Proof.* K_l^{-1}(b_i,w_j) = I_ij(l) + G_ij + O(e^{N(B_j-A_i-kappa)}), G_ij = 0 unless the pair is NEAR; G does not contain l. Expand the determinant over the rows S and columns T taken from G: sum of +-det G_{ST} det I_{S^c T^c}(l). After scaling out e^{N(sum B - sum A)}, det G_{ST} is at most of size e^{N max sum r}, and for the unique best matching exactly of that order.
+In its complement all pairs are CROSSING: a NEAR one could be added and would raise the sum. So Theorem J applies to det I_{S^c T^c}. All other terms are smaller by e^{-kappa N}, and det G_{ST} cancels in the ratio. QED
+**Tests.** mixed_blind.py (registered) missed its criteria: exact solves above the threshold in 2 of 10 cases at N=10, and in L1, t=.1 still .10 off at N=512 (halving with N); it also hardly separated the alternatives. mixed_blind2.py (registered; t tuned by the rule itself so that the alternatives differ): passed.
+Misfit of the rule at N=1024: .0000 .0067 .0034 .0169 .0012 (five layouts, 2 or 3 pairs), alternatives with a different limit: .062 to .332. Exact solves at N=10: at most 8.6e-3 in the three well-conditioned layouts; the two ill-conditioned ones (cond < .001) give .095 and .012 and were not counted, as registered.

@@ -2659,3 +2659,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * (C1),(C2) proved for tau <= 1: Theorem H is unconditional there (|l| small). (C3) proved for tau <= 1/2 and dents at distance >= 4r/(1-r)^2 from the corners, r=exp(-2pi/(3tau)), and for tau <= 1 near mid-side. Partly interval arithmetic (ineq.py).
 * Theorem J: several pairs, all crossing: shift moves by sum(s_w-s_b)/2, by Fay's identity.
 * Two registered two-pair tests FAILED (pairs_blind, pairs_blind2; the first diagnosis, wrong lifts, was itself wrong). Cause: ill-conditioned 2x2 determinant for odd N at those t. Third registered test, well-conditioned N, passed (12/12, <= 4e-5 at N=10), but it hardly tests the shift itself.
+
+## 12.66 Mixed dents on the hexagon (Theorem K, hexproof/PROOF.md)
+* Rule: match near pairs so that the sum of r is maximal; matched dents drop out; the rest move the shift by sum(s_w-s_b)/2. Proof by expanding det(I+G). Same range as Theorem I; ties excluded.
+* First registered test (mixed_blind) MISSED its criteria in part and was insensitive. Second one (mixed_blind2, tau=.6, t tuned by the rule) passed: misfit <= .017 at N=1024, competing matchings with another limit .062-.332. Large-N part uses the entry formula, not exact solves.
+* Lemma on the size of the single integral: closes a gap in Theorem I, step 2.
