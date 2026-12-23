@@ -1,5 +1,5 @@
 # Law of the two gas heights at the threshold
-Candidate proof; steps 1-3 are written out, step 4 and the constants are a sketch. Read only inside the project. Notation: DRESSED.md, pinch3.md, ../hexproof/PROOF.md.
+Candidate proof. Step 4 is written out in STEP4.md for two equal sides; constants are not explicit. Read only inside the project. Notation: DRESSED.md, pinch3.md, ../hexproof/PROOF.md.
 **Range corrected in POSITIVE.md:** condition (D) is proved there for two equal sides (D >= 1), also with Phi_3 >= -eps N. For three different sides the hypothesis below does NOT reach the threshold unless they are nearly equal in pairs; see POSITIVE.md.
 
 **Theorem DD.** Let 0 < tau <= .95, Phi_1, Phi_2 >= delta N, Phi_3 >= -C log N, and let f_1, f_2 be faces near +-(d N, -d N, 0), d > 0 small and fixed. Let h_i be the height at f_i. Up to integers and orientation
@@ -31,7 +31,7 @@ Candidate proof; steps 1-3 are written out, step 4 and the constants are a sketc
    E e^{L K_1} = Th_L(z) D_L(1)/(Th_0(z) D_0(1)),  E e^{L K_2} = Th_L(z) D_L(e^{L})/(Th_0(z) D_0(1)),
  times the local factor C(L) of Theorem H. The two formulas are the case mu = 0 and mu = L of the theorem: consistent.
 
-## 4. The joint law (sketch)
+## 4. The joint law (sketch; full version for two equal sides: STEP4.md)
  E e^{L h_1 + mu(h_2-h_1)} / E e^{L h_1} = det(1 + (K_{L,mu}-K_L) K_L^{-1}), a determinant on the cut from f_1 to f_2 through the neck. Insert K_L^{-1} = P*_L = (single integral) + (double integral).
  (i) The single integrals alone give the gas expectation of e^{mu(Y_2-Y_1)}, which factorises up to e^{-cN}.
  (ii) The critical part of the double integral is int int f_eta S*_L(zeta,eta) g_zeta near zeta = u, eta = u'+1. Dress it with the inverse of (i). In the gas the twist on the segment is a gauge change away from f_1, f_2: by telescoping, beta_zeta is multiplied by e^{mu} on one side of the segment and by 1 on the other, plus terms at the two ends.

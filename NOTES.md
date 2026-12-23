@@ -2911,3 +2911,8 @@ Open: norms and tail estimates in step 4; condition (D) with constants.
 unequal/POSITIVE.md. The convolution S_L(u,u'+1) on the loop has the eigenvalues 1/(e^k+e^{L-k}) (contour argument, checked to 1e-12). For two equal sides the weight G is >= 0 on the loop, so D_L = prod(1+lam_n) >= 1 and the number of paths through the neck is a sum of independent Bernoulli variables. Condition (D) is proved there, and the range extends to Phi_3 >= -eps N, linearly into the two-gas region.
 CORRECTION: 12.111 claimed three different sides at the threshold. Wrong: the hypothesis on Phi_3 does not reach F(th) = 0 for unequal sides. Repaired only for |a_1-a_2| <= eps N (Lemma 8).
 Open: general sides; step 4 of THRESHOLD.md; are the eigenvalues always positive?
+
+### 12.114 Step 4 written out: joint law at the threshold for two equal sides
+unequal/STEP4.md. On the cut between the two gas centres the inverse is gas inverse + one critical double integral; the determinant becomes gas factor * det(1+XQ) on the loop, X = M/(1+M), and Q = (e^mu-1)*identity up to exponentially small end terms (contour shift). Hence D_L(e^mu)/D_L(1).
+Checked from the definition on 15 shapes: errors fall with d and N, 1e-5 to 1e-3 at the larger sizes. The simple saddle estimate of the rate is exceeded once ((44,44,33)).
+Theorem DD is now a complete candidate proof for two equal sides, Phi_3 >= -eps N, gas points at small distance dN from the neck. Weak points listed in the file. Open: unequal sides; explicit constants; gas points far from the neck.

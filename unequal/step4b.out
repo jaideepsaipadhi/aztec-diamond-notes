@@ -1,0 +1,15 @@
+RES tau 0.3 a (10, 10, 7) d 6 F(th) -3.1 | max error over mu 1.0e-02 | exp(-(d lam)^2/|F''|) = 1.0e-01
+RES tau 0.3 a (14, 14, 10) d 8 F(th) -3.4 | max error over mu 8.6e-03 | exp(-(d lam)^2/|F''|) = 5.8e-02
+RES tau 0.3 a (20, 20, 14) d 12 F(th) -6.2 | max error over mu 6.3e-03 | exp(-(d lam)^2/|F''|) = 1.0e-02
+RES tau 0.3 a (24, 24, 17) d 14 F(th) -6.5 | max error over mu 3.1e-03 | exp(-(d lam)^2/|F''|) = 6.0e-03
+RES tau 0.4 a (8, 8, 6) d 5 F(th) -1.5 | max error over mu 7.2e-03 | exp(-(d lam)^2/|F''|) = 1.6e-01
+RES tau 0.4 a (12, 12, 9) d 7 F(th) -2.2 | max error over mu 1.0e-02 | exp(-(d lam)^2/|F''|) = 9.0e-02
+RES tau 0.4 a (16, 16, 12) d 10 F(th) -2.9 | max error over mu 5.8e-03 | exp(-(d lam)^2/|F''|) = 2.5e-02
+RES tau 0.4 a (20, 20, 15) d 12 F(th) -3.6 | max error over mu 2.7e-03 | exp(-(d lam)^2/|F''|) = 1.4e-02
+RES tau 0.4 a (28, 28, 21) d 17 F(th) -5.1 | max error over mu 9.5e-04 | exp(-(d lam)^2/|F''|) = 2.3e-03
+RES tau 0.4 a (36, 36, 27) d 22 F(th) -6.6 | max error over mu 1.4e-04 | exp(-(d lam)^2/|F''|) = 3.7e-04
+RES tau 0.4 a (44, 44, 33) d 26 F(th) -8.0 | max error over mu 1.7e-04 | exp(-(d lam)^2/|F''|) = 1.2e-04
+RES tau 0.4 a (28, 28, 22) d 17 F(th) -1.9 | max error over mu 8.0e-05 | exp(-(d lam)^2/|F''|) = 3.1e-03
+RES tau 0.4 a (40, 40, 31) d 24 F(th) -4.0 | max error over mu 3.9e-05 | exp(-(d lam)^2/|F''|) = 2.8e-04
+RES tau 0.3 a (30, 30, 22) d 18 F(th) -4.7 | max error over mu 4.4e-04 | exp(-(d lam)^2/|F''|) = 1.4e-03
+RES tau 0.3 a (36, 36, 27) d 22 F(th) -2.9 | max error over mu 1.4e-05 | exp(-(d lam)^2/|F''|) = 3.5e-04
