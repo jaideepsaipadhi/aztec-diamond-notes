@@ -2675,3 +2675,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * h(f) = L + Y(f) jointly for all faces near the centre; L exactly discrete Gaussian, independent of Y; Y is local and does not see N. So c_j >= 0 (question left in 12.67) is proved. Dents change only the parameter of L.
 * Mechanism: averaged heights = L + constant; generating function e^{al+vl^2/2} times theta ratio; L integer => periodic => v = 0.
 * Registered joint test: structure confirmed (common part needed: .11 against 1e-5); the registered decay rate failed for tau=.6.
+
+## 12.69 Hostile read of Theorems H-M (hexproof/PROOF.md, Addendum)
+* Three omissions, all repaired, no statement changed: (1) rows on the straight cut had no stated weight (exact identities supply it, cutweights.out); (2) dents: bound for the near columns K^{-1} was not stated; (3) Theorem M, step 4: two limits (spacing, number of faces) without control. Now consecutive faces, one limit; avg_check.out.
+* Literature. van Horssen-Kuijlaars 2611.24278, second half now also checked (machine summary): no smooth-phase kernel, no height fluctuations. Berggren-Nicoletti 2502.07241 already have, for Aztec diamonds, GFF + independent discrete Gaussian on the liquid region: our splitting is the hexagon, gas-region, exponentially accurate counterpart; do not present independence as a new phenomenon.
+* 2508.04938 (perfect t-embeddings of doubly periodic Aztec diamonds) conjectures that cusp locations encode the shift of the discrete Gaussian. To compare with our dent shift.
