@@ -2745,3 +2745,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The metric of the limiting hexagon surface is a product of two triangle areas; zero counting on the torus shows that neither vanishes. Valid for all tau>0 and all shifts z.
 * T maps the liquid region one-to-one onto the boundary hexagon minus its centre (degree argument), also for non-convex hexagons. So the surface is a graph.
 * With Theorem V: the whole surface statement for the one-angle hexagon, 0<tau<=1, is proved (input: van Horssen-Kuijlaars Theorem 3.3). Not checked by anybody outside the project.
+
+## 12.83 Complete hostile read of hexproof/PROOF.md
+* No error found in H-M, T, U. The input from van Horssen-Kuijlaars (Theorem 3.3) is replaced by two short lemmas with proofs; the frozen region's description (previously quoted) is proved as well.
+* Theorem V': the exponent is -(2M-delta) for every delta>0, not exactly -2M with a polynomial factor.
+* File now has a reading guide; superseded passages are marked.

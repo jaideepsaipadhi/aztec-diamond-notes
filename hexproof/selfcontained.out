@@ -1,0 +1,4 @@
+RES tau 0.3 antipodal 2e-15 | max second difference of l -2.1e-05 (<0) | extrema on inner oval {4: 754, 6: 2108} | frozen points 586, label right 586 {}
+RES tau 0.6 antipodal 4e-16 | max second difference of l -1.2e-05 (<0) | extrema on inner oval {4: 1448, 6: 1453} | frozen points 327, label right 327 {}
+RES tau 1.0 antipodal 3e-16 | max second difference of l -1.0e-05 (<0) | extrema on inner oval {4: 2276, 6: 615} | frozen points 239, label right 239 {}
+RES tau 2.0 antipodal 3e-16 | max second difference of l -9.8e-06 (<0) | extrema on inner oval {4: 2791, 6: 45} | frozen points 245, label right 245 {}

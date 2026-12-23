@@ -1,12 +1,17 @@
 # Height at the centre of the regular hexagon (one angle per strand family): discrete Gaussian with exponentially small error
 
+**HOW TO READ THIS FILE (added after a complete hostile read).** One-angle class, regular hexagon, 0 < tau <= 1 unless stated.
+ Height at the centre: Theorems H (small l), L (all l), M (field near the centre). Dents: I, J, K. Finite t-embedding: T. Limiting surface: U (gas), V (liquid), W (space-like, graph; every tau > 0).
+ Final proof of Theorem V: "Proof of (C4) and (C5)" steps 3-5 and 7, "Sharp error bound", "Hostile read of the sharp bound", "Self-contained inputs". The corrections paragraph inside the first proof of Theorem V, condition (C5), the threshold tau_0 = .8648 and the section "Beyond tau_0" are SUPERSEDED; they are kept as a record.
+ Outside results used: Fay's identity, the t-embedding criteria of Chelkak-Laslier-Russkikh / Berggren-Nicoletti-Russkikh, the Ahlswede-Daykin theorem. Van Horssen-Kuijlaars Theorem 3.3 is no longer needed as an input (credit for the statement is theirs). Some one-variable inequalities are proved by interval arithmetic (ineq.py).
+ Nobody outside the project has checked any of this.
+
 **Model.** Regular hexagon of side N, Fock weights in genus 1 (parameters tau, t), angles 1/6, 1/2, 5/6 (the class of Kuijlaars and van Horssen–Kuijlaars, arXiv 2611.24278). f0 = central face, h = height at f0.
 R(u) = prod_k (Eh(al_k,u)/Eh(al_k+1,u))^{s_k}, s=(-,+,-), on the double cover C/(2Z+i tau Z). Poles of R: q=(1/6,3/2,5/6); zeros: p=(7/6,1/2,11/6).
 F_x(u) = log|R(u)| + sum_k x_k log|E(al_k,u)|: level at the point x = n/N. M = value of log|R| at q_k+i tau/2.
 Th_l(v) = sum_k exp(l k - (2 pi/tau)(k+v)^2), z_N = -t+N/2.
 
 **Two explicit conditions on tau** (PROVED for 0 < tau <= 1, see "Proof of the level conditions" at the end; (C1) fails for the straight loops used here at tau = 1.6):
-(C1) fails for the straight loops used here at tau = 1.6):
 (C1) on each ray s(-1,-1,2), 0<=s<=1/2 (and rotations): min F on Re u = q_i, q_j > max F on Re u = p_i, p_j, where i,j are the two equal coordinates. The difference is concave in s, so only s=0 (value 2M) and s=1/2 matter.
 (C2) min over Re u=1/3 of 2(l(1/2)-l(1/6)) > X, l(a)=log|E(0,a+iv)|, X = l(1/3)-l(0) at v = tau/2.
 
@@ -44,7 +49,7 @@ So d_l log E e^{l h} = c(l) + integer + d_l log Th_{+-l}(z_N) + O(e^{-kappa N}).
 
 ## Not covered
 * (|l| small: removed later, see Theorem L.) Large tau (small gap) needs better loops than straight ones.
-* Faces other than f0 in the facet, other angles, hexagons that are not regular, other polygons.
+* Several angles per family, hexagons that are not regular, other polygons. (Other faces near the centre: Theorem M; the liquid region: Theorem V.)
 * Dents at a corner, or with s_b = s_w; ties between matchings; notches.
 * Not refereed by anyone outside this project.
 
@@ -161,7 +166,7 @@ These gauge functions define a perfect t-embedding. The boundary polygon is a he
   Delta_ij(f) = -( m(zh+(q_j-p_i)/2) - m(zh) ) mod Z + O(e^{-kappa N}),  m = mean of the discrete Gaussian exp(-(2 pi/tau)(k+.)^2);  M_ij = Th(zh+(q_j-p_i)/2)/Eh(p_i,q_j) up to gauge, (1+O(e^{-kappa N})).
 So the gas region collapses to a cusp. By symmetry T sends it to the centre of the hexagon; the shape phi of the hexagon and the value of O at the cusp depend on zh, i.e. on t and on the PARITY of N: there are two limiting surfaces, for even and for odd N.
 *Proof.* For a corner vertex the contour round p_i (resp. q_j) contains one simple pole, so P_l(b_i,.) and P_l(.,w_j) are single integrals with the kernel S(p_i,.) resp. S(.,q_j), times constants that cancel in Delta_ij and in the invariants of M. Their levels on the loops of Theorem H are e(s) and zeta(s), so the corrections by E(1+E)^{-1} are O(e^{-gap N}) as in step 8 of Theorem H. The path sum telescopes; the residue on the loop at the inner oval gives the difference of means. QED
-**Liquid region: numerical only.** hexsurf.py predicts Delta_ij = -[arg Eh(p_i,c)-arg Eh(q_j,c)]/pi + (L(zh+(q_j-p_i)/2)-L(zh)) Im(c)/(2 pi), c the critical point on the double cover (exactly one in the upper half at every liquid face tried). This is Theorem R with the double cover as curve and six marked points. A proof needs the approximate inverse in the liquid region; not done.
+**Liquid region (when this was written numerical only; now Theorem V).** hexsurf.py predicts Delta_ij = -[arg Eh(p_i,c)-arg Eh(q_j,c)]/pi + (L(zh+(q_j-p_i)/2)-L(zh)) Im(c)/(2 pi), c the critical point on the double cover (exactly one in the upper half at every liquid face tried). This is Theorem R with the double cover as curve and six marked points.
 **Tests.** perfect.py: N=4,5,6, several (tau,t): boundary conditions to 1e-15, sum of face areas = area of the polygon, also in the non-convex cases phi = -42.6, 45.3 degrees.
  hexsurf.py (registered): invariants of M at N=16, tau=.3: 7 digits; centre: 9e-10 (N=12), 1.7e-13 (N=16), 2e-15 (N=20): passed, one global sign chosen at N=4. (At N=20,24 the printed formula for the invariants is wrong because zh was not reduced mod 1; the exact values agree with the N=16 formula.)
  Liquid part of the registration: rms*sqrt N < 1.5 held, but the block means did NOT fall (.047 -> .043): the six faces lay next to the arctic curve. Later runs in the interior (hexliq.py, hexliq2.py): tau=.8,.9: rms*sqrt N between .125 and .170 for N=12...36, centre error 4e-2 -> 3e-4 and 8e-2 -> 3e-3. tau=1.8: neither centre (.18 -> .16) nor liquid converges for N <= 30; predicted, since the gap is .0017.
@@ -173,7 +178,7 @@ F_x(u) = log|R(u)| + sum x_k log|E(al_k,u)| on the double cover, x = n/N. For x 
 (C4) in the liquid region there are a circle round p_i with F_x >= c(x) and a circle round q_k with F_x <= c(x) (each may consist of two loops ending on the inner oval), with equality only at the critical points; in gas and frozen regions the two best levels are separated by a gap.
 (C5) in the liquid region -M - x_k X < c(x) < M + |x_i| X (gas, frozen: some level in the gap satisfies this).
 **Status: PROVED for tau <= .8645, see "Proof of (C4) and (C5)" below. Earlier numerical checks:** (C4): grid of the whole hexagon, tau = .3,.45,.6,.75 (levels_liq.out; coarser also .9, 1.2). (C5): tau = .3 ... .85 (levels_liq.out, c5fine.out: margin .018 at tau=.85); it FAILS from tau about .9 near the middle of the sides (a coarse grid had missed this). The failure is one of the simple bound for the local terms, not evidence against the statement.
-**Theorem V.** Assume (C1),(C2),(C4),(C5). Uniformly on compact subsets of the liquid region:
+**Theorem V.** Let 0 < tau <= 1 (first version: assume (C1),(C2),(C4),(C5)). Uniformly on compact subsets of the liquid region:
 (1) K^{-1}(b,w) near x converges, with error O(N^{-1/2}) after the usual gauge, to the inverse of the ergodic Gibbs measure whose parameter is the image of c(x) in the base curve C/(Z+i tau Z). For the edge b=w+e_i+e_j:
  P(edge) -> -(arg E(al_i,c)-arg E(al_j,c))/pi - (L_tau(t+d(w+e_i))-L_tau(t+d(w+e_j))) Im c/pi mod 1. It does not depend on z_N.
 (2) Delta_ij(f) = -[arg Eh(p_i,c)-arg Eh(q_j,c)]/pi + (L(zh+(q_j-p_i)/2)-L(zh)) Im c/(2 pi) mod 1, + O(N^{-1/2}).
@@ -185,7 +190,7 @@ F_x(u) = log|R(u)| + sum x_k log|E(al_k,u)| on the double cover, x = n/N. For x 
  With e(s') = -M+s'X, zeta(s') >= M+s'X and the bounded weighted inverse of 1+E the products are at most e^{-2MN}, e^{N(-M-x_kX-c)}, e^{N(c-M-|x_i|X)}, e^{-N(|x_i|+x_k)X}: all exponentially small by (C5). The same with one factor at a corner vertex, where only the double parts occur. QED for (1),(2).
  (3): zero mean curvature as in Theorem R(3), since the forms are products and c_ij = x_j y_i M_ij. QED
 **Space-likeness.** The origami map does not increase distances, so |dO| <= |dT| in the limit. Strict inequality is PROVED in the last section (Theorem W); first checked numerically (hexspace.out: 16 pairs (tau,z), 400 points each: conformality defect 1e-8, form positive, Jacobian of T positive).
-**Relation to van Horssen-Kuijlaars (arXiv 2611.24278).** They prove the rough-phase kernel limit for every parameter of their family by Riemann-Hilbert analysis, with the same double cover. (1) is another proof of a statement of that kind, in a smaller range and under conditions checked numerically. (2),(3) and the gas region are not in their paper as far as I know. Their differential omega_(xi1,xi2) has residues 3(x_k-1) at q_k, 3(x_k+1) at p_k (up to the common sign pattern of their Table 2) with x = (xi1-xi2,-xi1,xi2), and purely imaginary periods: it is 3 dF_x. So their saddle s is our c(x), and both limits are the ergodic Gibbs measure with that parameter. The matrix form of their kernel was not converted entry by entry.
+**Relation to van Horssen-Kuijlaars (arXiv 2611.24278).** They prove the rough-phase kernel limit for every parameter of their family by Riemann-Hilbert analysis, with the same double cover. (1) is another proof of a statement of that kind, in a smaller range (tau <= 1). (2),(3) and the gas region are not in their paper as far as I know. Their differential omega_(xi1,xi2) has residues 3(x_k-1) at q_k, 3(x_k+1) at p_k (up to the common sign pattern of their Table 2) with x = (xi1-xi2,-xi1,xi2), and purely imaginary periods: it is 3 dF_x. So their saddle s is our c(x), and both limits are the ergodic Gibbs measure with that parameter. The matrix form of their kernel was not converted entry by entry.
 **Tests.** edgeprob.py: exact edge probabilities, tau=.9,.7, N=8...20: rms*sqrt N: see edgeprob.out (rerun with the white face shifted by (1/3,1/3,1/3), so that the coordinates sum to 0; the first run lacked the shift); without the theta term the error is 2-3 times larger. Two signs were fixed at the first case. Delta_ij: hexliq2.out.
 
 # Proof of (C4) and (C5)
@@ -222,8 +227,8 @@ Measured |P - K^{-1}| near liquid points x, N up to 48 (beyond3.py, b3_100.out, 
  What is clear: at tau=1, 1.15, 1.25 the error decreases with N at points with L > c. The terms e^{N(L-c)} (double part of P times local part of E) must therefore cancel in the sum over the two rays. A proof of this cancellation would give Theorem V up to tau = 1, where (C1),(C2) are proved.
 
 # Sharp error bound: Theorem V for 0 < tau <= 1, without (C5)
-**Theorem V'.** Let 0 < tau <= 1. For w at a liquid point x and b near w: K^{-1}(b,w) = P(b,w) + O(poly(N) e^{-2MN}) in the gauge e^{F_x}. So part (1) of Theorem V holds for 0 < tau <= 1. Parts (2),(3) hold for 0 < tau <= 1 as well; the side condition (G) below is proved in the last section.
-Input as before: van Horssen-Kuijlaars, Theorem 3.3. x_i < x_j < x_k. Signs: |X_(v)| decreases to X and Y(v) decreases to M as v goes up to the inner oval.
+**Theorem V'.** Let 0 < tau <= 1. For w at a liquid point x and b near w: K^{-1}(b,w) = P(b,w) + O(e^{-(2M-delta)N}) for every delta > 0, in the gauge e^{F_x}. So part (1) of Theorem V holds for 0 < tau <= 1. Parts (2),(3) hold for 0 < tau <= 1 as well; the side condition (G) below is proved in the last section.
+Input: Lemmas 1 and 2 of the section "Self-contained inputs" (first version: van Horssen-Kuijlaars, Theorem 3.3). x_i < x_j < x_k. Signs: |X_(v)| decreases to X and Y(v) decreases to M as v goes up to the inner oval.
 
 **1. (C4) for tau <= 1, no threshold.** Own lines: if x_l >= 0 then pass_l <= max(-Y + x_l X_) <= -M < 0; if x_l <= 0 then qpass_l >= min(Y + |x_l||X_|) >= M > 0.
  Let x_j >= 0 (the other case is dual, u -> u+1, x -> -x). The reflection argument of step 5 for the pair (i,k) has third index j and needs only x_j >= 0. With the pair (i,j): pass_i >= pass_j and pass_i >= pass_k. Also qpass_k <= qpass_j.
@@ -264,7 +269,7 @@ Input as before: van Horssen-Kuijlaars, Theorem 3.3. x_i < x_j < x_k. Signs: |X_
  (ii) Outside S: g < X. At beta = 1/3, g < X termwise (the coefficient of n is 3/2 f_n for n = 1 mod 3, -3/2 f_n for n = 2 mod 3, and X = 3/2 sum f_n). On [1/3,1/2] g decreases if I3 = 1/2 - sum_{n>=2, 3 not| n} sinh(pi tau)/sinh(pi n tau) > 0. For beta in (1/2,1), g < 0, because g(beta) = -g(1-beta) and g > 0 on (0,1/2) by the same comparison. The period of g is 1, so this covers the rest of the oval.
  Each ratio decreases in tau, so I1, I2, I3 increase; at tau = .86 they are positive (sidecond.out, 2b). Since log|R| <= M, (ii) gives F < U on the oval outside S. If nu_i >= U, the minimum lies in S, where F is strictly concave: contradiction. QED
  Checks: 150 gas points each for tau = .5,.7,.86,1: smallest of the three maxima >= .001, U minus the largest minimum >= .07.
-**So Theorem V, all three parts, holds for 0 < tau <= 1**, given van Horssen-Kuijlaars Theorem 3.3. (Strict space-likeness: Theorem W.)
+**So Theorem V, all three parts, holds for 0 < tau <= 1**, without outside input (Lemmas 1, 2 below). (Strict space-likeness: Theorem W.)
 
 # Strict space-likeness; the surface is a graph
 Notation: z = zh, U = {0 < Im u < tau/2} (mod 2) the open half of the double cover, w = e^{2 pi i/3}, S(x,y) = Th(z+(y-x)/2)/Eh(x,y), eps = (+,-,-), del = (+,+,-), A_i(u) = eps_i S(p_i,u), B_j(u) = del_j S(u,q_j). Then M_ij = eps_i del_j S(p_i,q_j) = A-type normalisation of Theorem T (beta < 0 < a_1,a_2).
@@ -285,3 +290,19 @@ For a vector v in C^3 put a(v) = |sum w^i v_i|^2 - |sum w^{-i} v_i|^2.
  T is open. A point of U mapped to the boundary hexagon would give preimages of points outside: impossible. A point u_0 mapped to the centre: every y near the centre has a preimage near u_0; but T is not constant near the inner oval and takes values y != centre arbitrarily near the centre there, which would have two preimages: impossible. So T: U -> hexagon minus centre is bijective. QED
 **Checks** (strict.out, strict2.out; five pairs (tau,z), tau=.3...2, phi = 56.8, -51.8, 25.7, -14.3, 4.3 degrees): factorisation to 4e-7 (finite differences); outer zeros 2 in 4000 random cases for each pair with a grid refined at the poles; both areas positive at 2e5 points each; area of the image of a mesh = .991-.996 of the hexagon.
  The first run (strict.py) showed 0 outer zeros in 4 cases of 2000 and a few cells of negative area: zeros closer to a pole than the grid step, and cells in the first two rows at the six marked points.
+
+# Self-contained inputs (replacing van Horssen-Kuijlaars Theorem 3.3)
+**Lemma 1.** For every tau and every x in the open hexagon F_x has at least four critical points of odd order on the inner oval. So the six zeros of dF_x are: four on the inner oval, and two more that are either c, conj(c) in the interior (liquid), or on the outer oval (frozen), or on the inner oval (gas); double points are the arctic curve.
+ *Proof.* log|R| = 0 on Re u = 0,1/3,2/3 (mod 1) and l_k has period 1. So F takes equal values at R and R+1 for the three points R = 0,1/3,2/3 (+ i tau/2). If F had only one maximum and one minimum on the oval, each level would be taken at most twice, and the chords joining points of equal level would be nested. But the three antipodal chords cross each other, and on one level four points are impossible.
+  The number of extrema is even, so it is at least four. On the outer oval poles of alternating sign (+infinity at q, -infinity at p) leave an even number of zeros in each arc, and dF has six zeros in all (six poles, genus one). QED  This is the statement of Theorem 3.3 of van Horssen-Kuijlaars; the proof there also uses these three pairs of points.
+**Lemma 2.** Let x be frozen and let (p_m,q_n) be the arc with the two real critical points. Then x is on no line x_a = x_b, and m = argmin x, n = argmax x.
+ *Proof.* (i) If x_a = x_b, the reflection exchanging al_a and al_b preserves F_x and maps the arc (p_m,q_n) to an arc with the indices exchanged. An arc is fixed only if m = n = third index, but m != n. So there would be four critical points on the outer oval: contradiction to Lemma 1.
+ (ii) On the arc let phi in (0,1/3) be the distance from p_m, l(phi) = log|E(0,phi)|, r the third index. With x_r = -x_m-x_n,  F' = (log|R|)' + x_m A - x_n B,  A = l'(phi)-l'(phi+1/3), B = l'(1/3-phi)-l'(2/3-phi). l is strictly concave on (0,1) (product formula after Jacobi's transformation: a sum of log sinh, log(1-Q e^{y}), log(1-Q e^{-y}) and a negative quadratic term), so A, B > 0.
+  The arc carries critical points iff F' < 0 somewhere on it (F' > 0 near both ends; double points by continuity). So lowering x_m, in favour of x_n or x_r, and raising x_n, at the expense of x_m or x_r, keeps this property.
+ (iii) If m is not i = argmin x, lower x_m and raise x_i by the same amount until they are equal. The segment stays in the open hexagon (coordinates move towards their mean) and ends on a tie line at a frozen point: contradiction to (i). In the same way n = argmax x. QED
+ This replaces the sentence on the six components at the start of step 7 (tie lines do not meet the frozen region, and the sector fixes the arc).
+**Step 7 again, with both dualities.** It uses pass_i >= pass_j (needs only x_k >= 0) and qpass_k <= qpass_j (needs only x_i <= 0): both always true. The enclosed region is a half disc bounded by the two paths and by a piece of each oval; components of {F > F(a)} that touch the inner oval are reflected there, so they still have to contain a pole.
+**Smaller points of the complete read.**
+ 1. Theorem V': the columns w' near the centre are K^{-1}(.,w'), and |K^{-1}(b,w')| <= C e^{N(-M-c+O(delta))} comes from charts centred at distance delta N. If x lies on or near a tie line of the ray k, the chart of b may then be j instead of i. The circle round p_j exists there up to O(delta) by continuity ((C4) is closed). So the exponent in V' is -2M+O(delta) with delta arbitrary: read "O(e^{-(2M-delta)N}) for every delta > 0" instead of "O(poly(N) e^{-2MN})".
+ 2. Theorem V is uniform on compact subsets of the liquid region only. The path of the telescoping sum crosses the arctic curve; there only upper bounds of the integrals are used (sup times length), so no uniform asymptotics are needed.
+**Checks** (selfcontained.out; tau=.3,.6,1,2; 2900 random x each, one in eight on a tie line): 4 or 6 extrema on the inner oval in every case; 1396 frozen points, all with m = argmin, n = argmax, none on a tie line. A first run gave wrong labels for one arc in six: the script averaged positions across Re u = 2.
