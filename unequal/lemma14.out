@@ -1,0 +1,10 @@
+tau 0.3 a (1, 1, 1) sign changes 6 {'gas': 3841, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.3 a (1, 1, 0.78) sign changes 6 {'gas': 2918, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.3 a (1, 0.8, 0.7) sign changes 6 {'gas': 2117, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.3 a (1, 0.9, 0.8) sign changes 6 {'gas': 2871, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.6 a (1, 0.95, 0.88) sign changes 6 {'gas': 2148, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.6 a (1, 1, 0.9) sign changes 6 {'gas': 2309, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.9 a (1, 0.98, 0.96) sign changes 6 {'gas': 1226, 'inv': 0, 'notarc': 0, 'mixed': 0, 'short': 0, 'long': 0}
+tau 0.3 a (1, 1, 0.74) sign changes 2 {'gas': 2583, 'inv': 2168, 'notarc': 0, 'mixed': 155, 'short': 954, 'long': 1059}
+tau 0.6 a (1, 0.9, 0.8) sign changes 2 {'gas': 1663, 'inv': 1277, 'notarc': 0, 'mixed': 156, 'short': 536, 'long': 585}
+tau 0.3 a (1, 0.8, 0.62) sign changes 2 {'gas': 1663, 'inv': 1663, 'notarc': 0, 'mixed': 495, 'short': 601, 'long': 567}

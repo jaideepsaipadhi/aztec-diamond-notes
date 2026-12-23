@@ -2924,3 +2924,7 @@ unequal/REFEREE_THRESHOLD.md. One labelling error corrected (f_1, f_2 exchanged 
 unequal/ONEGAS_ALL.md. Because F_x(u)-F_x(u+1) = 2F(u) for every x, six sign changes of F force at least four critical points of F_x on the inner oval for every x (Lemma 12, proved). So the one-gas structure holds for all shapes up to the threshold, also with three different sides.
 The law itself (Theorem FF) is reduced to inequality (W) on the boundary of the gas region. Test: true in 98 of 98 random shapes with six sign changes, false in 236 of 236 with two. Not proved.
 Positivity of the eigenvalues of M_L for unequal sides: no proof found; not needed near the threshold.
+
+### 12.117 Inequality (W) proved (Lemma 14)
+unequal/ONEGAS_ALL.md. If a maximum lies below a minimum at a gas point p, then {F_p < c} is one arc, of length < 1 for all c between them or > 1 for all c; the type cannot change along a path, and the two ends of the path exclude the two types. Uses only F_x(u)-F_x(u+1) = 2F(u) and the six sign changes of F.
+So Theorem FF (one gas region, all shapes with six sign changes) no longer has an extra assumption. Left: line-by-line adaptation of THEOREM_BB.md. Numerically no such inversion occurs at all before the threshold.
