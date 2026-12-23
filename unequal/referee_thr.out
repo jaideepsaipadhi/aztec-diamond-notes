@@ -1,0 +1,52 @@
+tau 0.3 | d, mu, ||(1+gB)^-1||, entries far from the diagonal, det:
+      4 +1.5  norm 1.015  (0,8) 7e-08 (d,end) 7e-04 (end,d) 7e-04  det 3127.85
+      4 -1.5  norm 4.547  (0,8) 1e-06 (d,end) 3e-03 (end,d) 3e-03  det 0.000463358
+      8 +1.5  norm 1.015  (0,8) 2e-07 (d,end) 2e-07 (end,d) 6e-08  det 1.22739e+07
+      8 -1.5  norm 4.550  (0,8) 9e-07 (d,end) 1e-06 (end,d) 3e-07  det 1.1808e-07
+     16 +1.5  norm 1.015  (0,8) 4e-09 (d,end) 5e-13 (end,d) 5e-13  det 8.28539e+13
+     16 -1.5  norm 4.550  (0,8) 5e-08 (d,end) 2e-12 (end,d) 2e-12  det 1.74924e-14
+     32 +1.5  norm 1.015  (0,8) 2e-07 (d,end) 8e-20 (end,d) 2e-17  det 8.6123e+27
+     32 -1.5  norm 4.551  (0,8) 9e-07 (d,end) 1e-16 (end,d) 9e-16  det 1.68284e-28
+tau 0.4 | d, mu, ||(1+gB)^-1||, entries far from the diagonal, det:
+      4 +1.5  norm 1.014  (0,8) 3e-06 (d,end) 4e-03 (end,d) 4e-03  det 3503.02
+      4 -1.5  norm 4.543  (0,8) 1e-04 (d,end) 2e-02 (end,d) 2e-02  det 0.000440054
+      8 +1.5  norm 1.015  (0,8) 2e-05 (d,end) 1e-05 (end,d) 5e-06  det 1.16566e+07
+      8 -1.5  norm 4.548  (0,8) 8e-05 (d,end) 8e-05 (end,d) 4e-05  det 1.32244e-07
+     16 +1.5  norm 1.015  (0,8) 6e-07 (d,end) 3e-09 (end,d) 3e-09  det 9.27919e+13
+     16 -1.5  norm 4.549  (0,8) 5e-06 (d,end) 1e-08 (end,d) 1e-08  det 1.66126e-14
+     32 +1.5  norm 1.015  (0,8) 2e-05 (d,end) 1e-16 (end,d) 5e-17  det 8.17915e+27
+     32 -1.5  norm 4.550  (0,8) 8e-05 (d,end) 7e-15 (end,d) 3e-15  det 1.88469e-28
+tau 0.6 | d, mu, ||(1+gB)^-1||, entries far from the diagonal, det:
+      4 +1.5  norm 1.008  (0,8) 2e-05 (d,end) 2e-02 (end,d) 2e-02  det 3925.5
+      4 -1.5  norm 4.520  (0,8) 7e-03 (d,end) 7e-02 (end,d) 7e-02  det 0.000428373
+      8 +1.5  norm 1.009  (0,8) 1e-03 (d,end) 5e-04 (end,d) 4e-04  det 1.13473e+07
+      8 -1.5  norm 4.523  (0,8) 6e-03 (d,end) 6e-03 (end,d) 4e-03  det 1.48193e-07
+     16 +1.5  norm 1.009  (0,8) 9e-05 (d,end) 1e-05 (end,d) 1e-05  det 1.03983e+14
+     16 -1.5  norm 4.523  (0,8) 4e-04 (d,end) 5e-05 (end,d) 5e-05  det 1.61717e-14
+     32 +1.5  norm 1.009  (0,8) 1e-03 (d,end) 7e-10 (end,d) 5e-10  det 7.96207e+27
+     32 -1.5  norm 4.524  (0,8) 6e-03 (d,end) 5e-09 (end,d) 3e-09  det 2.112e-28
+tau 0.9 | d, mu, ||(1+gB)^-1||, entries far from the diagonal, det:
+      4 +1.5  norm 1.001  (0,8) 2e-03 (d,end) 4e-02 (end,d) 4e-02  det 4279.5
+      4 -1.5  norm 4.490  (0,8) 6e-02 (d,end) 5e-02 (end,d) 5e-02  det 0.000460262
+      8 +1.5  norm 1.002  (0,8) 1e-02 (d,end) 4e-03 (end,d) 3e-03  det 1.22109e+07
+      8 -1.5  norm 4.491  (0,8) 7e-02 (d,end) 6e-02 (end,d) 5e-02  det 1.61809e-07
+     16 +1.5  norm 1.002  (0,8) 2e-03 (d,end) 2e-03 (end,d) 2e-03  det 1.1354e+14
+     16 -1.5  norm 4.491  (0,8) 6e-03 (d,end) 3e-03 (end,d) 3e-03  det 1.74033e-14
+     32 +1.5  norm 1.002  (0,8) 1e-02 (d,end) 2e-05 (end,d) 2e-05  det 8.56842e+27
+     32 -1.5  norm 4.491  (0,8) 7e-02 (d,end) 2e-04 (end,d) 1e-04  det 2.30611e-28
+(B)
+tau 0.3 a (14, 14, 10) L 0.7 d 0 | tr X = 0.3643 | outward from (d,-d,0): 1.2e-01, from (-d,d,0): 2.4e-01 | between: 0.000000
+tau 0.3 a (14, 14, 10) L 0.7 d 2 | tr X = 0.3643 | outward from (d,-d,0): 1.0e-01, from (-d,d,0): 1.2e-01 | between: 0.143220
+tau 0.3 a (14, 14, 10) L 0.7 d 6 | tr X = 0.3643 | outward from (d,-d,0): 4.3e-03, from (-d,d,0): 3.3e-02 | between: 0.327359
+tau 0.3 a (14, 14, 10) L 0.7 d 8 | tr X = 0.3643 | outward from (d,-d,0): 3.4e-03, from (-d,d,0): 4.2e-03 | between: 0.356723
+tau 0.3 a (14, 14, 10) L 0.7 d 11 | tr X = 0.3643 | outward from (d,-d,0): 1.6e-04, from (-d,d,0): 2.0e-04 | between: 0.363971
+tau 0.4 a (16, 16, 12) L 0.7 d 0 | tr X = 0.4467 | outward from (d,-d,0): 1.5e-01, from (-d,d,0): 2.9e-01 | between: 0.000000
+tau 0.4 a (16, 16, 12) L 0.7 d 2 | tr X = 0.4467 | outward from (d,-d,0): 1.3e-01, from (-d,d,0): 1.5e-01 | between: 0.167301
+tau 0.4 a (16, 16, 12) L 0.7 d 6 | tr X = 0.4467 | outward from (d,-d,0): 9.3e-03, from (-d,d,0): 5.0e-02 | between: 0.387122
+tau 0.4 a (16, 16, 12) L 0.7 d 10 | tr X = 0.4467 | outward from (d,-d,0): 7.8e-04, from (-d,d,0): 3.1e-03 | between: 0.442738
+tau 0.4 a (16, 16, 12) L 0.7 d 13 | tr X = 0.4467 | outward from (d,-d,0): 2.7e-05, from (-d,d,0): 2.4e-04 | between: 0.446374
+tau 0.4 a (28, 28, 21) L 0.0 d 0 | tr X = 0.9909 | outward from (d,-d,0): 5.0e-01, from (-d,d,0): 4.9e-01 | between: 0.000000
+tau 0.4 a (28, 28, 21) L 0.0 d 2 | tr X = 0.9909 | outward from (d,-d,0): 4.4e-01, from (-d,d,0): 2.7e-01 | between: 0.287777
+tau 0.4 a (28, 28, 21) L 0.0 d 11 | tr X = 0.9909 | outward from (d,-d,0): 2.6e-02, from (-d,d,0): 6.6e-03 | between: 0.958563
+tau 0.4 a (28, 28, 21) L 0.0 d 17 | tr X = 0.9909 | outward from (d,-d,0): 7.0e-04, from (-d,d,0): 8.5e-05 | between: 0.990071
+tau 0.4 a (28, 28, 21) L 0.0 d 22 | tr X = 0.9909 | outward from (d,-d,0): 4.1e-06, from (-d,d,0): 1.5e-06 | between: 0.990852

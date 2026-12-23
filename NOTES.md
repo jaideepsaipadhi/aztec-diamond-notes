@@ -2916,3 +2916,6 @@ Open: general sides; step 4 of THRESHOLD.md; are the eigenvalues always positive
 unequal/STEP4.md. On the cut between the two gas centres the inverse is gas inverse + one critical double integral; the determinant becomes gas factor * det(1+XQ) on the loop, X = M/(1+M), and Q = (e^mu-1)*identity up to exponentially small end terms (contour shift). Hence D_L(e^mu)/D_L(1).
 Checked from the definition on 15 shapes: errors fall with d and N, 1e-5 to 1e-3 at the larger sizes. The simple saddle estimate of the rate is exceeded once ((44,44,33)).
 Theorem DD is now a complete candidate proof for two equal sides, Phi_3 >= -eps N, gas points at small distance dN from the neck. Weak points listed in the file. Open: unequal sides; explicit constants; gas points far from the neck.
+
+### 12.115 Hostile read of the threshold chain
+unequal/REFEREE_THRESHOLD.md. One labelling error corrected (f_1, f_2 exchanged in STEP4.md, with the charts of Lemma 9); a missing argument added in step 3 (the contour shift does not cross the pole of H); the bound of (1+gB)^{-1} is now a localisation argument, checked numerically; the propagation to all L needs eps small against kappa. No step was found false after 12.113. The read was done by the author of the proofs.

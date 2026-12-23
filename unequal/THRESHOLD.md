@@ -27,7 +27,7 @@ Candidate proof. Step 4 is written out in STEP4.md for two equal sides; constant
  Check (trace_id.out, a = (12,12,9), (12,10,8), L = .7): equality to 8 digits in the four matched cases; in the four crossed cases (wrong loop for lam) it fails by .24-.39.
 
 ## 3. Law of K_1 (and of K_2)
- d/dL log det K_L = sum over the cut from f_1 outwards of K_L K_L^{-1}. As in Theorem H, step 6, Fay's identity telescopes the sum; the boundary term vanishes; the double pole gives reg on one loop. Along this cut |x_1-x_2| >= c d, so the critical parts of the double integral are removed by the same shift as in Lemma 3 (b). With Lemma 5:
+ d/dL log det K_L = sum over the cut from f_1 outwards of K_L K_L^{-1}. As in Theorem H, step 6, Fay's identity telescopes the sum; the boundary term vanishes; the double pole gives reg on one loop. Along this cut |x_1-x_2| >= c d, so the critical parts of the double integral are removed by the same shift as in Lemma 3 (b). Here H has a pole at eta = zeta mod 1, and the shift must not cross it, or a term tr X = E j would appear. It does not: on the cut from (d,-d,0) outwards the charts are (2,1), the loops are zeta near 1/2+0 and eta+1 near 7/6-0, and the gain (l_1-l_2 decreases there) asks for eta+1 to the right of zeta, as it is. Mirror image at f_2. (referee_thr.out: this part falls to 4e-6 with d, while the part between f_1 and f_2 tends to tr X.) With Lemma 5:
    E e^{L K_1} = Th_L(z) D_L(1)/(Th_0(z) D_0(1)),  E e^{L K_2} = Th_L(z) D_L(e^{L})/(Th_0(z) D_0(1)),
  times the local factor C(L) of Theorem H. The two formulas are the case mu = 0 and mu = L of the theorem: consistent.
 
