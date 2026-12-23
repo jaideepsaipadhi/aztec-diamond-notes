@@ -1,0 +1,20 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) rows {'I': 36, 'R1': 31, 'R2': 19} | fraction of pairs with a local term, row type -> column type: {'I->I': 0.0, 'I->R1': 0.0, 'I->R2': 0.0, 'R1->I': 0.0, 'R1->R1': 0.4, 'R1->R2': 0.28, 'R2->I': 0.0, 'R2->R1': 0.52, 'R2->R2': 0.45}
+RES     all gap 0.0500, min cycle mean r0=.15: 0.0500, r0=.3: 0.0500
+RES     R1+R2 gap 0.0631, min cycle mean r0=.15: 0.0617, r0=.3: 0.0631
+RES     I+R1 gap 0.0500, min cycle mean r0=.15: 0.0500, r0=.3: 0.0500
+RES     I+R2 gap 0.0500, min cycle mean r0=.15: 0.0500, r0=.3: 0.0500
+RES tau 0.4 a (2.0, 1.75, 1.25) rows {'I': 36, 'R1': 32, 'R2': 18} | fraction of pairs with a local term, row type -> column type: {'I->I': 0.0, 'I->R1': 0.0, 'I->R2': 0.01, 'R1->I': 0.06, 'R1->R1': 0.5, 'R1->R2': 0.36, 'R2->I': 0.0, 'R2->R1': 0.44, 'R2->R2': 0.27}
+RES     all gap 0.0556, min cycle mean r0=.15: 0.0556, r0=.3: 0.0556
+RES     R1+R2 gap 0.0821, min cycle mean r0=.15: 0.0619, r0=.3: 0.0619
+RES     I+R1 gap 0.0556, min cycle mean r0=.15: 0.0556, r0=.3: 0.0556
+RES     I+R2 gap 0.0556, min cycle mean r0=.15: 0.0556, r0=.3: 0.0556
+RES tau 0.65 a (1.5, 1.5, 1.0) rows {'I': 36, 'R1': 34, 'R2': 16} | fraction of pairs with a local term, row type -> column type: {'I->I': 0.0, 'I->R1': 0.0, 'I->R2': 0.0, 'R1->I': 0.0, 'R1->R1': 0.42, 'R1->R2': 0.35, 'R2->I': 0.0, 'R2->R1': 0.62, 'R2->R2': 0.57}
+RES     all gap 0.0654, min cycle mean r0=.15: 0.0519, r0=.3: 0.0654
+RES     R1+R2 gap 0.0876, min cycle mean r0=.15: 0.0519, r0=.3: 0.0660
+RES     I+R1 gap 0.0654, min cycle mean r0=.15: 0.0553, r0=.3: 0.0654
+RES     I+R2 gap 0.0654, min cycle mean r0=.15: 0.0519, r0=.3: 0.0654
+RES tau 0.5 a (1.375, 1.375, 1.0) rows {'I': 36, 'R1': 29, 'R2': 21} | fraction of pairs with a local term, row type -> column type: {'I->I': 0.0, 'I->R1': 0.0, 'I->R2': 0.0, 'R1->I': 0.02, 'R1->R1': 0.31, 'R1->R2': 0.4, 'R2->I': 0.0, 'R2->R1': 0.5, 'R2->R2': 0.26}
+RES     all gap 0.0691, min cycle mean r0=.15: 0.0691, r0=.3: 0.0691
+RES     R1+R2 gap 0.0937, min cycle mean r0=.15: 0.0826, r0=.3: 0.0859
+RES     I+R1 gap 0.0691, min cycle mean r0=.15: 0.0691, r0=.3: 0.0691
+RES     I+R2 gap 0.0691, min cycle mean r0=.15: 0.0691, r0=.3: 0.0691

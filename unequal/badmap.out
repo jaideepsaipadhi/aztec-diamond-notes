@@ -1,0 +1,52 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) rows x1/a1 = .1 ... .98, columns -x2/a2 = .02 ... .98 (* = gas region of O_1; ',' gas, one chart)
+RES    . . . . . . . . . s s s 
+RES    . . . . . . . . . . s s 
+RES    . . . . . . . , . . . s 
+RES    . . . . . . . , . . . . 
+RES    . . . . . . . , , . . . 
+RES    . . . . . . . , , . . . 
+RES    g g X X X . , , , . . . 
+RES    . g g g X*X*, , , , . . 
+RES    s . g g g g g*, , , , . 
+RES    s s . g g g g g*g*, , . 
+RES    s s s g g g g g g g*, . 
+RES    s s s s g g g g g g g . 
+RES tau 0.65 a (1.5, 1.5, 1.0) rows x1/a1 = .1 ... .98, columns -x2/a2 = .02 ... .98 (* = gas region of O_1; ',' gas, one chart)
+RES    . . . . . . . . . s s s 
+RES    . . . . . . . . . . s s 
+RES    . . . . . . . . . . . s 
+RES    . . . . . . . . . . . . 
+RES    . . . . . . . . . . . . 
+RES    . . . . . . . . . . . . 
+RES    . . g g X . . . , . . . 
+RES    . . g g g g . , , . . . 
+RES    s . g g g g g g*, , . . 
+RES    s s . g g g g g g*, . . 
+RES    s s s . g g g g g g*. . 
+RES    s s s s . g g g g g g . 
+RES tau 0.4 a (2.0, 1.75, 1.25) rows x1/a1 = .1 ... .98, columns -x2/a2 = .02 ... .98 (* = gas region of O_1; ',' gas, one chart)
+RES    . . . . . . . . . . s s 
+RES    . . . . . . . . . . . s 
+RES    . . . . . . . . . . . . 
+RES    . . . . . . . . . . . . 
+RES    . . . . . . . , . . . . 
+RES    . . . . . . . , . . . . 
+RES    . . . . . . , , , . . . 
+RES    s . . X X X*, , , , . . 
+RES    s s g g g*X*, , , , . . 
+RES    s s s g g g g*g*, , , . 
+RES    s s s s g g g g g*g*, . 
+RES    s s s s s g g g g g g . 
+RES tau 0.5 a (1.375, 1.375, 1.0) rows x1/a1 = .1 ... .98, columns -x2/a2 = .02 ... .98 (* = gas region of O_1; ',' gas, one chart)
+RES    . . . . . . . . . . s s 
+RES    . . . . . . . . . . s s 
+RES    . . . . . . . . . . . s 
+RES    . . . . . . . , . . . . 
+RES    . . . . . . , , . . . . 
+RES    . . . . . , , , , . . . 
+RES    g g g*X*, , , , , . . . 
+RES    g g g g g*, , , , , . . 
+RES    s g g g g g g*, , , , . 
+RES    s s g g g g g g g*, , . 
+RES    s s . g g g g g g g*. . 
+RES    s s s . g g g g g g g . 

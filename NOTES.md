@@ -2810,3 +2810,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The twisted approximate inverse has local terms of order 1 along the whole routing lines, not only near the gas centres. Step 4 had overlooked them.
 * Repaired for one hole at a time (Lemma I: a distance d from the inner oval, a weight that is strictly Lipschitz for it, every line drawn twice). Numerically a common weight for both holes exists on samples in four cases.
 * Real gap: chart interfaces with a twist. The simple weight argument fails there in two of four cases. The two-gas law stays a conjecture; the blind test and the untwisted inverse are not affected.
+
+## 12.97 The interfaces with a twist (unequal/KERNEL2.md, end)
+* Local terms on chart interfaces occur only when the free arc of a hole lies in the column's component. Two of the three interface cells at the centre have them, one per hole.
+* Lemma K: they can be removed by doubling the line with an offset weight, if the slope of the weight is that of an interior point of the amoeba hole. For straight interfaces this is one inequality (T), true in 8 of 8 cases.
+* A common weight for all rows (interfaces, both holes) exists on samples in 4 of 4 cases. The earlier failure (weight2.out) came from assuming terms that do not occur.
+* Open: these N-free inequalities in general, the partition with routings, the centre with a twist.

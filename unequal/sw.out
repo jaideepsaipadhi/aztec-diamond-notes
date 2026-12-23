@@ -1,0 +1,20 @@
+RES tau 0.3 a (1.5, 1.5, 1.0) oval 1 gas pts 3717 on the curve 203 max(lam-mu) 0.077 | global max pos: 1053 pts, circular mean 0.09, max deviation 0.21 | lower max pos: 1053 pts, circular mean 0.13, max deviation 0.33
+RES tau 0.3 a (1.5, 1.5, 1.0) oval 2 gas pts 3717 on the curve 203 max(lam-mu) 0.099 | global max pos: 1479 pts, circular mean 0.84, max deviation 0.27 | lower max pos: 1479 pts, circular mean 0.91, max deviation 0.39
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 1 gas pts 2640 on the curve 248 max(lam-mu) 0.079 | global max pos: 850 pts, circular mean 0.06, max deviation 0.24 | lower max pos: 850 pts, circular mean 0.16, max deviation 0.30
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 2 gas pts 2640 on the curve 248 max(lam-mu) 0.098 | global max pos: 1111 pts, circular mean 0.88, max deviation 0.24 | lower max pos: 1111 pts, circular mean 0.88, max deviation 0.36
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 1 gas pts 2470 on the curve 169 max(lam-mu) 0.101 | global max pos: 898 pts, circular mean 0.14, max deviation 0.25 | lower max pos: 898 pts, circular mean 0.13, max deviation 0.35
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 2 gas pts 2470 on the curve 223 max(lam-mu) 0.102 | global max pos: 930 pts, circular mean 0.94, max deviation 0.23 | lower max pos: 930 pts, circular mean 0.86, max deviation 0.30
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 1 gas pts 2175 on the curve 125 max(lam-mu) 0.110 | global max pos: 870 pts, circular mean 0.20, max deviation 0.31 | lower max pos: 870 pts, circular mean 0.10, max deviation 0.40
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 2 gas pts 2175 on the curve 199 max(lam-mu) 0.098 | global max pos: 754 pts, circular mean 0.98, max deviation 0.23 | lower max pos: 754 pts, circular mean 0.85, max deviation 0.27
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 1 gas pts 847 on the curve 262 max(lam-mu) 0.057 | global max pos: 323 pts, circular mean 1.00, max deviation 0.31 | lower max pos: 323 pts, circular mean 0.22, max deviation 0.28
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 2 gas pts 847 on the curve 262 max(lam-mu) 0.072 | global max pos: 403 pts, circular mean 0.96, max deviation 0.29 | lower max pos: 403 pts, circular mean 0.81, max deviation 0.27
+RES tau 0.5 a (1.375, 1.375, 1.0) oval 1 gas pts 2811 on the curve 371 max(lam-mu) 0.054 | global max pos: 900 pts, circular mean 0.02, max deviation 0.28 | lower max pos: 900 pts, circular mean 0.20, max deviation 0.29
+RES tau 0.5 a (1.375, 1.375, 1.0) oval 2 gas pts 2811 on the curve 371 max(lam-mu) 0.067 | global max pos: 1157 pts, circular mean 0.92, max deviation 0.25 | lower max pos: 1157 pts, circular mean 0.84, max deviation 0.33
+RES tau 0.4 a (4.0, 2.5, 2.5) no branch point / failed IndexError('list index out of range')
+RES tau 0.4 a (4.0, 4.0, 1.0) oval 1 gas pts 37 on the curve 8 max(lam-mu) 0.114 | global max pos: 12 pts, circular mean 0.04, max deviation 0.25 | lower max pos: 12 pts, circular mean 0.18, max deviation 0.22
+RES tau 0.4 a (4.0, 4.0, 1.0) oval 2 gas pts 37 on the curve 8 max(lam-mu) 0.215 | global max pos: 24 pts, circular mean 0.81, max deviation 0.30 | lower max pos: 24 pts, circular mean 0.92, max deviation 0.31
+RES tau 0.5 a (3.0, 2.0, 2.0) no branch point / failed IndexError('list index out of range')
+RES tau 0.8 a (2.0, 2.0, 1.0) oval 1 gas pts 90 on the curve 67 max(lam-mu) 0.044 | global max pos: 34 pts, circular mean 0.96, max deviation 0.35 | lower max pos: 34 pts, circular mean 0.26, max deviation 0.32
+RES tau 0.8 a (2.0, 2.0, 1.0) oval 2 gas pts 90 on the curve 67 max(lam-mu) 0.069 | global max pos: 51 pts, circular mean 0.99, max deviation 0.36 | lower max pos: 51 pts, circular mean 0.78, max deviation 0.33
+RES tau 0.65 a (3.0, 2.5, 1.0) oval 1 gas pts 26 on the curve 18 max(lam-mu) 0.162 | global max pos: 26 pts, circular mean 0.35, max deviation 0.48 | lower max pos: 26 pts, circular mean 0.98, max deviation 0.50
+RES tau 0.65 a (3.0, 2.5, 1.0) oval 2 gas pts 26 on the curve 18 max(lam-mu) -0.042 | global max pos: - | lower max pos: -

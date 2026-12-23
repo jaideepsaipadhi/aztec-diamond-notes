@@ -1,0 +1,20 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) interface points 36 of 414 | touching a hole: 34 | bad with itself 0 | bad pairs: same pair of charts 0/656, different 0/640
+RES    r0 0.0 min cycle mean 0.0500 min gap 0.0500
+RES    r0 0.15 min cycle mean 0.0500 min gap 0.0500
+RES    r0 0.3 min cycle mean 0.0500 min gap 0.0500
+RES    only points not bad with themselves: 36 cells {'[0, 1]': 0, '[0, 2]': 16, '[1, 2]': 20} bad pairs among them 0 min cycle mean 0.0500
+RES tau 0.4 a (2.0, 1.75, 1.25) interface points 36 of 356 | touching a hole: 34 | bad with itself 0 | bad pairs: same pair of charts 0/638, different 0/658
+RES    r0 0.0 min cycle mean 0.0556 min gap 0.0556
+RES    r0 0.15 min cycle mean 0.0556 min gap 0.0556
+RES    r0 0.3 min cycle mean 0.0556 min gap 0.0556
+RES    only points not bad with themselves: 36 cells {'[0, 1]': 1, '[0, 2]': 21, '[1, 2]': 14} bad pairs among them 0 min cycle mean 0.0556
+RES tau 0.65 a (1.5, 1.5, 1.0) interface points 36 of 475 | touching a hole: 24 | bad with itself 0 | bad pairs: same pair of charts 0/554, different 0/742
+RES    r0 0.0 min cycle mean 0.0654 min gap 0.0654
+RES    r0 0.15 min cycle mean 0.0654 min gap 0.0654
+RES    r0 0.3 min cycle mean 0.0654 min gap 0.0654
+RES    only points not bad with themselves: 36 cells {'[0, 1]': 3, '[0, 2]': 16, '[1, 2]': 17} bad pairs among them 0 min cycle mean 0.0654
+RES tau 0.5 a (1.375, 1.375, 1.0) interface points 36 of 340 | touching a hole: 36 | bad with itself 0 | bad pairs: same pair of charts 0/656, different 0/640
+RES    r0 0.0 min cycle mean 0.0691 min gap 0.0691
+RES    r0 0.15 min cycle mean 0.0691 min gap 0.0691
+RES    r0 0.3 min cycle mean 0.0691 min gap 0.0691
+RES    only points not bad with themselves: 36 cells {'[0, 1]': 0, '[0, 2]': 16, '[1, 2]': 20} bad pairs among them 0 min cycle mean 0.0691
