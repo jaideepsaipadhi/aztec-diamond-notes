@@ -17,3 +17,19 @@ Sides (N,N,2N), one-angle class. Threshold kappa-2 (PROOF.md, Theorem Y) is .60 
 * The numbers in item 2 are from an EXPLORATORY run made afterwards: only sizes where two elimination orders agree to 1e-8, and the face chosen by the least negative deconvolved weight. They are good, but not a blind confirmation.
 ## Warnings
 Double precision fails for these hexagons above N about 30, double-double (banddd.c) above N about 60 (tau=.65) or 45 (tau=.5). Outputs of sparse2.py and of hexdd.py/twogas_joint2.py at larger N are invalid.
+
+# The formula (derived heuristically, tested blind; not proved)
+Centred hexagon with half-widths a=(a_1,a_2,a_3) (sides l_1=a_2+a_3-a_1, ...), beyond the threshold of Theorem Y. E = C/(Z+i tau Z), al = (1/6,1/2,5/6).
+**Curve.** Double cover S of E branched at c_0 and conj(c_0), 0 < Im c_0 < tau/2, on which the inner oval has two lifts O_1,O_2 and the outer oval one. Genus 2.
+**Differential.** omega = h du, odd under the deck map, simple poles over al_k with residues +-a_k alternating along the outer oval, no real periods:
+   h = C sqrt(th1(u-c_0) th1(u-conj c_0)) th4(u-D-e) th4(u-D+e) / prod_k th1(u-al_k),   D = (sum al - Re c_0)/2.
+ So omega vanishes at the branch points. This is needed for u -> x(u) (the solution of omega + sum x_k dlog|E(al_k,.)| = 0) to stay bounded there. Unknowns Re c_0, Im c_0, e, C; equations: three residues and int_{O_1} omega = 0. One solution was found in every case tried (12 random starts).
+**Law.** eta = th1(u-Re c_0)/sqrt(th1(u-c_0) th1(u-conj c_0)) du, V = path from the outer oval up to O_1 and back by conjugation:
+   Q11+Q12 = 2 pi/tau,   Q11-Q12 = 2 pi |int_{O_1} eta / int_V eta|,   H = (1/2 pi i) int_V omega,
+   (h_1,h_2) = (Y_1,Y_2) + (K_1,K_2),  P(K=k) ~ exp(-(1/2)(k+z)^T Q (k+z)),  z = (NH+t, -NH+t),  Y_1,Y_2 independent gas noises.
+ Q = -2 pi i B, B the matrix of the O-periods of the holomorphic differentials normalised on V_1,V_2. The sum rule is the pull-back of du/(i tau).
+**Comparison with the earlier fit** (sides (1,1,2), nothing adjusted), theory/fit: tau=.65: Q11 10.669/10.625, Q12 -1.002/-.990, step of z1-z2 for N->N+2 .3513/.35; tau=.5: 13.838/13.834, -1.272/-1.276, .3082/.308. Gas centres x* 1.154, 1.192; found by trial at 1.13-1.14.
+**Blind test** (blind2.md registered in commit 4a2cb52, blind2.out): full joint law of the two heights against exact determinants, only an integer translation free, max over t=.05,.2,.4,.7 of the total variation distance:
+   sides (16,24,40), tau=.4: .0018;  (12,24,36), tau=.4: .0020;  (32,32,56), tau=.5: .0010. Falling with N in all three. With Q12=0: .022, .090, .158; with H=0: .29, .22, .53. ALL CRITERIA PASSED.
+**What a proof needs.** The approximate inverse on S: kernel with the genus 2 theta function, junctions through a liquid centre, contours through the branch cut. Not started. Uniqueness and existence of c_0 are also not proved.
+**General conjecture suggested by this.** For a polygon with one-angle weights and g gas regions the gas heights are a g-dimensional discrete Gaussian (period matrix of the double cover, mean N times the imaginary periods of omega) plus independent gas noise.

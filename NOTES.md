@@ -2764,3 +2764,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Sides (N,N,2N): two gas regions with a liquid centre. Joint law of the two gas heights: a correlated two-dimensional discrete Gaussian, one matrix Q for all N and t.
 * Sum rule Q11+Q12 = 2 pi/tau: registered at 2%, passed at both tau; .06-.3% in the later, cleaner run. Other registered criteria (fit quality) failed; the clean fit is exploratory.
 * Open: derive Q11-Q12 and the shift from the genus 2 double cover.
+
+## 12.87 Two gas regions: complete formula, blind test passed (unequal/TWOGAS.md)
+* The matrix Q and the shift come from a genus 2 double cover whose branch point is determined by the sides. No free parameter.
+* Registered blind test on three new shapes, two with three different sides: joint law of the two gas heights within .001-.002 in total variation; alternatives .02-.5. All criteria passed. Not proved.
