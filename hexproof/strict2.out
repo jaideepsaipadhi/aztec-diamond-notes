@@ -1,0 +1,10 @@
+RES tau 0.3 z 0.27 outer zeros {2: 4000} | relative minima over 2e5 points: area_A 8.0e-08 area_B 1.1e-07 Jac 2.0e-07
+RES tau 0.3 z 0.637 outer zeros {2: 4000} | relative minima over 2e5 points: area_A 1.3e-07 area_B 3.3e-07 Jac 9.3e-07
+RES tau 0.6 z 0.41 outer zeros {2: 4000} | relative minima over 2e5 points: area_A 1.7e-05 area_B 1.3e-05 Jac 4.8e-05
+RES tau 1.0 z 0.9 outer zeros {2: 4000} | relative minima over 2e5 points: area_A 1.3e-05 area_B 9.2e-06 Jac 2.0e-05
+RES tau 2.0 z 0.33 outer zeros {2: 4000} | relative minima over 2e5 points: area_A 3.3e-05 area_B 3.0e-05 Jac 6.3e-05
+RES neg cells rows [np.int64(0), np.int64(1)] Re u [0.166 0.499 0.832 1.166 1.499 1.832]
+RES neg cells rows [np.int64(0), np.int64(1)] Re u [0.166 0.499 0.832 1.166 1.499 1.832]
+RES neg cells rows [np.int64(0)] Re u [0.166 0.499 0.832 1.166 1.499 1.832]
+RES neg cells rows [np.int64(0)] Re u [0.166 0.499 0.832 1.166 1.499 1.832]
+RES neg cells rows [np.int64(0), np.int64(1)] Re u [0.166 0.499 0.832 1.166 1.499 1.832]

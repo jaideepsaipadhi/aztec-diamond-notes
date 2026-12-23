@@ -2740,3 +2740,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * One false sentence (which side of the pole the path takes), repaired by a residue argument on the torus.
 * Side condition on gas points proved: Z>=0 by the middle lines, H<U by concavity of F on the inner oval (explicit Fourier series, three one-variable inequalities at tau=.86).
 * Theorem V (local statistics, Delta_ij, limiting t-surface) now holds for all 0<tau<=1, with van Horssen-Kuijlaars Theorem 3.3 as the only outside input. Strict space-likeness still numerical.
+
+## 12.82 Theorem W: strict space-likeness (hexproof/PROOF.md)
+* The metric of the limiting hexagon surface is a product of two triangle areas; zero counting on the torus shows that neither vanishes. Valid for all tau>0 and all shifts z.
+* T maps the liquid region one-to-one onto the boundary hexagon minus its centre (degree argument), also for non-convex hexagons. So the surface is a graph.
+* With Theorem V: the whole surface statement for the one-angle hexagon, 0<tau<=1, is proved (input: van Horssen-Kuijlaars Theorem 3.3). Not checked by anybody outside the project.

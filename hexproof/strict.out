@@ -1,0 +1,15 @@
+RES tau 0.3 z 0.27 | gauge 8e-16 | factorisation spread 4e-07 const (-0+0.7326j) | metric/product spread 6e-06 const 1.0735 | signs {(np.float64(1.0), np.float64(1.0))}
+RES    zeros (outer, inner, real up to a phase): {(np.int64(2), np.int64(1), np.True_): 400}
+RES    mesh: cells of negative area 12 of 70800, area/polygon area 0.9908, phi 56.8 deg
+RES tau 0.3 z 0.637 | gauge 6e-16 | factorisation spread 1e-07 const 2.506j | metric/product spread 3e-06 const 12.5597 | signs {(np.float64(1.0), np.float64(1.0))}
+RES    zeros (outer, inner, real up to a phase): {(np.int64(2), np.int64(1), np.True_): 398, (np.int64(0), np.int64(1), np.True_): 2}
+RES    mesh: cells of negative area 12 of 70800, area/polygon area 0.9907, phi -51.8 deg
+RES tau 0.6 z 0.41 | gauge 4e-16 | factorisation spread 2e-07 const 0.8034j | metric/product spread 1e-07 const 1.2909 | signs {(np.float64(1.0), np.float64(1.0))}
+RES    zeros (outer, inner, real up to a phase): {(np.int64(2), np.int64(1), np.True_): 400}
+RES    mesh: cells of negative area 6 of 70800, area/polygon area 0.9962, phi 25.7 deg
+RES tau 1.0 z 0.9 | gauge 3e-15 | factorisation spread 1e-08 const (-0+0.1683j) | metric/product spread 7e-08 const 0.0566 | signs {(np.float64(1.0), np.float64(1.0))}
+RES    zeros (outer, inner, real up to a phase): {(np.int64(2), np.int64(1), np.True_): 398, (np.int64(0), np.int64(1), np.True_): 2}
+RES    mesh: cells of negative area 6 of 70800, area/polygon area 0.9953, phi -14.3 deg
+RES tau 2.0 z 0.33 | gauge 3e-15 | factorisation spread 2e-08 const 0.1661j | metric/product spread 9e-09 const 0.0552 | signs {(np.float64(1.0), np.float64(1.0))}
+RES    zeros (outer, inner, real up to a phase): {(np.int64(2), np.int64(1), np.True_): 400}
+RES    mesh: cells of negative area 12 of 70800, area/polygon area 0.9916, phi 4.3 deg
