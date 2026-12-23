@@ -2983,3 +2983,6 @@ unequal/aztec_macro.md. log Z_{n,d} = A_n-(pi/b)(d+s(t))^2, registered test 5 of
 
 ### 12.131 Theorem JJ: F_2 is exactly quadratic (candidate proof)
 unequal/QUADRATIC.md. Aztec diamond, any genus: F_2(d') = F_2(0)-pi d'.(Im B)^{-1}d' near 0, with the limit shapes conditioned on the gas heights given by omega + holomorphic differential. Explicit range in genus 1. Order N^2 only.
+
+### 12.132 Theorem JJ: hostile read, literature, genus 2
+QUADRATIC.md: error corrected (quasi-frozen regions: middle zero); method credited to Bobenko-Bobenko 2407.19462, related term in Kuchumov 2603.21255. genus2_macro.md: first test failed (box lifted off the gas), second met two of three requirements: off-diagonal entry of Im B .1956 against .1968 at n=132.

@@ -10,3 +10,12 @@ Reason found afterwards (genus2_range.py): the box of side 12 is lifted off the 
 ## Second test, registered before the run (genus2_macro2.py)
 Box 12x12 at these centres, n = 108, 132, l in {(+-4,0),(0,+-4),(+-8,0),(0,+-8),(+-4,+-4),(+-8,+-8)}: |l| <= .67 of the bound. Heights reached: about 1. So this tests the coupling of two gas regions, NOT heights proportional to n.
 Pass at n=132: off-diagonal entry, fitted freely, within 5% of .1968 and closer than at n=108; rms residual with the theoretical matrix < .02 and at least 20 times smaller than with entry 0.
+
+## Result of the second test (genus2_macro2.out): two of three requirements met
+| n | off-diagonal entry, free fit (theory .19684) | rms, theoretical matrix | rms, entry 0 |
+|---|---|---|---|
+| 108 | .19743 (.3%) | .0207 | 1.12 |
+| 132 | .19564 (.6%) | .0108 | 1.06 |
+Met at n=132: within 5%; rms < .02 and 98 times smaller than with entry 0. NOT met: "closer than at n=108" (.6% against .3%). Both deviations are small compared with the rms, which halves; I would not read a trend into two numbers, but the requirement as registered failed.
+Side check, not registered: the fitted shift moves by (.0985, .0960) from n=108 to 132; the velocity of Theorem 1.2 gives (.0926, .0922).
+Conclusion: the coupling of the two gas regions is as predicted for heights of about 1. **For heights proportional to n there is no numerical test in genus 2;** there the claim rests on the proof.
