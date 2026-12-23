@@ -2716,3 +2716,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem T: explicit perfect t-embedding for every regular hexagon with 120-degree symmetric weights; boundary hexagon equilateral with alternating angles, non-convex for some weights. Checked at N=4-6 (areas, boundary) to 1e-15.
 * Theorem U: one-angle class, tau <= 1: gas region -> cusp at the centre; shape and origami value depend on the parity of N. Registered test passed (centre 2e-15 at N=20).
 * Liquid region: Theorem R's formula on the double cover with six marked points; rms*sqrt N about .15; numerical only. Registered block-mean criterion failed (faces at the arctic curve), a later one too (they fall like N^{-1/2}).
+
+## 12.77 Liquid region of the hexagon (Theorem V, hexproof/PROOF.md)
+* The approximate inverse works in the liquid region: local statistics, height changes Delta_ij and the limiting t-surface (one per parity of N), under two level conditions (C4),(C5) checked on grids for tau = .3 ... .85, NOT proved. (C5) fails near mid-sides from tau about .9; coarse grid had missed it.
+* Edge probabilities checked against exact values (rms*sqrt N about .2). Limiting surface: conformal, space-like numerically.
+* van Horssen-Kuijlaars have the rough-phase kernel for all parameters; our part (1) overlaps with theirs. Formulas not yet compared.

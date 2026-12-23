@@ -1,0 +1,4 @@
+tau 0.3 M 1.054 X 1.635 | liquid pts 31 min Z-c -0.0000, min c-H -0.0000 (grid error expected), C5 margins 2.1924 2.1919 | gas/frozen pts 438 min Z-H 0.0000, min window 0.0000
+tau 0.45 M 0.489 X 0.868 | liquid pts 100 min Z-c -0.0000, min c-H -0.0000 (grid error expected), C5 margins 0.9775 0.9777 | gas/frozen pts 369 min Z-H 0.0001, min window 0.0001
+tau 0.6 M 0.238 X 0.501 | liquid pts 185 min Z-c -0.0000, min c-H -0.0000 (grid error expected), C5 margins 0.4519 0.4526 | gas/frozen pts 284 min Z-H 0.0000, min window 0.0000
+tau 0.75 M 0.117 X 0.300 | liquid pts 262 min Z-c -0.0000, min c-H -0.0001 (grid error expected), C5 margins 0.1713 0.1732 | gas/frozen pts 207 min Z-H -0.0000, min window -0.0000

@@ -1,0 +1,6 @@
+RES tau 0.60 liquid points 471 margins 0.4233 0.4359 worst x [-0.48 -0.52  1.  ]
+RES tau 0.80 liquid points 680 margins 0.0710 0.0857 worst x [-0.48 -0.52  1.  ]
+RES tau 0.85 liquid points 735 margins 0.0177 0.0326 worst x [-0.48 -0.52  1.  ]
+RES tau 0.90 liquid points 762 margins -0.0267 -0.0115 worst x [-0.48 -0.52  1.  ]
+RES tau 0.95 liquid points 787 margins -0.0637 -0.0482 worst x [-0.48 -0.52  1.  ]
+RES tau 1.00 liquid points 811 margins -0.0945 -0.0789 worst x [-0.48 -0.52  1.  ]

@@ -1,0 +1,9 @@
+RES signs (-1, -1)
+RES tau 0.9 N 8 edges 144 row sums-1 4e-16 rms error 0.0779 rms*sqrt N 0.220 mean -0.0000 | without the theta term rms 0.1197
+RES tau 0.9 N 12 edges 303 row sums-1 1e-15 rms error 0.0623 rms*sqrt N 0.216 mean 0.0000 | without the theta term rms 0.1018
+RES tau 0.9 N 16 edges 153 row sums-1 3e-14 rms error 0.0501 rms*sqrt N 0.201 mean -0.0000 | without the theta term rms 0.0960
+RES tau 0.9 N 20 edges 219 row sums-1 3e-14 rms error 0.0346 rms*sqrt N 0.155 mean -0.0000 | without the theta term rms 0.0874
+RES tau 0.7 N 8 edges 66 row sums-1 4e-16 rms error 0.0860 rms*sqrt N 0.243 mean 0.0000 | without the theta term rms 0.1782
+RES tau 0.7 N 12 edges 180 row sums-1 2e-15 rms error 0.0745 rms*sqrt N 0.258 mean 0.0000 | without the theta term rms 0.1573
+RES tau 0.7 N 16 edges 84 row sums-1 4e-14 rms error 0.0522 rms*sqrt N 0.209 mean 0.0000 | without the theta term rms 0.1553
+RES tau 0.7 N 20 edges 207 row sums-1 2e-14 rms error 0.0451 rms*sqrt N 0.202 mean 0.0000 | without the theta term rms 0.1439
