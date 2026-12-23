@@ -2885,3 +2885,14 @@ Corrected formula (unequal/pinch2.md), registered at b77214b on 8 new shapes wit
  weight(j) = G(j+1) (2 pi)^{-j/2} (2 e1^2 |F''(th)|)^{-j^2/2} e^{-2F(th)j}, j = number of paths through the neck.
 In one of the 8 cases, (21,29,35), the two-gas law is as good as the new one (.0028 against .0030).
 Limits: only j = 0, 1 are really tested; for j >= 2 the errors at N = 12-20 are .01-.03 and the two-gas law is better. The formula is a conjecture: the tie between the points near th and th+1 is not derived.
+
+### 12.110 The tie explained; threshold law without expansion
+The tie eta = zeta+1 of 12.109 comes from summing the products f_eta(w) g_zeta(w) over the whole cut through the neck: the sum is a delta function there. This turns det(1+E) into a Fredholm determinant on one loop, and its j-th term is a contour integral W_j (unequal/pinch3.md). Derivation is a sketch.
+Registered at 8a22da9 on 6 new shapes, exact determinants: PASSED. Error 1.7e-6 to 1.8e-4, always below .3 e^{-gap}; two-gas law 22 to 6500 times worse, expanded formula 36 to 700 times worse.
+ (14, 18, 28): 5.6e-05 (allowed 3.1e-04); expanded 2.0e-03 (x36), two-gas 1.6e-02 (x286)
+ (17, 21, 35): 1.8e-04 (allowed 6.0e-04); expanded 2.0e-02 (x111), two-gas 5.0e-03 (x28)
+ (21, 29, 41): 5.7e-06 (allowed 2.8e-05); expanded 1.2e-03 (x211), two-gas 1.5e-02 (x2632)
+ (19, 23, 39): 4.0e-05 (allowed 3.3e-04); expanded 1.7e-02 (x425), two-gas 3.7e-03 (x92)
+ (20, 24, 38): 1.7e-06 (allowed 1.9e-05); expanded 1.2e-03 (x706), two-gas 1.1e-02 (x6471)
+ (20, 26, 40): 1.4e-04 (allowed 5.2e-04); expanded 1.2e-02 (x86), two-gas 3.1e-03 (x22)
+Open: the ends of the cut, the other parts of E, two twists at once; large j.

@@ -16,3 +16,12 @@
 ## Test
  tau=.3: (14,18,28) gap 6.88, (20,24,38) gap 9.68; tau=.35: (17,21,35) gap 6.21, (19,23,39) gap 6.82, (21,29,41) gap 9.29; tau=.4: (20,26,40) gap 6.36. In three of them j=2 has weight .23-.85 (before the theta factor). t = .05,.2,.4,.7.
  PASS: (i) total variation (max over t) < .3 e^{-gap} in every case; (ii) at least 5 times smaller than for the expanded formula and than for the two-gas law, in every case.
+
+**Result (pinch4.out): PASS in all 6 cases, (i) and (ii).** Largest error over t:
+ (14, 18, 28): 5.6e-05 (allowed 3.1e-04); expanded 2.0e-03 (x36), two-gas 1.6e-02 (x286)
+ (17, 21, 35): 1.8e-04 (allowed 6.0e-04); expanded 2.0e-02 (x111), two-gas 5.0e-03 (x28)
+ (21, 29, 41): 5.7e-06 (allowed 2.8e-05); expanded 1.2e-03 (x211), two-gas 1.5e-02 (x2632)
+ (19, 23, 39): 4.0e-05 (allowed 3.3e-04); expanded 1.7e-02 (x425), two-gas 3.7e-03 (x92)
+ (20, 24, 38): 1.7e-06 (allowed 1.9e-05); expanded 1.2e-03 (x706), two-gas 1.1e-02 (x6471)
+ (20, 26, 40): 1.4e-04 (allowed 5.2e-04); expanded 1.2e-02 (x86), two-gas 3.1e-03 (x22)
+**Status:** conjecture with a derivation sketch. The two points under "To be proved" are open. It covers one gas region, the threshold and small j beyond it in one formula; large j (deep in the two-gas region) is not tested.
