@@ -16,3 +16,4 @@ Pass, each series: determinants positive; error of the mean < 1e-4 at n=71 and <
 * b=.5: the remainder is not yet regular; at d*/n=.03, n=71 it is -.12 (t=.07). Either finite size effects (they decay slowly at this b) or the end of the range where the law is exact. Not decided. So for b=.5 the claim is tested only up to d/n=.02.
 * Largest height tested: d = 2.1 (n=71).
 **Status.** For d fixed: discrete Gaussian of Berggren-Nicoletti (proved by them, centred moments), offset c derived above. For d proportional to n: numerical, no proof.
+**Later:** the irregular remainder at b=.5 is explained (the averaging box left the gas region above d/n=.0225), see QUADRATIC.md; with a smaller box the law holds up to d/n=.04. The quadratic form of F_2 is proved there (candidate).

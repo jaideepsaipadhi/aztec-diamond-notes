@@ -27,6 +27,9 @@ unequal/aztec_macro.md. Genus 1 weights, B = i b, parameter t; the two-periodic 
 * For the two-periodic weights s = 0: F_1 = 0 and F_2(d') = -(pi/b) d'^2 exactly; the constant e_0 sits only in the lattice Z + r/4 of the possible heights.
 * Numerical, registered test 5 of 5 series (one marginal), d/n up to .03 (.02 for b=.5). No proof for d proportional to n.
 * The offset of the average gas height is (b/2 pi) times the average of (log theta)' over the classes of faces: derived in the same file, also for the hexagon.
+## Why F_2 is quadratic (unequal/QUADRATIC.md, Theorem JJ, candidate proof)
+For the Aztec diamond with any doubly periodic weights, genus g: F_2(d') = F_2(0) - pi d'^T (Im B)^{-1} d' exactly, for d' in a neighbourhood of 0. Changing the heights of the gas regions adds a holomorphic differential to the action; the curve does not change, and heights and forces are both periods, so both are linear.
+ Only the leading order; the statement on F_1 for macroscopic d' is numerical.
 ## Not done
 * The constant e_0 for hexagons with several angles per family. Scale and step laws are known there numerically (NOTES 12.44), the constant is not.
 * Polygons whose corners are macroscopic: no conjecture with a checked constant.

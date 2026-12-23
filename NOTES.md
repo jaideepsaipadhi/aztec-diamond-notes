@@ -2980,3 +2980,6 @@ unequal/macro.md. The test of 12.127 was circular for even sides. New test witho
 
 ### 12.130 Equation (100) for the Aztec diamond with d proportional to n; derivation of the offset
 unequal/aztec_macro.md. log Z_{n,d} = A_n-(pi/b)(d+s(t))^2, registered test 5 of 5 (one marginal). For the two-periodic weights F_1=0 and F_2 exactly quadratic. Offset of the gas height = (b/2 pi) average of (log theta)', derived from the degenerate Fay identity.
+
+### 12.131 Theorem JJ: F_2 is exactly quadratic (candidate proof)
+unequal/QUADRATIC.md. Aztec diamond, any genus: F_2(d') = F_2(0)-pi d'.(Im B)^{-1}d' near 0, with the limit shapes conditioned on the gas heights given by omega + holomorphic differential. Explicit range in genus 1. Order N^2 only.
