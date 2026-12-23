@@ -78,13 +78,19 @@ Two scales: eps' small, and M large with eps'' = eps'/M.
 ## 5. Local statistics
 **Corollary.** For x fixed off the arctic curves and the dimers at bounded distance from N x, as N -> infinity:
  (1) x liquid, x = 0 included: convergence to the translation invariant (up to the quasi-periodicity of the weights) liquid measure with parameter c(x);  (2) x frozen: frozen;
- (3) x in one of the two gas regions: convergence to the gas measure, provided
-   (J0) the interfaces of Lemma 4 can be chosen outside the closed gas regions.
+ (3) x in the gas region G_j: convergence to the gas measure, provided
+   (J1) every cell {lambda > c+} that starts at the centre contains a path from the centre to the boundary of the hexagon, as in Lemma 4, whose points x' in G_j satisfy  t_x(x') := c-(x) - lambda(x') - d(x,x') < 0,  d(x,x') = max over the inner oval of (F_x-F_x') on O_j.
+   The path may depend on x. (J1) holds in particular if the path avoids G_j, or if lambda(x') > max_{O_j} F_x' at its points in G_j.
  The parameter N H, t of the weights enters through the lattice position only.
 *Proof.* K^{-1}-Phat = -Phat E (1+E)^{-1}. |Phat(b,w')| <= poly e^{N(c-(w')-c+(b))}, plus a term e^{N nu} if b, w' are in the same gas region (Lemma 10(b)), and near the diagonal the local kernel. For w' on an interface and without the extra term: Phat(b,w')E(w',w) <= poly e^{N(c-(w')-c+(b)+c-(w)-lambda(w')+delta)} <= e^{N(c+(w)-c+(b))} e^{-gN/2}.
-  For w' in the disc or rings: bounded in the weight by O(N^{-1/3}), or exponentially small if w is far from the disc. For |b-w| bounded this is o(1) in the gauge e^{N(c+(w)-c+(b))}. The extra term is absent for x liquid or frozen, and under (J0) also for gas points. Phat converges to the local kernel: integral of f from conj c(x) to c(x) (liquid), over the closed vertical loop (gas), round poles (frozen). Convergence of K^{-1} gives convergence of the edge probabilities. QED
-**On (J0).** Checked numerically (avoid.out): in 11 of 11 shapes beyond the threshold (tau = .3 to 1) every cell {lambda > c} at the centre reaches the outer oval inside the liquid region. Not proved in general.
- I first tried to do without it, through the inequality c-(x) - c+(x') <= max over the inner oval of (F_x-F_x') for two points of a gas region. That inequality is FALSE (gaslip.out: violated by up to .055 at tau=.3). The first version of the corollary (KERNEL2.md) overlooked the extra term.
+  For w' in the disc or rings: bounded in the weight by O(N^{-1/3}), or exponentially small if w is far from the disc. For |b-w| bounded this is o(1) in the gauge e^{N(c+(w)-c+(b))}. The extra term is absent for x liquid or frozen. For x in G_j use the approximate inverse built with the path of (J1): the extra term gives poly e^{N(-d(x,x')+c-(x)-lambda(x')+delta)} = poly e^{N(t_x(x')+delta)}, exponentially small by compactness. (Under lambda(x') > max F_x': c-(x) <= max F_x <= max F_x'+d(x,x').) Phat converges to the local kernel: integral of f from conj c(x) to c(x) (liquid), over the closed vertical loop (gas), round poles (frozen). Convergence of K^{-1} gives convergence of the edge probabilities. QED
+**On (J1).** Not proved. What is known:
+ - The stronger condition (J0), "the path avoids the closed gas regions", is FALSE in general. A test with 11 shapes (avoid.out) had found no exception, but a scan over all branch points (j0scan.out) gives failures at 65, 39, 12, 0 of 360 points for tau = .3, .5, 1, 1.8: shapes near the threshold, where a gas region lies across a cell.
+ - In 23 such shapes (cross.out; tau=.3, .5, 1; 80 gas points x each) a path as in (J1) exists for every x. The simpler sufficient condition lambda > max F fails in about half of them. Control: with crossing allowed anywhere in {lambda > c+} the path always exists.
+   A first version of this test was void: its raster did not contain the outer boundary, so even the control failed.
+ - The points to be avoided, {x' : t_x(x') >= 0}, form a CONVEX set, because lambda is linear and d(x,.) is convex. So (J1) says that a convex subset of the cell does not separate it. A proof would have to show that this set does not reach both sides of the cell.
+ - Without any condition one would need c-(x)-c+(x') <= d(x,x') for two points of a gas region. This is FALSE (gaslip.out: violated by up to .055 at tau=.3). The first version of the corollary (KERNEL2.md) overlooked the extra term.
+ So (3) is a theorem for every shape for which (J1) is checked, and (1), (2) are unconditional.
 
 ## 6. What this does not contain
  - The law of the two heights h_1, h_2 of the gas regions (two-dimensional discrete Gaussian). It needs the inverse of the twisted matrix; see the end of KERNEL2.md. Conjecture, supported by a registered blind test (blind2.out).
