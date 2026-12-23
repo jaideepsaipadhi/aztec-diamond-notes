@@ -2750,3 +2750,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * No error found in H-M, T, U. The input from van Horssen-Kuijlaars (Theorem 3.3) is replaced by two short lemmas with proofs; the frozen region's description (previously quoted) is proved as well.
 * Theorem V': the exponent is -(2M-delta) for every delta>0, not exactly -2M with a polynomial factor.
 * File now has a reading guide; superseded passages are marked.
+
+## 12.84 Hexagons with unequal sides (unequal/)
+* Prediction registered, then tested by exact determinants: the central height is the same gas constant times a discrete Gaussian with z = -t + (1/2) sum(p_k A_k - q_k B_k). Correct to 1e-6...1e-13 for sides changed by 1 or 2. One secondary clause failed (error not smaller at N=11 in two cases).
+* Theorem X: proved for hexagons close enough to regular (delta(tau) not explicit). The proof of Theorem H carries over because the gap is open.
+* Range: my criterion (six critical points) was wrong as stated; a positive gap on the inner oval is what matters, boundary open.

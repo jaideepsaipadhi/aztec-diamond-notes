@@ -1,0 +1,12 @@
+RES tau 0.45 d/N 0.000 sign changes 6, critical points 6, gap 0.9784 | N=6 8.8e-06 N=9 1.7e-05 N=12 3.8e-08 N=15 2.2e-16
+RES tau 0.45 d/N 0.167 sign changes 6, critical points 6, gap 0.4773 | N=6 1.1e-04 N=12 1.5e-05
+RES tau 0.45 d/N 0.333 sign changes 6, critical points 6, gap 0.2210 | N=6 5.0e-03 N=9 2.6e-05 N=12 3.7e-04 N=15 3.4e-04
+RES tau 0.45 d/N 0.500 sign changes 2, critical points 6, gap -0.1187 | N=6 1.4e-01 N=12 8.0e-04
+RES tau 0.45 d/N 0.667 sign changes 2, critical points 6, gap -0.5113 | N=6 1.7e-01 N=9 4.1e-01 N=12 3.5e-02 N=15 9.2e-02
+RES tau 0.45 d/N 1.000 sign changes 2, critical points 6, gap -1.2164 | N=6 6.5e-02 N=9 6.1e-01 N=12 4.4e-01 N=15 3.1e-01
+RES tau 0.7 d/N 0.000 sign changes 6, critical points 6, gap 0.2960 | N=6 3.9e-03 N=9 1.1e-02 N=12 1.8e-03 N=15 2.2e-16
+RES tau 0.7 d/N 0.167 sign changes 6, critical points 6, gap 0.0518 | N=6 1.4e-02 N=12 7.9e-03
+RES tau 0.7 d/N 0.333 sign changes 2, critical points 6, gap -0.1607 | N=6 2.0e-02 N=9 7.3e-03 N=12 1.3e-01 N=15 1.1e-02
+RES tau 0.7 d/N 0.500 sign changes 2, critical points 6, gap -0.3037 | N=6 4.8e-01 N=12 7.3e-02
+RES tau 0.7 d/N 0.667 sign changes 2, critical points 6, gap -0.5906 | N=6 6.2e-01 N=9 4.2e-01 N=12 2.0e-01 N=15 2.2e-01
+RES tau 0.7 d/N 1.000 sign changes 2, critical points 2, gap 1.7265 | N=6 2.6e-01 N=9 6.7e-01 N=12 4.5e-01 N=15 3.9e-01
