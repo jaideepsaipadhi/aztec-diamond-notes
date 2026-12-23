@@ -2941,3 +2941,7 @@ Not proved: CC, DD for all sides. Reduced to one construction: an approximate in
 ### 12.120 Theorem GG: the threshold for all shapes (candidate proof)
 unequal/THRESHOLD_PROOF.md. The critical waves are exact solutions on the whole lattice; they are dropped on one curve Gamma near the end of the critical segment [T,-T]. The error is E_s+UV with VU = M_L (pairing identity on a shifted line, checked to 1e-12), and 1+M_L is invertible by Lemma 18. Gives the inverse matrix and the joint law for any three sides and for any two gas points on the two sides of the segment, F(th) >= -C log N.
 Weak points listed in section 5, first of all the elements near the ends T, -T.
+
+### 12.121 The ends of the critical segment
+unequal/ENDS.md. Normal form of the critical values at T, -T with explicit margins (Lemma 19). Two cases: tangency (generic) and cusp (two equal sides, by symmetry). CORRECTION: THRESHOLD_PROOF.md had claimed tangency for all shapes. The construction works in both cases; margin w0^3/(6q^2) resp. w0^2/(2|k|) on the dropping line.
+Checked numerically on 5 marginal shapes.

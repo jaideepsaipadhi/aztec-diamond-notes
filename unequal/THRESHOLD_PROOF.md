@@ -2,7 +2,7 @@
 Candidate proof, read only inside the project. It rests on ONEGAS_PROOF.md (Theorem FF, A1, A2, part B), THRESHOLD_ALL.md (Lemmas 17, 18), THRESHOLD.md (Lemmas 4, 5) and STEP4.md (Lemmas 10, 11). For two equal sides it gives a second proof of Theorems CC, DD in the window, and removes the restriction to gas points near the neck.
 
 **Setting.** a^{(N)} -> a, a marginal ((S0): the lowest of the three maxima of F on O is 0, at th, nondegenerate; the other two positive). F(th) >= -C log N for the actual half-widths. Any three sides, any tau > 0. G = gas region of the marginal shape. By Lemma 17 the weight inequality is strict except on the segment [T,-T], F'(th) = 0 = T.l'(th).
- The segment touches the boundary of G at T and -T and divides G into two parts G_1, G_2. (T, -T are points of tangency: the line {x.l'(th) = 0} is the tangent of the boundary there.)
+ The segment touches the boundary of G at T and -T and divides G into two parts G_1, G_2. (In general the segment is tangent to the boundary at T and -T; for two equal sides these points are cusps. The first version said "tangency" in all cases; see ENDS.md.)
 **Theorem GG.** (a) K^{-1} = [P0 - P0 U(1+M)^{-1}V] + O(e^{-kappa N}) in the weight phi, with P0, U, V below. The bracket is the one-gas formula with S replaced by the dressed kernel S*.
  (b) Let f_1, f_2 be faces near N x_1, N x_2 with fixed x_i in G_i. Up to integers and orientation (h(f_1),h(f_2)) = (K_1+Y_1,K_2+Y_2) with Y_1, Y_2 independent local gas fields, independent of (K_1,K_2), and P(K_1=m,K_2=m+j) ~ W_j exp(-(2 pi/tau)(m+j/2+z)^2), up to an exponentially small error. z = -t+(1/2)sum(p_k-q_k)N a_k, W_j on the loop gamma of Lemma 18.
 
@@ -16,6 +16,7 @@ Candidate proof, read only inside the project. It rests on ONEGAS_PROOF.md (Theo
  1. *Columns y in the liquid region, near the arctic curve, frozen, or in the collar of width w_1 > 2 w_0 of the boundary of G:* good elements as in BB 4. Inside G they are set to 0 outside the tube; in the tube, before Gamma, the critical wave is kept; at Gamma it is dropped.
  2. *Columns y in G, before Gamma, outside the collar:* P0 = J_V. The cutoff is lateral (outside the tube, where the loss is >= kappa(rho)) and backwards (there the loss is linear in the distance, because d(-e) + l(th).e > 0). Forwards in the tube J_V is kept up to Gamma and dropped there. If y is not in the tube, the cutoff circle of BB 5 is used until it meets the tube.
  3. *Columns after Gamma* lie in the collar if they are in the tube: type 1.
+ The elements near T and -T, the position of Gamma there and all margins are written out in ENDS.md.
  For the twisted matrix K_L (cut from f_1 to a side, not meeting the segment) the elements are multiplied by the transport factors, as in BB 3; columns near f_1 as in BB 5.
  **Errors.** K P0 = 1+E. All jumps outside the tube have a margin: e^{-kappa N}. In the tube the elements and J_V are exact solutions; the only jump is at Gamma, where a combination of waves W_u is dropped. So
    E = E_s+U V,  ||E_s|| <= N^{C}e^{-kappa N},  U(w',u) = (K 1_{before} W_u)(w') for w' on Gamma,
@@ -36,7 +37,7 @@ Candidate proof, read only inside the project. It rests on ONEGAS_PROOF.md (Theo
   Joint law: Lemmas 10, 11 for a lattice path from f_1 to f_2 that crosses the segment once. On it K_L^{-1} = g + (critical double integral with S*_L) + O(e^{-kappa N}), because the weight is strict away from the segment. det = (gas factor) * D_L(e^mu)/D_L(1). The end terms are small because f_1, f_2 are at fixed distances from the segment, on both sides. QED
 
 ## 5. Points a referee should look at first
- 1. Section 2, near the two ends T, -T: here the curve {lowest maximum on O = c(x)} of the liquid region touches the boundary of G. The good elements there are those of BB 4 with a forced choice; I have described and not displayed them.
+ 1. ENDS.md: the elements near the two ends T, -T (tangency or cusp), where the curve {lowest maximum on O = c(x)} of the liquid region reaches the boundary of G.
  2. Section 2, item 2: J_V for columns in the tube is cut laterally; the margin kappa(rho) comes from a compactness argument.
  3. a^{(N)} differs from a by O(log N/N), which changes exponents by O(log N). For larger deviations (F(th) = -eps N) only the case of two equal sides is covered (POSITIVE.md, STEP4.md), near the neck.
  4. Everything in ONEGAS_PROOF.md, C.
