@@ -1,0 +1,9 @@
+RES tau 0.4 (12, 12, 20) j = 2H - middle side = 0.516 | q/2 = 10.320, log(2 e1^2|F''|/j) = 10.249
+RES tau 0.4 (12, 12, 24) j = 2H - middle side = 1.590 | q/2 = 9.323, log(2 e1^2|F''|/j) = 9.117
+RES tau 0.5 (20, 20, 34) j = 2H - middle side = 1.492 | q/2 = 8.160, log(2 e1^2|F''|/j) = 8.016
+RES tau 0.4 (24, 24, 56) j = 2H - middle side = 5.478 | q/2 = 8.903, log(2 e1^2|F''|/j) = 8.566
+RES tau 0.5 (40, 40, 80) j = 2H - middle side = 6.164 | q/2 = 7.555, log(2 e1^2|F''|/j) = 7.269
+RES tau 0.35 (17, 23, 33) j = 2H - middle side = 0.466 | q/2 = 12.029, log(2 e1^2|F''|/j) = 11.991
+RES tau 0.45 (12, 18, 24) j = 2H - middle side = 0.518 | q/2 = 9.560, log(2 e1^2|F''|/j) = 9.492
+RES tau 0.55 (21, 29, 37) j = 2H - middle side = 0.696 | q/2 = 8.382, log(2 e1^2|F''|/j) = 8.310
+RES tau 0.35 (12, 16, 22) j = 2H - middle side = 0.068 | q/2 = 13.576, log(2 e1^2|F''|/j) = 13.568

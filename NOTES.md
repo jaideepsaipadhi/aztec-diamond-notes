@@ -2878,3 +2878,10 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * 37 liquid entries at N=18, 24 with N|lambda-c| > 2.5, three twists: median relative error .006; 46 large twist effects (-4.2 ... +3.1) reproduced with median error .007, correlation .9996. This replaces the inconclusive comparison of 12.107.
 * The programs lost the saddle in many first attempts (wrong sheet near c_0, points that are not liquid); those pairs are counted as skipped in the file.
 * Not to be done here: polygons with macroscopic notches.
+
+### 12.109 Threshold where one gas region splits into two
+First registered formula (unequal/pinch.md): FAILED in all 12 cases (two independent Selberg integrals; wrong power).
+Corrected formula (unequal/pinch2.md), registered at b77214b on 8 new shapes with three different sides, tau = .35, .45, .55: PASSED. Largest error .0008-.0032; two-gas law .0028-.0322; one-gas law .05-.46. No free constant.
+ weight(j) = G(j+1) (2 pi)^{-j/2} (2 e1^2 |F''(th)|)^{-j^2/2} e^{-2F(th)j}, j = number of paths through the neck.
+In one of the 8 cases, (21,29,35), the two-gas law is as good as the new one (.0028 against .0030).
+Limits: only j = 0, 1 are really tested; for j >= 2 the errors at N = 12-20 are .01-.03 and the two-gas law is better. The formula is a conjecture: the tie between the points near th and th+1 is not derived.
