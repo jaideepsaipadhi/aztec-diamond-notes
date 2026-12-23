@@ -1,0 +1,20 @@
+tau 0.4 z 0.37 L 0.7 non-Hermitian part 0e+00 | eigenvalues [6.39047e-02 1.16000e-06 1.00000e-08 0.00000e+00] | formula off by 1.6e-12 (sign of L +1, of z +1)
+    max |Eh(iv)/Eh(iv-1)|^2 = 0.001553
+tau 0.3 z 0.11 L 0.0 non-Hermitian part 0e+00 | eigenvalues [2.8354e-04 2.8300e-06 0.0000e+00 0.0000e+00] | formula off by 1.5e-14 (sign of L -1, of z -1)
+    max |Eh(iv)/Eh(iv-1)|^2 = 0.000113
+tau 0.6 z 0.8 L -1.3 non-Hermitian part 0e+00 | eigenvalues [4.319194e-02 2.404570e-03 1.220000e-06 7.000000e-08] | formula off by 3.4e-13 (sign of L +1, of z +1)
+    max |Eh(iv)/Eh(iv-1)|^2 = 0.021283
+tau 0.4 a (12, 12, 9) L 0.7 | max |arg G| where |G|>1e-3 max: 4.0e-13 | eigenvalues [ 2.013e-01+5.523e-16j  1.664e-05+1.211e-18j  2.050e-09+1.517e-18j
+  3.831e-13+7.164e-20j  7.305e-17+7.120e-20j -1.369e-17+1.555e-18j] | D 1.20137+5.6e-16i
+tau 0.4 a (10, 10, 7) L 0.0 | max |arg G| where |G|>1e-3 max: 1.0e-14 | eigenvalues [5.613e+00-6.957e-15j 2.842e-04+1.829e-17j 8.404e-08+3.822e-17j
+ 9.068e-12+6.992e-18j 4.032e-15-2.065e-18j 4.085e-16-5.534e-18j] | D 6.61527-7.8e-15i
+tau 0.3 a (20, 20, 14) L -0.5 | max |arg G| where |G|>1e-3 max: 2.5e-14 | eigenvalues [ 1.217e+02-1.857e-13j  1.708e-03-1.779e-16j  2.996e-09+5.993e-17j
+  1.037e-13+1.352e-16j -7.472e-15-4.919e-15j  8.483e-15-1.081e-15j] | D 122.957-1.8e-13i
+tau 0.3 a (22, 22, 15) L 0.0 | max |arg G| where |G|>1e-3 max: 2.8e-14 | eigenvalues [3.543e+04-5.848e-11j 5.305e-02-7.622e-14j 7.747e-07-2.044e-13j
+ 2.721e-12-6.353e-14j 2.499e-12+1.008e-12j 2.398e-12+3.757e-13j] | D 37312-1.1e-09i
+tau 0.4 a (12, 10, 8) L 0.7 | max |arg G| where |G|>1e-3 max: 1.6e+00 | eigenvalues [ 4.921e-01-4.717e-15j  4.128e-05-1.064e-19j  6.680e-09-1.891e-18j
+  1.205e-12+4.411e-19j  2.953e-16-4.497e-18j -3.970e-17-9.344e-19j] | D 1.49219-4.8e-15i
+tau 0.4 a (18, 16, 12) L 0.0 | max |arg G| where |G|>1e-3 max: 7.9e-01 | eigenvalues [ 1.068e+02+3.663e-13j  1.240e-02+2.522e-16j  7.250e-07+3.003e-16j
+  1.996e-10+2.671e-16j  2.015e-14+2.082e-16j -1.053e-14-4.854e-16j] | D 109.118+3.7e-13i
+tau 0.3 a (14, 12, 9) L 0.0 | max |arg G| where |G|>1e-3 max: 1.1e+00 | eigenvalues [ 7.496e+00-2.193e-15j  1.835e-05+2.777e-17j  4.132e-10-6.856e-18j
+  2.217e-15-2.483e-18j -5.392e-16-1.574e-16j  3.852e-16-3.667e-16j] | D 8.49626-3.1e-15i

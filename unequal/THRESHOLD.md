@@ -1,5 +1,6 @@
 # Law of the two gas heights at the threshold
 Candidate proof; steps 1-3 are written out, step 4 and the constants are a sketch. Read only inside the project. Notation: DRESSED.md, pinch3.md, ../hexproof/PROOF.md.
+**Range corrected in POSITIVE.md:** condition (D) is proved there for two equal sides (D >= 1), also with Phi_3 >= -eps N. For three different sides the hypothesis below does NOT reach the threshold unless they are nearly equal in pairs; see POSITIVE.md.
 
 **Theorem DD.** Let 0 < tau <= .95, Phi_1, Phi_2 >= delta N, Phi_3 >= -C log N, and let f_1, f_2 be faces near +-(d N, -d N, 0), d > 0 small and fixed. Let h_i be the height at f_i. Up to integers and orientation
    (h_1,h_2) = (K_1+Y_1, K_2+Y_2) + o(1) in law, with Y_1, Y_2 independent local gas fields, independent of (K_1,K_2), and

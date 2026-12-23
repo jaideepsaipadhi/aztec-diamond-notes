@@ -1,5 +1,6 @@
 # The inverse Kasteleyn matrix at the threshold (one gas region about to split)
 Candidate proof, read only inside the project. Notation: PROOF.md, ../hexproof/PROOF.md (Theorem H), pinch3.md. l = 0 throughout (no twist).
+**Range corrected in POSITIVE.md:** condition (D) is proved there for two equal sides (D >= 1), also with Phi_3 >= -eps N. For three different sides the hypothesis below does NOT reach the threshold unless they are nearly equal in pairs; see POSITIVE.md.
  Phi_m = value of a_m D(0) - (a_j+a_k)|D(2/3)| (times N, i.e. for the half-widths themselves) on the inner oval, as in Theorem Y. Phi_m is the level of the loop through q_m; the one-gas cone is {Phi_1,Phi_2,Phi_3 > 0}.
  The threshold for the neck considered here is Phi_3 = 0; Phi_3 = F(th) if th = q_3 (two equal sides) and F(th) >= Phi_3 always (th = the maximum near q_3).
  I_b(zeta) = beta_b(zeta) S(zeta,eta)/R(zeta), V(x) = (1/2 pi i) int I_b over the vertical loop Re zeta = x, upwards. gamma = a loop in the cell between p_2 = 1/2 and p_1 = 7/6 (it contains q_3 = 5/6). G(u) = R(u+1)/R(u).

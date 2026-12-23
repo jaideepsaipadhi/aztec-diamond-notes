@@ -2898,7 +2898,7 @@ Registered at 8a22da9 on 6 new shapes, exact determinants: PASSED. Error 1.7e-6 
 Open: the ends of the cut, the other parts of E, two twists at once; large j.
 
 ### 12.111 Inverse matrix at the threshold: Theorem CC (candidate)
-unequal/DRESSED.md. The kernel S is dressed on one loop through the neck; the jump of the new kernel removes the critical loop from the error on both rays (Lemma 2). Level conditions follow from Theorem Y (closed cone), so three different sides are included.
+unequal/DRESSED.md. The kernel S is dressed on one loop through the neck; the jump of the new kernel removes the critical loop from the error on both rays (Lemma 2). Level conditions follow from Theorem Y (closed cone). [Corrected in 12.113: this reaches the threshold only for two equal sides.]
 Exact inverses: error 1e-5 ... 2e-12 (rounding), falling with the size; without dressing .85-.95 for tau=.4. Not registered in advance.
 Open: condition (D) with written constants; the law of the two heights (twist) - only the inverse is done.
 
@@ -2906,3 +2906,8 @@ Open: condition (D) with written constants; the law of the two heights (twist) -
 unequal/THRESHOLD.md. Twist at a gas centre instead of the neck: the jump factor must be 1 on one side and e^L on the other (Lemma 3). Trace: d_L log(Th_L D_L) (Lemmas 4, 5; exact identities, checked to 8 digits). Joint law by a determinant on the cut through the neck (sketch).
 Numerics for Lemma 3: clear on (18,18,13) at the gas centres (1e-4 and 6e-6 against >= 4e-2), but the scan over 7 shapes does not separate the factors everywhere; see the file.
 Open: norms and tail estimates in step 4; condition (D) with constants.
+
+### 12.113 Positivity (Theorem EE); a correction
+unequal/POSITIVE.md. The convolution S_L(u,u'+1) on the loop has the eigenvalues 1/(e^k+e^{L-k}) (contour argument, checked to 1e-12). For two equal sides the weight G is >= 0 on the loop, so D_L = prod(1+lam_n) >= 1 and the number of paths through the neck is a sum of independent Bernoulli variables. Condition (D) is proved there, and the range extends to Phi_3 >= -eps N, linearly into the two-gas region.
+CORRECTION: 12.111 claimed three different sides at the threshold. Wrong: the hypothesis on Phi_3 does not reach F(th) = 0 for unequal sides. Repaired only for |a_1-a_2| <= eps N (Lemma 8).
+Open: general sides; step 4 of THRESHOLD.md; are the eigenvalues always positive?
