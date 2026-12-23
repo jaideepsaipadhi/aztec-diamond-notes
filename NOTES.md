@@ -2779,4 +2779,4 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 
 ## 12.90 Two gas regions, steps 1 and 2 (unequal/KERNEL2.md)
 * Step 1 proved: the integrand on the genus 2 cover is single-valued exactly for z=-t(1,1)+N(H,-H); KP=1 inside charts.
-* Step 2: the right level condition (C4') found (contact with the holes is allowed; my first version was false). Checked at 180 liquid points; not proved. Given (C4'), the gap on the rays follows by a topological argument.
+* Step 2: the right level condition (C4') found (contact with the holes is allowed; my first version was false). Checked at 180 liquid points; not proved. Given it, and that the two minimal poles are the ones that merge (C4''), the gap on the rays follows by a topological argument.
