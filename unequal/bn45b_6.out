@@ -1,0 +1,2 @@
+RES tau 0.6 t 0.1 a (52, 48, 48) 2F 16.46 | F2'' rel. error -5.5e-07 | F1' error 4.1e-06 | bound 4.1e-01 | EH-l1/2 0.01284808, minus regular 4.8e-09 (bound 1.5e-06) PASS
+RES tau 0.6 t 0.2 a (52, 48, 48) 2F 16.46 | F2'' rel. error -2.7e-07 | F1' error 1.6e-06 | bound 3.3e+00 | EH-l1/2 0.03890661, minus regular 1.5e-08 (bound 1.5e-06) PASS

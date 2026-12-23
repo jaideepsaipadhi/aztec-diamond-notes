@@ -3,6 +3,7 @@
 Numerics accompanying a reading of Berggren–Nicoletti, *Geometry of the doubly
 periodic Aztec dimer model* ([arXiv:2502.07241](https://arxiv.org/abs/2502.07241)).
 
+**[ANSWERS.md](ANSWERS.md): the questions behind this project, one by one, with status.**
 **[NOTES.md](NOTES.md) is the write-up.** [code/README.md](code/README.md) indexes
 the source.
 
