@@ -1,0 +1,6 @@
+tau 0.3 a [1.    1.    0.768] th 0.833 | T + (-T): 2e-13 | pair (th,th+1): -6.1e-13 / -3.9e+00 length 1.08 | best other chord inside: -3.3e-03 (0.85 -> 1.92, length 1.07)
+tau 0.3 a [1.     0.85   0.7068] th 0.812 | T + (-T): 4e-13 | pair (th,th+1): 3.5e-05 / -3.7e+00 length 1.18 | best other chord inside: -9.9e-04 (0.90 -> 1.85, length 1.18)
+tau 0.3 a [1.     0.7    0.6365] th 0.784 | T + (-T): 2e-12 | pair (th,th+1): 7.4e-06 / -3.1e+00 length 1.54 | best other chord inside: -3.6e-04 (0.89 -> 1.77, length 1.54)
+tau 0.6 a [1.     0.95   0.8537] th 0.819 | T + (-T): 2e-12 | pair (th,th+1): 1.0e-05 / -1.3e+00 length 1.04 | best other chord inside: -2.1e-03 (0.90 -> 1.81, length 1.02)
+tau 0.6 a [1.     0.88   0.8184] th 0.797 | T + (-T): 8e-12 | pair (th,th+1): 6.7e-06 / -1.2e+00 length 1.09 | best other chord inside: -3.4e-04 (0.78 -> 1.88, length 1.09)
+tau 0.9 a [1.     0.97   0.9304] th 0.814 | T + (-T): 7e-12 | pair (th,th+1): 2.6e-06 / -4.9e-01 length 0.80 | best other chord inside: -7.6e-04 (0.86 -> 1.90, length 0.79)

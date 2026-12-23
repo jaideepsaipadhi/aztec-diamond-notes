@@ -2933,3 +2933,7 @@ So Theorem FF (one gas region, all shapes with six sign changes) no longer has a
 unequal/ONEGAS_PROOF.md. THEOREM_BB.md adapted section by section to the unbranched double cover: no disc round 0, so the errors are exponentially small; trace by exact telescoping instead of a saddle expansion; Lemma 14 strict for all paths; weight function constructed.
 Test registered at 77441b4: three different sides beyond the cone of Theorem Y, 24 of 24 passed; error = .32-.55 times the probability of one path through the narrowest place.
 This settles (as a candidate) the "if" part of the conjecture in unequal/PROOF.md.
+
+### 12.119 Threshold for all shapes: where the margin is lost
+unequal/THRESHOLD_ALL.md. Lemma 17: exactly at the threshold the inequality of Lemma 14 stays strict except along one segment [T,-T] through the centre, the route of a path through the neck. Lemma 18: the dressing determinant is >= 1-o(1) for all sides (loop of steepest ascent), no nearly-equal-sides assumption.
+Not proved: CC, DD for all sides. Reduced to one construction: an approximate inverse that carries the critical waves in a tube around the segment.

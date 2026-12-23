@@ -1,0 +1,8 @@
+tau 0.4 a (12, 10, 8) F(th) -2.55 | ascent from th = 0.799 ends at q_3 (distance 0.009), Re u in [0.799, 0.830], F increasing along it: True | W_1..3 [6.74e-01 4.09e-05 3.74e-13]
+tau 0.4 a (24, 20, 16) F(th) -5.10 | ascent from th = 0.799 ends at q_3 (distance 0.009), Re u in [0.799, 0.830], F increasing along it: True | W_1..3 [7.87e+01 3.09e-01 1.09e-07]
+tau 0.4 a (30, 21, 20) F(th) 0.38 | ascent from th = 0.768 ends at q_3 (distance 0.009), Re u in [0.768, 0.827], F increasing along it: True | W_1..3 [1.38e-03 9.26e-11 5.42e-22]
+tau 0.3 a (24, 16, 15) F(th) 0.63 | ascent from th = 0.776 ends at q_3 (distance 0.009), Re u in [0.776, 0.827], F increasing along it: True | W_1..3 [2.58e-04 3.11e-13 3.06e-27]
+tau 0.3 a (26, 17, 16) F(th) 0.38 | ascent from th = 0.772 ends at q_3 (distance 0.010), Re u in [0.772, 0.826], F increasing along it: True | W_1..3 [4.21e-04 8.16e-13 1.27e-26]
+tau 0.5 a (30, 23, 22) F(th) 0.40 | ascent from th = 0.773 ends at q_3 (distance 0.009), Re u in [0.773, 0.829], F increasing along it: True | W_1..3 [2.73e-03 1.58e-09 3.48e-19]
+tau 0.3 a (14, 12, 9) F(th) -4.24 | ascent from th = 0.812 ends at q_3 (distance 0.010), Re u in [0.812, 0.830], F increasing along it: True | W_1..3 [4.93e+00 1.38e-04 3.74e-14]
+tau 0.4 a (18, 16, 12) F(th) -5.35 | ascent from th = 0.811 ends at q_3 (distance 0.010), Re u in [0.811, 0.831], F increasing along it: True | W_1..3 [1.46e+02 1.32e+00 1.31e-06]
