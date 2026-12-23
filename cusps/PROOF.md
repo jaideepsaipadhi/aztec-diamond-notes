@@ -1,0 +1,25 @@
+# The cusps of the limiting t-surface determine the discrete-Gaussian shift
+Berggren, Nicoletti and Russkikh, "Perfect t-embeddings of doubly periodic Aztec diamonds" (arXiv 2508.04938v2), Remark 5.23, conjecture that the cusp locations P_1,...,P_g uniquely determine t. Here t in R^g/Z^g is the part of the spectral data which is the shift of the discrete Gaussian (Berggren-Nicoletti, arXiv 2502.07241).
+Setting and notation are theirs: (2 x l)-periodic weights, spectral curve R an M-curve of maximal genus g = l-1, outer oval A_0 containing p_0, p_inf, q_0, q_inf (distinct), inner ovals A_1..A_g, B = i|B|, u the Abel map, omega the normalised holomorphic forms, a > 0.
+
+**Theorem N.** Fix R, its four marked points and a. The map t -> (P_1,...,P_g) is injective on R^g/Z^g; it is moreover an immersion, hence a real-analytic embedding. Since R with its marked points is determined by the conformal structure of the surface, and a by its boundary, the limiting t-surface determines a and t.
+
+**Input from the paper.** Corollary 5.21 and (5.39) (the forms omega_Z, omega_vartheta), Proposition 5.19, and the fact that the path to the oval A_m may be taken to be -B_m.
+
+*Proof.* Put X_pq(t) = grad log th(t+u(p)-u(q)) - grad log th(t), a real vector for p in {p_0,p_inf}, q in {q_0,q_inf}.
+1. (Apices give the X_pq.) By Corollary 5.21, P_m = (terms without t) + integral over -B_m of a constant combination of omega, and int_{B_m} omega = i|B|_m. For Z the coefficient vector is a nonzero constant times a V_1 + i V_2, with
+ V_1 = X_{inf,inf} - X_{0,0}, V_2 = X_{0,inf} - X_{inf,0}; for vartheta it is a nonzero constant times a W_1 - i W_2, W_1 = X_{0,0}+X_{inf,inf}, W_2 = X_{0,inf}+X_{inf,0}. As m runs over 1..g and |B| is invertible, the apices determine both complex vectors; V_i, W_i are real and a > 0, so all four X_pq are determined.
+2. (Fay.) For given p,q put eta_pq = omega_{p-q} + X_pq . omega. It is known once X_pq is. By Fay's identity (Proposition 5.19) it is a nonzero constant times
+ th(u(x)-u(q)+t) th(u(x)-u(p)-t) / (E(x,q) E(x,p)). So its zero divisor is D_q + D'_p, where D_q is the zero divisor of x -> th(u(x)-u(q)+t), D'_p that of x -> th(u(x)-u(p)-t). Neither function vanishes identically (at x=q, resp. x=p, the value is th(+-t) > 0). For real t each divisor has exactly one point on each inner oval (standard for M-curves).
+3. (Two q's have disjoint divisors.) Suppose D_{q_0} and D_{q_inf} have a common point c, on A_i. By Riemann's theorem u(D_{q_0}) - u(q_0) = u(D_{q_inf}) - u(q_inf), so the divisors E = (D_{q_0}-c)+q_inf and E' = (D_{q_inf}-c)+q_0 of degree g are linearly equivalent. E has its points on g different ovals (one on each A_j, j != i, and q_inf on A_0). Such a divisor is nonspecial:
+ r(E) > 0 would give, by Riemann-Roch, a holomorphic differential vanishing on E, and by conjugation a real one; a real differential has an even number of zeros on every oval, so at least 2g zeros, more than 2g-2. Hence E = E', and comparing the points on A_0 gives q_0 = q_inf, a contradiction.
+4. (Recovery.) div(eta_{p_0 q_0}) - div(eta_{p_0 q_inf}) + (poles, known) = D_{q_0} - D_{q_inf}. By step 3 nothing cancels, so D_{q_0} is the positive part. By Riemann's theorem t = u(q_0) + Delta - u(D_{q_0}) modulo Z^g + B Z^g, Delta the Riemann constant; since t is real and B purely imaginary, t is determined modulo Z^g. This proves injectivity.
+5. (Immersion.) Let t move with velocity s and suppose all X_pq are stationary to first order. On each inner oval let x, y, x' be the points of D_{q_0}, D_{q_inf}, D'_{p_0} in a local or global real coordinate; the divisors {x,x'} and {y,x'} are stationary to first order, i.e. dx+dx'=0, x'dx+x dx'=0, and the same with y. If x != x' then dx=dx'=0. If x = x' then y != x' by step 3, so dx'=0 and dx=0. So D_{q_0} is stationary, and s = -d u(D_{q_0}) = 0. A compact torus with an injective immersion is embedded. QED
+
+**Remarks.**
+* Only X_{p_0 q_0} and X_{p_0 q_inf} are used; one of them alone leaves in general 2^g possibilities (exchange x and x' on any set of ovals).
+* Step 4 is an explicit answer to "how to recover t from the geometry": linear algebra, two zero divisors on the ovals, one Abel sum.
+* Genus 1 without divisors: X_{pq} is an elliptic function of t of degree 2, invariant under t -> -t-(u(p)-u(q)); two different values of u(p)-u(q) leave only t.
+* Scope: the family of the paper, where the maximal-surface limit is proved. For other domains the statement needs the analogue of Corollary 5.21.
+**Test** (recover.py): genus 2, a generic Schottky double, so the marked points are not those of an Aztec spectral curve. t recovered from X alone for 20 random t: error <= 2.2e-4 (grid and difference errors). The two overall signs (Fay's sign, orientation) were chosen by agreement; only one of the four combinations works.
+Control: the 4 swapped parameters share X_{p_0 q_0} to 3e-4 and differ in X_{p_0 q_inf}. The apices themselves were not computed numerically; step 1 rests on the paper's Corollary 5.21.

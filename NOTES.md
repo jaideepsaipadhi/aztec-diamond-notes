@@ -2680,3 +2680,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Three omissions, all repaired, no statement changed: (1) rows on the straight cut had no stated weight (exact identities supply it, cutweights.out); (2) dents: bound for the near columns K^{-1} was not stated; (3) Theorem M, step 4: two limits (spacing, number of faces) without control. Now consecutive faces, one limit; avg_check.out.
 * Literature. van Horssen-Kuijlaars 2611.24278, second half now also checked (machine summary): no smooth-phase kernel, no height fluctuations. Berggren-Nicoletti 2502.07241 already have, for Aztec diamonds, GFF + independent discrete Gaussian on the liquid region: our splitting is the hexagon, gas-region, exponentially accurate counterpart; do not present independence as a new phenomenon.
 * 2508.04938 (perfect t-embeddings of doubly periodic Aztec diamonds) conjectures that cusp locations encode the shift of the discrete Gaussian. To compare with our dent shift.
+
+## 12.70 Conjecture of Berggren-Nicoletti-Russkikh on cusps proved (cusps/PROOF.md, Theorem N)
+* CORRECTION to 12.69: "cusp locations" there means light-like cusps of the limiting t-surface in R^{2,2}, not cusps of the arctic curve. The remark about dents and arctic cusps does not apply.
+* Their Remark 5.23 (2508.04938v2): the cusp apices determine t. Proof for all genera of their (2 x l) family: apices -> four vectors grad log th(t+u(p)-u(q)) - grad log th(t) -> zero divisors by Fay -> D_{q0} as positive part of a difference -> t by the Abel map. Embedding of the torus, explicit recovery.
+* Test in genus 2: 20/20, error <= 2.2e-4; control with one vector gives exactly the expected 4 candidates.
+* A web search (22 Dec 2026) found no earlier proof.
