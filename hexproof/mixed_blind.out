@@ -1,0 +1,22 @@
+Part A
+  t 0.1 L1 N=6: R 0.40273 misfit -1.1e-01; N=8: R 0.43432 misfit -3.4e-02; N=10: R 0.44656 misfit -5.9e-03;
+  t 0.1 L2 N=6: R 0.34534 misfit -2.5e-01; N=8: R 0.41037 misfit -8.8e-02; N=10: R 0.35023 misfit -1.7e-02;
+  t 0.1 L3 N=6: R 0.20848 misfit +1.8e-01; N=8: dents coincide; N=10: R 0.20208 misfit +1.1e-05;
+  t 0.1 L4 N=6: R 0.19770 misfit -2.1e-02; N=8: R 0.19657 misfit -2.5e-02; N=10: R 0.19999 misfit -9.4e-03;
+  t 0.1 L5 N=6: R 0.20204 misfit +6.7e-04; N=8: R 0.20190 misfit +1.0e-06; N=10: R 0.20190 misfit +1.4e-07;
+  t 0.3 L1 N=6: R 0.32931 misfit -1.7e-01; N=8: R 0.35492 misfit -1.9e-01; N=10: R 0.39223 misfit -6.1e-02;
+  t 0.3 L2 N=6: R 0.22307 misfit +9.4e-02; N=8: R 0.21762 misfit +4.4e-02; N=10: R 0.20232 misfit +5.3e-06;
+  t 0.3 L3 N=6: R 0.20621 misfit +1.9e-02; N=8: dents coincide; N=10: R 0.20231 misfit +1.0e-06;
+  t 0.3 L4 N=6: R 0.17582 misfit +8.8e-02; N=8: R 0.14892 misfit -3.3e-01; N=10: R 0.17092 misfit -1.7e-01;
+  t 0.3 L5 N=6: R 0.20241 misfit +4.8e-04; N=8: R 0.20231 misfit +3.6e-06; N=10: R 0.20231 misfit +4.7e-07;
+Part B
+  t 0.1 L1 matching [] shift 0.572 | misfit +0.3504 +0.3085 +0.2002 +0.1002 | alternatives (matching, shift, limit difference, misfit): 
+  t 0.1 L2 matching [(0, 0)] shift 0.319 | misfit +0.0001 +0.0002 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [] 0.23 0.000 +0.000;
+  t 0.1 L3 matching [(0, 0)] shift 0.137 | misfit -0.0000 +0.0000 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [(1, 0)] 0.11 0.000 +0.000; [] 0.06 0.000 +0.000;
+  t 0.1 L4 matching [(0, 0)] shift 0.411 | misfit +0.0363 +0.0157 +0.0059 +0.0024 | alternatives (matching, shift, limit difference, misfit): [(1, 0)] 0.38 0.004 +0.006; [] 0.31 0.006 +0.008;
+  t 0.1 L5 matching [(0, 0), (1, 1)] shift 0.000 | misfit +0.0000 +0.0000 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [(0, 0)] -0.05 0.000 +0.000; [(0, 1), (1, 0)] 0.00 0.000 +0.000; [(1, 0)] -0.08 0.000 +0.000; [(0, 1)] -0.08 0.000 +0.000; [(1, 1)] -0.11 0.000 +0.000; [] -0.15 0.001 +0.001;
+  t 0.3 L1 matching [] shift 0.572 | misfit +0.0297 +0.0071 +0.0017 +0.0006 | alternatives (matching, shift, limit difference, misfit): 
+  t 0.3 L2 matching [(0, 0)] shift 0.319 | misfit +0.0000 +0.0000 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [] 0.23 0.000 +0.000;
+  t 0.3 L3 matching [(0, 0)] shift 0.137 | misfit +0.0000 +0.0000 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [(1, 0)] 0.11 0.000 +0.000; [] 0.06 0.000 +0.000;
+  t 0.3 L4 matching [(0, 0)] shift 0.411 | misfit +0.0001 +0.0000 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [(1, 0)] 0.38 0.000 +0.000; [] 0.31 0.000 +0.000;
+  t 0.3 L5 matching [(0, 0), (1, 1)] shift 0.000 | misfit +0.0001 +0.0000 +0.0000 +0.0000 | alternatives (matching, shift, limit difference, misfit): [(0, 0)] -0.05 0.005 +0.005; [(0, 1), (1, 0)] 0.00 0.000 +0.000; [(1, 0)] -0.08 0.015 +0.015; [(0, 1)] -0.08 0.015 +0.015; [(1, 1)] -0.11 0.038 +0.038; [] -0.15 0.124 +0.124;
