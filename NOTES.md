@@ -2977,3 +2977,6 @@ code/gpu_shuffle.py, code/GPU.md: bit-parallel domino shuffling for periodic wei
 
 ### 12.129 Equation (100) for d proportional to N; correction of 12.127
 unequal/macro.md. The test of 12.127 was circular for even sides. New test without reference (window average, 300 bit determinants): log Z_{N,d} = A_N-(2 pi/tau)(d+s(t))^2 also for d proportional to N, d in Z-l_1/2+t-s(t), s(t)=tau sum (-1)^{n+1} sin(6 pi n t)/sinh(3 pi n tau). Three registered tests failed, the fourth passed 6 of 6.
+
+### 12.130 Equation (100) for the Aztec diamond with d proportional to n; derivation of the offset
+unequal/aztec_macro.md. log Z_{n,d} = A_n-(pi/b)(d+s(t))^2, registered test 5 of 5 (one marginal). For the two-periodic weights F_1=0 and F_2 exactly quadratic. Offset of the gas height = (b/2 pi) average of (log theta)', derived from the degenerate Fay identity.

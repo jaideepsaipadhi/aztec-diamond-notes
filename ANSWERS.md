@@ -6,7 +6,7 @@
 | 1 | Compute the discrete component numerically with theta functions / Schottky uniformization, compare with samples | Done, genus 1, 2, 3 |
 | 2 | Use the spatial average for the height | Done; Theorem 1.2 and Remark 4.18 confirmed |
 | 3 | Translation of the weights, via (3.3), (3.4) of arXiv:2306.07482 | Done numerically: the shift moves by the discrete Abel map, error 6e-4 (NOTES 10.1) |
-| 4 | Aztec diamond: relation between the shift and the expansion (100) | Done numerically, genus 2 (NOTES 10, 10.9) |
+| 4 | Aztec diamond: relation between the shift and the expansion (100) | Done numerically, genus 2 (NOTES 10, 10.9); genus 1 also for heights proportional to n (below) |
 | 5 | The same check for hexagons with periodic weights | Done for one angle per family (below) |
 | 6 | "Going backwards" from the free energy to spectral data | Done for the same class: formula below, candidate proof |
 | 7 | General polygons: precise conjecture for the shift, checked numerically | **Partly.** All hexagons of the class, one gas region; two gas regions; boundary dents of bounded size (NOTES 12.43-12.49). **Open: polygons with macroscopic corners** |
@@ -19,8 +19,14 @@ Regular or unequal hexagon, one gas region, Fock weights with one angle per fami
 * F_2(d') = -(2 pi/tau) d'^2 and F_1(d') = -(4 pi/tau) s(t) d'. Numerically this is exact also for d proportional to N (up to d/N = .097 tested), not only to second order: F_2 has no further terms.
 * The constant e_0 which Conjecture 4.16 leaves open is **-t** for the integer label, mod 1; the N-dependent part is the limit shape value l_1/2.
 * Evidence, without fitted constants: unequal/macro.md, fourth registered test, 6 of 6 series; mean heights agree to 1e-10; for odd N a change of the shift by .001 would be seen. Three earlier registered tests failed and are recorded there, with reasons.
-* At fixed k the formula is a rewriting of Theorems H and FF (candidate proofs). For d proportional to N there is a heuristic argument only. The formula for c(t) was found numerically.
+* At fixed k the formula is a rewriting of Theorems H and FF (candidate proofs). For d proportional to N there is a heuristic argument only. The formula for c(t) was found numerically and then derived (unequal/aztec_macro.md).
 * unequal/bn45.md is an older test; for even sides it was circular (corrected there).
+## 4 again: equation (100) for the Aztec diamond, d proportional to n
+unequal/aztec_macro.md. Genus 1 weights, B = i b, parameter t; the two-periodic weights of section 4.6 are t = 0, 1/4, 1/2, 3/4.
+ **log Z_{n,d} = A_n - (pi/b)(d+s(t))^2,**  s(t) = -b sum_m sin(8 pi m t)/sinh(4 pi m b),  d = average facet height minus its limit shape value, d in Z + (0 or 1/2) + t - s(t).
+* For the two-periodic weights s = 0: F_1 = 0 and F_2(d') = -(pi/b) d'^2 exactly; the constant e_0 sits only in the lattice Z + r/4 of the possible heights.
+* Numerical, registered test 5 of 5 series (one marginal), d/n up to .03 (.02 for b=.5). No proof for d proportional to n.
+* The offset of the average gas height is (b/2 pi) times the average of (log theta)' over the classes of faces: derived in the same file, also for the hexagon.
 ## Not done
 * The constant e_0 for hexagons with several angles per family. Scale and step laws are known there numerically (NOTES 12.44), the constant is not.
 * Polygons whose corners are macroscopic: no conjecture with a checked constant.

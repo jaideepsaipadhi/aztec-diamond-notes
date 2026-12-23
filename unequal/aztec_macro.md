@@ -10,3 +10,9 @@ Model: square lattice Fock weights of genus 1 on C/(Z+i b Z), angles 0, 1/4, 1/2
 Found or fixed from pilot runs: eps_n and the orientation (b=.5, .7), the sign of s (b=.4, t=.07: I had first copied the formula of the hexagon, theta_3 instead of theta_4).
 **Test, registered before the run** (aztec_macro2.py, R/n=.2): b=.3: t=.11, .25; b=.4: t=.2; b=.5: t=.07, .3; n = 30, 45, 60 and 71 (classes 2, 1, 0, 3). l = (2 pi/b)d*, d*/n = +-.01, .02, .03.
 Pass, each series: determinants positive; error of the mean < 1e-4 at n=71 and < 1/10 of the change produced by shift +.001 or that by scale x1.01, whichever is larger; odd part of the remainder at d*/n=.02 below .02 at n=71; |even part| at .02 below .1 for all n (a missing N^2 (d/N)^4 term or a wrong scale by 1% would give (pi/b) .01 d*^2, about .2 at b=.3, n=71).
+## Result (aztec_macro2.out): 5 of 5 series pass
+* b=.3: error of the mean at n=71 1e-8 and 1e-9; b=.4: 2e-7; b=.5: 6.5e-5 and 7.3e-5. The series b=.5, t=.3 passes only just (7.3e-5 against a limit of about 7.7e-5).
+* b=.3 and .4: remainder even and quadratic in d*, .020, .038, .028 at d*/n=.02: noise of the average.
+* b=.5: the remainder is not yet regular; at d*/n=.03, n=71 it is -.12 (t=.07). Either finite size effects (they decay slowly at this b) or the end of the range where the law is exact. Not decided. So for b=.5 the claim is tested only up to d/n=.02.
+* Largest height tested: d = 2.1 (n=71).
+**Status.** For d fixed: discrete Gaussian of Berggren-Nicoletti (proved by them, centred moments), offset c derived above. For d proportional to n: numerical, no proof.
