@@ -1,0 +1,7 @@
+RES tau 0.5 sides (1, 1, 2) c0 [(0.8333, 0.1612)] Q11-Q12 15.1101 H 0.57705 gas centre x=[ 1.192 -1.192  0.   ] gap 0.1500 closed 6e-10
+RES tau 0.65 sides (1, 1, 2) c0 [(0.8333, 0.1904)] Q11-Q12 11.6713 H 0.58782 gas centre x=[ 1.154 -1.154 -0.   ] gap 0.0678 closed 3e-15
+RES tau 0.5 sides (1, 1, 1.75) c0 [(0.8333, 0.1811)] Q11-Q12 16.0432 H 0.54369 gas centre x=[ 1.028 -1.028  0.   ] gap 0.1726 closed 7e-12
+RES tau 0.5 sides (1, 1.5, 2.5) c0 [(0.8032, 0.1601)] Q11-Q12 15.0675 H 0.84327 gas centre x=[ 1.648 -1.361 -0.287] gap 0.1785 closed 2e-16
+RES tau 0.4 sides (1, 1.5, 2.5) c0 [(0.8098, 0.1358)] Q11-Q12 18.6193 H 0.83038 gas centre x=[ 1.684 -1.41  -0.274] gap 0.2909 closed 8e-12
+RES tau 0.4 sides (1, 2, 2.5) c0 [(0.7886, 0.1649)] Q11-Q12 20.9114 H 1.02413 gas centre x=[ 1.839 -1.275 -0.563] gap 0.3985 closed 6e-10
+RES tau 0.4 sides (1, 2, 3) c0 [(0.793, 0.1349)] Q11-Q12 18.5675 H 1.09113 gas centre x=[ 2.155 -1.608 -0.547] gap 0.3233 closed 6e-13
