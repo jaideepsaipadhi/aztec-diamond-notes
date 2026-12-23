@@ -1,0 +1,2 @@
+Registered before running beyond_blind.py. Prediction: at liquid points the relative-gauge error |P-K^{-1}| of the approximate inverse is ~ N^{-3/2} e^{-2MN}, M=Y(1/2), for ALL tau with (C1), also where L-c>0.
+Test: tau=.9, 1.15; x=(-5,-5,10)/12 and (-4,-4,8)/12; N=24,36,48. PASS if the rate after removing N^{-3/2}, from N=36 to 48, is within .006 of -2M in all four cases. Off axis x=(-7,-3,10)/12: only err N^{3/2} e^{2MN} bounded (ratio max/min over N below 10).
