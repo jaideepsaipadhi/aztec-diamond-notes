@@ -2967,3 +2967,4 @@ Two-loop law for the two heights: registered at 42cfc6e, 7 of 7 shapes passed (5
 ### 12.126 Literature comparison for the threshold work
 unequal/LITERATURE.md. IMPORTANT: van Horssen-Kuijlaars (arXiv:2611.24278, section 3.5) describe the two transitions from one to two gas regions (hexagons N x BN x BN) and announce work on them. Our generic threshold with two equal sides is their B_crit,1, our tacnode shapes are their B_crit,2. The question is theirs; the laws are not in their paper.
 The tacnode limit functions are known: Liechty-Wang (winding number on a circle, same trichotomy), Buckingham-Liechty (k-tacnode, nearly equal half-widths). Their second function checked in our model.
+Nearly equal half-widths (f_0 != 0): same functions, tested separately (ktacnode2.out), sector 2/sector 1 within 2.7% at N=200. Numerical only.
