@@ -90,6 +90,10 @@ Two scales: eps' small, and M large with eps'' = eps'/M.
    A first version of this test was void: its raster did not contain the outer boundary, so even the control failed.
  - The points to be avoided, {x' : t_x(x') >= 0}, form a CONVEX set, because lambda is linear and d(x,.) is convex. So (J1) says that a convex subset of the cell does not separate it. A proof would have to show that this set does not reach both sides of the cell.
  - Without any condition one would need c-(x)-c+(x') <= d(x,x') for two points of a gas region. This is FALSE (gaslip.out: violated by up to .055 at tau=.3). The first version of the corollary (KERNEL2.md) overlooked the extra term.
+ - *Relaxation.* Inside G_j the path need not stay in the cell. The jump P_{ik}-P_{jk} across the interface R_i|R_j is a solution of K u = 0 on the whole lattice, and its size at x' is governed by the level at which the third pole p_m joins p_i, p_j; this is lambda(x') except where p_m is the pole that joins at c+. Outside the points where p_m joins at c+ the interface may therefore cross {lambda < c+} as well; only t_x(x') < 0 is needed, and b must keep a label that is admissible up to that error.
+   (The number t_x(x) = c-(x)-lambda(x) < 0 says that near x itself both labels are allowed.)
+ - *The avoided set Z_x = {t_x >= 0}, exact values of c_0* (zx.out, twosides.out): it does meet the cells, always near their edge: at most 5% of the largest value of lambda-c+ on the crossing strip, and at most 1% of the oscillation of F_0. In 75 of 23608 cases it meets the one-chart parts of G on two sides of a strip, so the simplest lemma ("Z_x touches one side only") is false.
+ - *Cut test* (cuttest.out): 27 blocked shapes, every raster point x of both gas regions, 89322 points. Z_x touches a crossing strip in 2576 cases and never cuts it in two.
  So (3) is a theorem for every shape for which (J1) is checked, and (1), (2) are unconditional.
 
 ## 6. What this does not contain

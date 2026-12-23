@@ -2838,3 +2838,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Attempted proof of (J0) by counting sign changes of c-lambda along the gas boundary: fails, there can be 4 or 6 (signs_oval.out; counts above 8 at tau=.15, .3 are numerical noise).
 * Weaker condition (J1): crossing is harmless where c-(x) < lambda(x')+d(x,x'). The set to be avoided is convex. A path exists in all 23 blocked shapes tested. Not proved.
 * Statements for liquid and frozen points, and Theorem AA, do not depend on this.
+
+## 12.102 Condition (J1): attempts at a proof, exhaustive test (unequal/THEOREM_AA.md, section 5)
+* The set Z_x to be avoided is convex, but not empty in the cells, and in rare cases (75 of 23608) it reaches both sides of a crossing strip. So neither "Z_x misses the cells" nor "Z_x touches one side" can be the lemma.
+* Relaxation: inside a gas region the interface may leave the cell, because the jump between two charts solves K u=0 everywhere.
+* Exhaustive test on 27 blocked shapes: 89322 gas points, 2576 contacts with a strip, no cut. (J1) stays unproved.
+* Tried without result: counting argument along the segment from x' to x (the levels c- and c+ cross zero in a way that the count allows); propagation of the bound from the edge of the gas region (needs the same false inequality between edge points).
