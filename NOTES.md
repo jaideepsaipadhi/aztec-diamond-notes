@@ -2963,3 +2963,7 @@ CORRECTION: the threshold theorem does not cover "every shape": shapes whose two
 ### 12.125 The exceptional shapes: tacnode, F_2 and Painleve II
 unequal/TACNODE.md. Two equal smaller half-widths: at the threshold the gas region is pinched at one point and two liquid regions touch. Two loops, weights W_{j1 j2}. Scaling limits: balanced sector F_2(xi), one unpaired path h q(xi) F_2(xi), h ~ N^{-1/3} (checked, error N^{-2/3}, no free constant). So the one-gas law survives this threshold with error N^{-1/3}.
 Two-loop law for the two heights: registered at 42cfc6e, 7 of 7 shapes passed (5.5 to 80 times better than the one-gas law). Not proved.
+
+### 12.126 Literature comparison for the threshold work
+unequal/LITERATURE.md. IMPORTANT: van Horssen-Kuijlaars (arXiv:2611.24278, section 3.5) describe the two transitions from one to two gas regions (hexagons N x BN x BN) and announce work on them. Our generic threshold with two equal sides is their B_crit,1, our tacnode shapes are their B_crit,2. The question is theirs; the laws are not in their paper.
+The tacnode limit functions are known: Liechty-Wang (winding number on a circle, same trichotomy), Buckingham-Liechty (k-tacnode, nearly equal half-widths). Their second function checked in our model.

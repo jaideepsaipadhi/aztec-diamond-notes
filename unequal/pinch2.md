@@ -1,4 +1,5 @@
 # Threshold law, corrected formula. Registered before running pinch2.py on the shapes below
+**Literature:** the two transitions from one to two gas regions are described, and announced as future work, in van Horssen-Kuijlaars, arXiv:2611.24278, section 3.5. See LITERATURE.md.
    weight(j) = G(j+1) (2 pi)^{-j/2} (2 e1^2 |F''(th)|)^{-j^2/2} e^{-2 F(th) j},  j = 0,1,2,...     (notation of pinch.md)
    (K_1,K_2) = (m, m+j) with probability ~ weight(j) exp(-s (m+j/2+z)^2),  z = t - (1/2) sum_k (p_k-q_k) a_k, s = 2 pi/tau.
  One Selberg integral over j points near th with the weight e^{-2F}; the partner points are the images under u -> u+1, so the pairs contribute (zeta_i-zeta_k)^2 / e1^2 and every point 1/e1.

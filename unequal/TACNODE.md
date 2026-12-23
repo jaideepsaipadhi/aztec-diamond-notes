@@ -28,5 +28,6 @@
 ## 4. Status
  * Section 1: derivation; the convergence M_{12}M_{21} -> -K_Ai in trace norm is standard steepest descent and not written out.
  * The two-loop law: conjecture with a passed registered test. The proof should follow THRESHOLD_PROOF.md with two critical waves; the critical segment is degenerate there (T = -T = 0), so the construction of P0 has to be changed: the liquid regions touch.
+ * (Update: solved in the literature on winding numbers, Buckingham-Liechty; see LITERATURE.md, section 2.)
  * f_0 != 0 (two smaller half-widths nearly equal): e^{-2f_0} of order N^{1/3} makes j = +-1 likely; this interpolates to the generic threshold. Then the weights with |j| >= 2 involve further Painleve II tau functions. Not worked out.
- * Outside literature on tacnodes in tiling models exists for liquid regions separated by frozen regions; I have not compared.
+ * Literature: LITERATURE.md. The limit functions are those of Liechty-Wang for winding numbers; the transition itself is announced as future work by van Horssen-Kuijlaars (arXiv:2611.24278, section 3.5).

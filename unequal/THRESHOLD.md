@@ -1,4 +1,5 @@
 # Law of the two gas heights at the threshold
+**Literature:** the two transitions from one to two gas regions are described, and announced as future work, in van Horssen-Kuijlaars, arXiv:2611.24278, section 3.5. See LITERATURE.md.
 Candidate proof. Step 4 is written out in STEP4.md for two equal sides; constants are not explicit. Read only inside the project. Notation: DRESSED.md, pinch3.md, ../hexproof/PROOF.md.
 **Range corrected in POSITIVE.md:** condition (D) is proved there for two equal sides (D >= 1), also with Phi_3 >= -eps N. For three different sides the hypothesis below does NOT reach the threshold unless they are nearly equal in pairs; see POSITIVE.md.
 
