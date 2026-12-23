@@ -2816,3 +2816,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Lemma K: they can be removed by doubling the line with an offset weight, if the slope of the weight is that of an interior point of the amoeba hole. For straight interfaces this is one inequality (T), true in 8 of 8 cases.
 * A common weight for all rows (interfaces, both holes) exists on samples in 4 of 4 cases. The earlier failure (weight2.out) came from assuming terms that do not occur.
 * Open: these N-free inequalities in general, the partition with routings, the centre with a twist.
+
+## 12.98 The inequality (T) (unequal/KERNEL2.md, end)
+* Equivalent form (T'): the zero level line of F_0 from the branch point to the hole starts in a direction whose straight continuation in the amoeba hits the hole.
+* In many shapes no level line reaches a hole; then there are no bad terms at the centre and nothing is needed. (Correction of 12.97, which assumed the other case.)
+* True at all 2711 scanned branch points where it is needed, tau from .15 to 1.8; the reserve is small at the edge (a fraction of a degree). Not proved: my attempts by zero counting and by convexity do not decide it.
