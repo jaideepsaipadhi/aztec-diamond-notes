@@ -32,7 +32,7 @@ Candidate proof, read only inside the project. Notation: PROOF.md, ../hexproof/P
  tau=.3: a=(6,6,4) 1.8e-6, (10,10,7) 2.2e-9, (14,14,10) 1.1e-11, (18,18,13) 2.2e-12, (24,24,18) 7.8e-12, (11,9,7) 4.0e-10, (24,22,17) 7.4e-12; plain 2.3e-3 to .99.
  tau=.4: (6,6,4) 8.6e-6, (10,10,7) 1.1e-6, (14,14,10) 3.1e-8, (20,20,15) 1.3e-10, (24,24,18) 2.4e-12, (24,22,17) 2.4e-12, (28,28,21) 2.3e-12; plain .85 to .95.
  2.4e-12 (tau=.4) is the rounding of the reference itself: hexmp.py (100 digits) differs from it by the same amount. All these shapes have F(th) between -1.9 and -5.2.
- Bad junctions exist: at (24,22,17), tau=.3, one of the six gives 4e-2. Wrong sign of G (dressed.py): no improvement over the plain kernel.
+ Bad junctions exist: at (24,22,17), tau=.3, one of the six gives 4e-2. Wrong sign of G (dressed.py, small shapes past the threshold): relative error .6 to 2, never small.
  These runs were not registered in advance. The formula has no free constant; the sign of G was tested in both versions before Lemma 2 was written.
 **Errors made on the way:** loops touching the small circles; 48 quadrature points for poles of order > 48; the theta series was summed over |k| <= 9 without reducing z, which spoiled the shapes with z > 9. I first blamed the reference inverse for the last one; hexmp.py showed that the reference was right.
 
