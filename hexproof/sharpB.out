@@ -1,0 +1,7 @@
+RES C tau 0.5 gas region: max x_k 0.940; xbar 1.147
+RES C tau 0.8 gas region: max x_k 0.730; xbar 1.014
+RES C tau 0.86 gas region: max x_k 0.680; xbar 1.001
+RES C tau 0.9 gas region: max x_k 0.650; xbar 0.984
+RES C tau 1.0 gas region: max x_k 0.570; xbar 0.910
+RES B tau 0.9 max violations: pass order -0.0765, c-Z 0.0001, H-c 0.0000
+RES B tau 1.0 max violations: pass order -0.0338, c-Z 0.0001, H-c 0.0000

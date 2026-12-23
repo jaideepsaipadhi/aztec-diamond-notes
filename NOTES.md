@@ -2730,3 +2730,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Gap found and closed: (C4) in the gas region had no proof. Now proved in hexproof/PROOF.md.
 * edgeprob.py used white faces (coordinate sum -1) as points x; corrected and rerun.
 * The bound e^{N(L-c)} is not attained: the error keeps decreasing above tau_0=.8648. Conjecture: size N^{-3/2} e^{-2MN}. Registered blind test: 2 of 4 rates within tolerance, 2 missed (one by .0002). Not proved.
+
+## 12.80 Sharp error bound (hexproof/PROOF.md, last section)
+* The cancellation above tau_0 is explained: the local part of the error lives on the piece of the line inside the eta circle, so its maximum is at the crossing point, where F=c. Product of the two factors is e^{-2MN} exactly. (C5) is not needed.
+* (C4) proved for all tau<=1 (own lines + reflection). So the local statistics of Theorem V hold for 0<tau<=1. The t-surface for .8645<tau<=1 still uses a side condition on gas points, checked numerically with a wide margin.
+* Tested: both factors separately against their bounds, tau=.7 and 1.
