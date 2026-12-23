@@ -2768,3 +2768,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.87 Two gas regions: complete formula, blind test passed (unequal/TWOGAS.md)
 * The matrix Q and the shift come from a genus 2 double cover whose branch point is determined by the sides. No free parameter.
 * Registered blind test on three new shapes, two with three different sides: joint law of the two gas heights within .001-.002 in total variation; alternatives .02-.5. All criteria passed. Not proved.
+
+## 12.88 Theorem Z: the branch point exists and is unique (unequal/BRANCH.md)
+* For every tau>0 and every hexagon shape: either log|R| has six sign changes on the inner oval, or there is exactly one admissible branch point (or the shape is on the curve between). The branch points parametrise the shapes beyond the threshold one-to-one.
+* Proof by zero counting, a local deformation argument and a winding number. Not yet given a hostile read. The two-gas law itself is still a tested conjecture.

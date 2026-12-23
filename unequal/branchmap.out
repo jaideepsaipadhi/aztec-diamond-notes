@@ -1,0 +1,5 @@
+RES tau 0.3 | min relative 3rd singular value 7.8e-02 | failures: a>0 0, sides>0 0, two sign changes 0 of 1500 | cells of each orientation 14160/0 | image area/triangle 0.8701, fraction of shapes with 2 sign changes 0.8710 | near outer oval: max a_k [0.5, 0.5, 0.5]
+RES tau 0.5 | min relative 3rd singular value 1.0e-01 | failures: a>0 0, sides>0 0, two sign changes 0 of 1500 | cells of each orientation 14160/0 | image area/triangle 0.9419, fraction of shapes with 2 sign changes 0.9500 | near outer oval: max a_k [0.5, 0.5, 0.5]
+RES tau 1.0 | min relative 3rd singular value 1.1e-01 | failures: a>0 0, sides>0 0, two sign changes 0 of 1500 | cells of each orientation 14160/0 | image area/triangle 0.9962, fraction of shapes with 2 sign changes 0.9962 | near outer oval: max a_k [0.5, 0.5, 0.5]
+RES inverse check tau 0.5 c0 (0.8333333+0.1612j) -> a/a3 [1.5 1.5 1. ] (expected 1.5,1.5,1 and 1.6,1.4,1)
+RES inverse check tau 0.4 c0 (0.8098+0.1358j) -> a/a3 [1.6 1.4 1. ] (expected 1.5,1.5,1 and 1.6,1.4,1)
