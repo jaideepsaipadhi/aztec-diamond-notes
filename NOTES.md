@@ -2686,3 +2686,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Their Remark 5.23 (2508.04938v2): the cusp apices determine t. Proof for all genera of their (2 x l) family: apices -> four vectors grad log th(t+u(p)-u(q)) - grad log th(t) -> zero divisors by Fay -> D_{q0} as positive part of a difference -> t by the Abel map. Embedding of the torus, explicit recovery.
 * Test in genus 2: 20/20, error <= 2.2e-4; control with one vector gives exactly the expected 4 candidates.
 * A web search (22 Dec 2026) found no earlier proof.
+
+## 12.71 The limiting t-surface determines all weights (Theorem O, cusps/PROOF.md)
+* End-to-end test of Theorem N on real (2 x 3) Aztec weights: apices integrated directly, divisors recovered to 7e-13 (12/12). The proof no longer needs Corollary 5.21 of the paper, only its definitions and Lemma 5.18.
+* Stronger: curve + a + cusps determine every (alpha_i,beta_i) up to one common factor (gauge). Elementary: interpolate the transfer matrix from the divisor, then peel factors at z=1. Rebuilt weights agree to 2e-13 (12/12).

@@ -1,0 +1,13 @@
+al [6.277 0.1   1.457] be [0.844 0.937 1.159] | P_1 Z=7.0304+0.1058i th=-4.4478-1.5718i | rel. error: zeros of column 1 of Q 6e-13, D_q0 4e-13
+al [0.162 0.812 0.459] be [2.994 0.184 0.11 ] | P_1 Z=1.9402+0.4621i th=-1.7806+0.7526i | rel. error: zeros of column 1 of Q 5e-14, D_q0 2e-13
+al [0.776 0.548 0.387] be [0.403 0.884 0.462] | P_1 Z=2.5396+0.2565i th=-1.5432-0.0022i | rel. error: zeros of column 1 of Q 1e-13, D_q0 7e-13
+al [2.368 0.835 1.022] be [3.159 1.283 0.499] | P_1 Z=5.5164+0.4007i th=-4.8859+0.2697i | rel. error: zeros of column 1 of Q 7e-14, D_q0 1e-14
+al [0.848 1.627 5.706] be [1.348 1.38  4.234] | P_1 Z=0.5948+0.0467i th=-0.1549+0.0184i | rel. error: zeros of column 1 of Q 5e-16, D_q0 1e-13
+al [0.45  0.769 2.213] be [1.032 0.664 1.118] | P_1 Z=0.9207+0.0958i th=-0.3374+0.1255i | rel. error: zeros of column 1 of Q 3e-13, D_q0 2e-14
+al [0.078 2.507 0.422] be [0.12  0.688 1.008] | P_1 Z=0.3381+0.0830i th=-0.1295+0.1006i | rel. error: zeros of column 1 of Q 9e-14, D_q0 1e-14
+al [0.67  0.38  1.024] be [0.324 1.205 0.666] | P_1 Z=1.9791+0.0696i th=-0.5979-0.0304i | rel. error: zeros of column 1 of Q 1e-13, D_q0 5e-14
+al [1.191 2.72  0.831] be [0.562 2.189 2.186] | P_1 Z=1.1619+0.2045i th=-0.5283-0.0186i | rel. error: zeros of column 1 of Q 7e-14, D_q0 7e-14
+al [0.824 0.494 1.229] be [0.125 2.191 1.832] | P_1 Z=1.1850+0.0232i th=-0.2316-0.1882i | rel. error: zeros of column 1 of Q 8e-14, D_q0 2e-14
+al [0.229 1.057 0.42 ] be [1.78  0.144 0.395] | P_1 Z=0.9889+0.5882i th=-1.0493+0.2005i | rel. error: zeros of column 1 of Q 3e-14, D_q0 2e-13
+al [1.894 2.831 0.143] be [0.739 1.555 0.669] | P_1 Z=3.4882+0.9056i th=-3.2012-0.2219i | rel. error: zeros of column 1 of Q 2e-13, D_q0 2e-14
+cases 12 of 12 tried; worst error 6.8e-13
