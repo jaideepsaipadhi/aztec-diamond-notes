@@ -2790,3 +2790,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Lemmas E, F: at the triple point the saddle, the critical value, the amplitude and the type-dependent 1/N corrector are all smooth in x. The cancellation of the singular factors needs exactly the sqrt(du) in the kernel. Residual O(N^-2) uniformly, also at the centre (checked to N=320).
 * Entries near the centre against exact values: errors .43 -> .10 (N=12 -> 36), nothing adjusted.
 * Two-gas law: the obstacle is removed, but the gluing estimate, local terms and outer charts are not written.
+
+## 12.93 Two gas regions: charts on the whole hexagon, the join (unequal/KERNEL2.md)
+* Theorem D' (merge levels in frozen and gas parts, c- <= c+) and Lemma G (partition into charts reaching the right sides) proved.
+* Join at the centre: estimate O(N^{-1/3}) written as a detailed sketch.
+* Left: a bound for the local (residue) terms on the interfaces. Tested only for N=8, 12.
