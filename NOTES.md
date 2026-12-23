@@ -2776,3 +2776,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.89 The inverse Kasteleyn matrix with two gas regions (unequal/KERNEL2.md)
 * Explicit approximate inverse on the genus 2 cover: Szego kernel times sqrt(du)sqrt(du), no free constant. Against exact inverses (N=8...20): error 9e-6 in a gas region, 2e-5 between the two gas regions, .001-.01 in the liquid, order 1 only where the three charts meet (predicted).
 * Plan for the proof of the two-gas law; the new ingredient is a smooth parametrix at the centre. Nothing proved yet.
+
+## 12.90 Two gas regions, steps 1 and 2 (unequal/KERNEL2.md)
+* Step 1 proved: the integrand on the genus 2 cover is single-valued exactly for z=-t(1,1)+N(H,-H); KP=1 inside charts.
+* Step 2: the right level condition (C4') found (contact with the holes is allowed; my first version was false). Checked at 180 liquid points; not proved. Given (C4'), the gap on the rays follows by a topological argument.
