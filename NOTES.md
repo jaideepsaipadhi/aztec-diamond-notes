@@ -2711,3 +2711,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * No false statement found. Repaired: sources for "all periodic weights are Fock" (2112.12622, Thm 49 + Rem 50.2; nodes allowed) and for the inverse Kasteleyn matrix (Boutillier-de Tiliere 2405.20284, must be cited); reduced versus original corner vertices; contours through angles and ovals; homology; gap in gas regions; rounding.
 * Space-like check: genus 1 fine; genus 2 showed small negative values, traced to truncation (spacelike2.out).
 * Registered genus-2 test with several angles per family passed.
+
+## 12.76 Perfect t-embedding of the weighted hexagon (Theorems T, U, hexproof/PROOF.md)
+* Theorem T: explicit perfect t-embedding for every regular hexagon with 120-degree symmetric weights; boundary hexagon equilateral with alternating angles, non-convex for some weights. Checked at N=4-6 (areas, boundary) to 1e-15.
+* Theorem U: one-angle class, tau <= 1: gas region -> cusp at the centre; shape and origami value depend on the parity of N. Registered test passed (centre 2e-15 at N=20).
+* Liquid region: Theorem R's formula on the double cover with six marked points; rms*sqrt N about .15; numerical only. Registered block-mean criterion failed (faces at the arctic curve), a later one too (they fall like N^{-1/2}).

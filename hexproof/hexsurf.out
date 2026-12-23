@@ -1,0 +1,17 @@
+global sign 1
+tau,t,N (0.3, 0.1, 4) | invariants exact 0.0000674 65.9288270 formula 0.0000585 65.9317084 | centre max error 3.3e-02 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.3, 0.1, 7) | invariants exact 0.9405072 0.0002749 formula 0.9405074 0.0002749 | centre max error 2.1e-07 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.3, 0.1, 8) | invariants exact 0.0000585 65.9317080 formula 0.0000585 65.9317084 | centre max error 5.2e-06 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.3, 0.1, 12) | invariants exact 0.0000585 65.9317084 formula 0.0000585 65.9317084 | centre max error 9.1e-10 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.3, 0.1, 13) | invariants exact 0.9405074 0.0002749 formula 0.9405074 0.0002749 | centre max error 5.5e-13 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.3, 0.1, 16) | invariants exact 0.0000585 65.9317084 formula 0.0000585 65.9317084 | centre max error 1.7e-13 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+    centre Delta exact [0.0149, 0.0, -0.0001, 0.9999, 0.0149, 0.0, 0.0, -0.0001, -0.9851] formula [1.0149, 0.0, 1.9999, -0.0001, -1.9851, 0.0, 1.0, -0.0001, 1.0149]
+tau,t,N (0.3, 0.1, 20) | invariants exact 0.0000585 65.9317084 formula 0.0000009 0.0000009 | centre max error 2.0e-15 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.6, 0.2, 4) | invariants exact 0.0889442 46.2590879 formula 0.0559243 55.1807958 | centre max error 1.3e-01 | liquid faces 0 rms nan rms*sqrtN nan block means nan
+tau,t,N (0.6, 0.2, 8) | invariants exact 0.0589434 54.1043737 formula 0.0559243 55.1807958 | centre max error 1.6e-02 | liquid faces 6 rms 0.136 rms*sqrtN 0.38 block means 0.064
+tau,t,N (0.6, 0.2, 12) | invariants exact 0.0562821 55.0467164 formula 0.0559243 55.1807958 | centre max error 2.0e-03 | liquid faces 4 rms 0.087 rms*sqrtN 0.30 block means 0.071
+tau,t,N (0.6, 0.2, 13) | invariants exact 0.3134917 0.0062810 formula 0.3133400 0.0062626 | centre max error 4.0e-04 | liquid faces 6 rms 0.055 rms*sqrtN 0.20 block means 0.047
+tau,t,N (0.6, 0.2, 16) | invariants exact 0.0559701 55.1633489 formula 0.0559243 55.1807958 | centre max error 2.5e-04 | liquid faces 6 rms 0.054 rms*sqrtN 0.22 block means 0.046
+    centre Delta exact [0.0171, 0.0018, -0.0559, 0.9441, 0.0171, 0.0018, 0.0018, -0.0559, -0.9829] formula [1.0168, 0.0018, 1.9441, -0.0559, -1.9832, 0.0018, 1.0018, -0.0559, 1.0168]
+tau,t,N (0.6, 0.2, 20) | invariants exact 0.0559304 55.1784588 formula 0.0008734 0.0009291 | centre max error 3.3e-05 | liquid faces 6 rms 0.051 rms*sqrtN 0.23 block means 0.044
+tau,t,N (0.6, 0.2, 24) | invariants exact 0.0559252 55.1804767 formula 0.0008734 0.0009291 | centre max error 4.5e-06 | liquid faces 6 rms 0.050 rms*sqrtN 0.24 block means 0.043

@@ -1,0 +1,12 @@
+tau,t,N (1.8, 0.2, 10) centre error 1.8e-01 | liquid faces 42 rms 0.0541 rms*sqrt N 0.171 block means 0.0510
+tau,t,N (1.8, 0.2, 22) centre error 1.6e-01 | liquid faces 45 rms 0.0417 rms*sqrt N 0.196 block means 0.0411
+tau,t,N (0.8, 0.2, 12) centre error 3.8e-02 | liquid faces 15 rms 0.0491 rms*sqrt N 0.170 block means 0.0397
+tau,t,N (0.9, 0.2, 12) centre error 7.6e-02 | liquid faces 15 rms 0.0479 rms*sqrt N 0.166 block means 0.0407
+tau,t,N (0.8, 0.2, 18) centre error 1.0e-02 | liquid faces 15 rms 0.0388 rms*sqrt N 0.165 block means 0.0329
+tau,t,N (0.9, 0.2, 18) centre error 3.3e-02 | liquid faces 19 rms 0.0320 rms*sqrt N 0.136 block means 0.0273
+tau,t,N (0.8, 0.2, 24) centre error 3.0e-03 | liquid faces 12 rms 0.0336 rms*sqrt N 0.165 block means 0.0305
+tau,t,N (0.9, 0.2, 24) centre error 1.4e-02 | liquid faces 15 rms 0.0272 rms*sqrt N 0.133 block means 0.0239
+tau,t,N (0.8, 0.2, 30) centre error 8.7e-04 | liquid faces 12 rms 0.0299 rms*sqrt N 0.164 block means 0.0279
+tau,t,N (0.9, 0.2, 30) centre error 6.5e-03 | liquid faces 21 rms 0.0237 rms*sqrt N 0.130 block means 0.0217
+tau,t,N (0.8, 0.2, 36) centre error 2.6e-04 | liquid faces 15 rms 0.0246 rms*sqrt N 0.148 block means 0.0219
+tau,t,N (0.9, 0.2, 36) centre error 3.0e-03 | liquid faces 19 rms 0.0209 rms*sqrt N 0.125 block means 0.0188

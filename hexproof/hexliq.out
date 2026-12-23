@@ -1,0 +1,12 @@
+tau,t,N (1.2, 0.2, 6) faces 20 rms 0.0987 rms*sqrt N 0.242 block means 0.0937
+tau,t,N (1.8, 0.2, 6) faces 24 rms 0.0678 rms*sqrt N 0.166 block means 0.0621
+tau,t,N (1.2, 0.2, 10) faces 32 rms 0.0722 rms*sqrt N 0.228 block means 0.0688
+tau,t,N (1.8, 0.2, 10) faces 42 rms 0.0541 rms*sqrt N 0.171 block means 0.0510
+tau,t,N (1.2, 0.2, 14) faces 33 rms 0.0532 rms*sqrt N 0.199 block means 0.0512
+tau,t,N (1.8, 0.2, 14) faces 45 rms 0.0464 rms*sqrt N 0.174 block means 0.0448
+tau,t,N (1.2, 0.2, 18) faces 33 rms 0.0441 rms*sqrt N 0.187 block means 0.0426
+tau,t,N (1.8, 0.2, 18) faces 45 rms 0.0437 rms*sqrt N 0.185 block means 0.0427
+tau,t,N (1.2, 0.2, 24) faces 33 rms 0.0340 rms*sqrt N 0.167 block means 0.0330
+tau,t,N (1.8, 0.2, 24) faces 45 rms 0.0411 rms*sqrt N 0.202 block means 0.0406
+tau,t,N (1.2, 0.2, 30) faces 33 rms 0.0272 rms*sqrt N 0.149 block means 0.0264
+tau,t,N (1.8, 0.2, 30) faces 45 rms 0.0385 rms*sqrt N 0.211 block means 0.0382
