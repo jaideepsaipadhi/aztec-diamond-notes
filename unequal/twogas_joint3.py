@@ -1,6 +1,6 @@
 import sys
 from hexdd import *
-M=20; xs=2*np.pi*np.arange(M)/M; tau=float(sys.argv[1]); TS=np.arange(8)/8
+M=20; xs=2*np.pi*np.arange(M)/M; tau=float(sys.argv[1]); TS=np.array([0,1,2,3,5,6,7])/8
 def cut(X,faces):
     E=[];lab=[]
     for s,m in enumerate(faces):
@@ -46,9 +46,10 @@ def fitall(Gs,thr,q12=True):
 if __name__=='__main__':
     lawY=lambda c:np.real(np.fft.fft(c))/M
     for t in TS:
-        c=gasC(t,42); p=lawY(c); s0=int(np.argmax(p)); C[t]=c*np.exp(-1j*xs*s0)      # centre the law of Y (integer label only)
+        c=gasC(t,42); p=lawY(c); s0=int(np.argmax(p)); C[t]=c      # raw labels: continuous in t. (Re-centring shifted labels by 1 for t>.5 and spoiled the fit.)
     print("RES tau",tau,"gas noise Y: most negative weight %.0e"%min(lawY(c).min() for c in C.values()),flush=True)
     for N in map(int,sys.argv[2:]):
-        m=3*int(round(N/3)); X=Hex(Hx(tau,.125),((3*N)//2,(3*N)//2,N)); acc=abs(cut(X,[-m,m])[0]-cut(rev(X),[-m,m])[0]).max(); Gs=data(N,m)
-        mis,u,s,n=fitall(Gs,.01); m0=fitall(Gs,.01,False)[0]; Q=np.array([[s[0],s[2]],[s[2],s[1]]]); z0=np.linalg.solve(Q,s[3:]); lo=fitall(Gs,3e-3)
+      for m in (N-3,N,N+3):
+        X=Hex(Hx(tau,.125),((3*N)//2,(3*N)//2,N)); acc=abs(cut(X,[-m,m])[0]-cut(rev(X),[-m,m])[0]).max(); Gs=data(N,m)
+        global_=0; mis,u,s,n=fitall(Gs,.01); m0=fitall(Gs,.01,False)[0]; Q=np.array([[s[0],s[2]],[s[2],s[1]]]); z0=np.linalg.solve(Q,s[3:]); lo=fitall(Gs,3e-3)
         print("RES  N",N,"m",m,"accuracy %.0e"%acc,"data points",n,"max misfit %.4f"%mis,"(Q12=0: %.3f)"%m0,"| Q11 %.4f Q22 %.4f Q12 %.4f u %+d z0"%(Q[0,0],Q[1,1],Q[0,1],u),np.round(z0,4),"| min G %.0e"%min(G.min() for G in Gs),"| thr 3e-3: %d pts misfit %.3f"%(lo[3],lo[0]),flush=True)

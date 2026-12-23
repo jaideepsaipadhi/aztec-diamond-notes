@@ -1,0 +1,5 @@
+Third test: criteria NOT MET as registered (m=N: misfit .049 at N=48 but Q12 undetermined, control no worse; N=60 not accurate enough). Protocol changes made: t=.5 dropped (the characteristic function of the gas noise has an exact zero there), a label error for t>.5 removed, other m tried.
+Observation (after the fact): Q11+Q12 = 9.62, 9.61, 9.51 at the better faces, 2 pi/tau = 9.67.
+Fourth test, registered before running twogas_joint4.py: one matrix Q for ALL even N from 40 to 56 and all t in {0,1/8,1/4,3/8,5/8,3/4,7/8}; z = z_N + t(1,1), z_N free for each N; sides (N,N,2N), m = multiple of 3 nearest to 1.07 N.
+ Predictions for tau=.65 AND tau=.5 (tau=.5 has not been looked at): (A) max misfit of log G over G>.01 below .15, rms below .05; (B) Q11=Q22 within 3%; (C) Q11+Q12 = 2 pi/tau within 2%; (D) Q12 != 0: control with Q12=0 at least 3 times worse in rms.
+ Reason for (C): t enters through the base curve, so it moves z along (1,1); and when the two gas regions merge (k1=k2) the law must become the proved one, exp(-(2 pi/tau)(k+z)^2).

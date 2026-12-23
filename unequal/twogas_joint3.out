@@ -1,0 +1,13 @@
+RES tau 0.65 gas noise Y: most negative weight -4e-14
+RES  N 36 m 33 accuracy 1e-16 data points 24 max misfit 1.3276 (Q12=0: 1.605) | Q11 6.5769 Q22 6.5769 Q12 -1.2765 u +1 z0 [-0.9592 -0.0408] | min G -3e-02 | thr 3e-3: 34 pts misfit 4.263
+RES  N 36 m 36 accuracy 1e-16 data points 14 max misfit 0.1583 (Q12=0: 0.401) | Q11 10.2132 Q22 10.2132 Q12 -0.8329 u +1 z0 [-0.8557 -0.1443] | min G -1e-02 | thr 3e-3: 28 pts misfit 2.443
+RES  N 36 m 39 accuracy 1e-16 data points 12 max misfit 0.0225 (Q12=0: 0.393) | Q11 10.6293 Q22 10.6293 Q12 -1.0103 u +1 z0 [-0.841 -0.159] | min G -5e-03 | thr 3e-3: 20 pts misfit 0.164
+RES  N 48 m 45 accuracy 5e-11 data points 24 max misfit 1.5894 (Q12=0: 1.593) | Q11 6.9387 Q22 6.9387 Q12 0.1967 u +1 z0 [-0.8439 -0.1561] | min G -2e-02 | thr 3e-3: 34 pts misfit 3.502
+RES  N 48 m 48 accuracy 5e-11 data points 12 max misfit 0.0486 (Q12=0: 0.049) | Q11 3.2182 Q22 3.2182 Q12 6.2234 u +1 z0 [-0.5708 -0.4292] | min G -1e-02 | thr 3e-3: 26 pts misfit 2.312
+RES  N 48 m 51 accuracy 5e-11 data points 12 max misfit 0.0152 (Q12=0: 0.015) | Q11 3.3044 Q22 3.3044 Q12 6.3008 u +1 z0 [-0.6028 -0.3972] | min G -3e-03 | thr 3e-3: 18 pts misfit 0.061
+RES  N 54 m 51 accuracy 9e-07 data points 23 max misfit 1.4817 (Q12=0: 1.500) | Q11 6.4130 Q22 6.4130 Q12 -0.3588 u +1 z0 [-0.2757 -0.7243] | min G -1e-02 | thr 3e-3: 29 pts misfit 1.693
+RES  N 54 m 54 accuracy 9e-07 data points 16 max misfit 0.5645 (Q12=0: 0.567) | Q11 7.5485 Q22 7.5485 Q12 0.8100 u +1 z0 [-0.281 -0.719] | min G -4e-03 | thr 3e-3: 25 pts misfit 1.039
+RES  N 54 m 57 accuracy 9e-07 data points 12 max misfit 0.0668 (Q12=0: 0.067) | Q11 3.4358 Q22 3.4358 Q12 6.0750 u +1 z0 [-0.1982 -0.8018] | min G -2e-03 | thr 3e-3: 23 pts misfit 0.696
+RES  N 60 m 57 accuracy 2e-03 data points 20 max misfit 0.9031 (Q12=0: 1.177) | Q11 6.1783 Q22 6.2113 Q12 1.4238 u +1 z0 [-0.7829 -0.2139] | min G -2e-02 | thr 3e-3: 32 pts misfit 4.343
+RES  N 60 m 60 accuracy 2e-03 data points 12 max misfit 0.1609 (Q12=0: 0.161) | Q11 3.4261 Q22 3.3816 Q12 6.0355 u +1 z0 [-0.7954 -0.2001] | min G -8e-03 | thr 3e-3: 21 pts misfit 1.066
+RES  N 60 m 63 accuracy 2e-03 data points 12 max misfit 0.1736 (Q12=0: 0.174) | Q11 3.5577 Q22 3.5023 Q12 6.1833 u +1 z0 [-0.8333 -0.1621] | min G -3e-03 | thr 3e-3: 19 pts misfit 0.281
