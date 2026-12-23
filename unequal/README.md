@@ -10,3 +10,4 @@ Idea: if there is one gas region, the liquid region is an annulus and covers the
  PASS: error (max over l of |ratio/prediction - 1|) < .02 in every case with N=11, and smaller at N=11 than at N=8 whenever it exceeds 1e-6 at N=8.
 
 **Threshold (one gas region splits into two).** `pinch2.md`: conjectured law for the number of paths through the neck, no free constant, blind test passed on 8 shapes (`pinch2.py`, `pinch2.out`, `pinch_match.py`). `pinch.md`: the first version, which failed its test (`pinch_blind.py`, `pinch_blind.out`, `pinch_diag.py`). `pinch3.md`: the same law without expansion, with a derivation sketch; blind test passed with errors 1e-6 to 2e-4 (`pinch3.py`, `pinch4.py`, `pinch4.out`).
+ `DRESSED.md`: the inverse Kasteleyn matrix at the threshold, Theorem CC (candidate proof), with `dressed.py`, `dressed3.py`, `dressed_scan.py`, `dressed_scan.out`, `hexmp.py`.

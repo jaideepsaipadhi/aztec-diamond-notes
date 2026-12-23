@@ -1,0 +1,14 @@
+RES tau 0.3 a (6, 6, 4) F(th) -2.76 | dressed: best 1.8e-06 at (3, 0, -3); all 2e-06 7e-04 4e-05 5e-03 1e-04 1e-03 | plain: best 2.4e-01
+RES tau 0.3 a (10, 10, 7) F(th) -3.09 | dressed: best 2.2e-09 at (0, 4, -4); all 7e-08 3e-08 2e-09 3e-06 3e-06 3e-08 | plain: best 8.1e-01
+RES tau 0.3 a (14, 14, 10) F(th) -3.41 | dressed: best 1.1e-11 at (6, 0, -6); all 1e-11 2e-09 3e-10 4e-10 4e-10 2e-09 | plain: best 5.6e-01
+RES tau 0.3 a (18, 18, 13) F(th) -3.74 | dressed: best 2.2e-12 at (8, -8, 0); all 8e-12 8e-12 8e-12 2e-12 2e-12 8e-12 | plain: best 9.9e-01
+RES tau 0.3 a (24, 24, 18) F(th) -1.96 | dressed: best 7.8e-12 at (-10, 0, 10); all 8e-12 8e-12 8e-12 8e-12 1e-05 4e-07 | plain: best 2.3e-03
+RES tau 0.3 a (24, 22, 17) F(th) -2.90 | dressed: best 7.4e-12 at (0, -9, 9); all 8e-12 8e-12 8e-12 7e-12 4e-02 1e-06 | plain: best 3.6e-01
+RES tau 0.3 a (11, 9, 7) F(th) -2.80 | dressed: best 4.0e-10 at (4, 0, -4); all 4e-10 5e-10 1e-06 2e-03 2e-03 3e-06 | plain: best 4.8e-01
+RES tau 0.4 a (6, 6, 4) F(th) -2.71 | dressed: best 8.6e-06 at (3, 0, -3); all 9e-06 6e-03 5e-04 3e-02 2e-03 1e-02 | plain: best 8.5e-01
+RES tau 0.4 a (10, 10, 7) F(th) -3.44 | dressed: best 1.1e-06 at (0, 4, -4); all 5e-06 1e-05 1e-06 1e-04 1e-04 1e-05 | plain: best 9.5e-01
+RES tau 0.4 a (14, 14, 10) F(th) -4.17 | dressed: best 3.1e-08 at (6, 0, -6); all 3e-08 6e-07 1e-07 4e-07 4e-07 6e-07 | plain: best 9.4e-01
+RES tau 0.4 a (20, 20, 15) F(th) -3.64 | dressed: best 1.3e-10 at (0, 8, -8); all 9e-10 8e-10 1e-10 9e-09 9e-09 8e-10 | plain: best 9.2e-01
+RES tau 0.4 a (24, 24, 18) F(th) -4.37 | dressed: best 2.4e-12 at (10, 0, -10); all 2e-12 6e-11 1e-11 2e-11 2e-11 6e-11 | plain: best 9.2e-01
+RES tau 0.4 a (24, 22, 17) F(th) -4.87 | dressed: best 2.4e-12 at (9, 0, -9); all 2e-12 3e-12 8e-10 7e-09 7e-09 8e-10 | plain: best 9.5e-01
+RES tau 0.4 a (28, 28, 21) F(th) -5.10 | dressed: best 2.3e-12 at (12, -12, 0); all 2e-12 2e-12 2e-12 2e-12 2e-12 2e-12 | plain: best 9.1e-01

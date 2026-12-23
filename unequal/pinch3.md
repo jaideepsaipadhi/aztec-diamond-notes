@@ -25,3 +25,4 @@
  (20, 24, 38): 1.7e-06 (allowed 1.9e-05); expanded 1.2e-03 (x706), two-gas 1.1e-02 (x6471)
  (20, 26, 40): 1.4e-04 (allowed 5.2e-04); expanded 1.2e-02 (x86), two-gas 3.1e-03 (x22)
 **Status:** conjecture with a derivation sketch. The two points under "To be proved" are open. It covers one gas region, the threshold and small j beyond it in one formula; large j (deep in the two-gas region) is not tested.
+**Update:** DRESSED.md proves (candidate) the corresponding statement for the inverse matrix without twist. The law itself is still open.

@@ -2896,3 +2896,8 @@ Registered at 8a22da9 on 6 new shapes, exact determinants: PASSED. Error 1.7e-6 
  (20, 24, 38): 1.7e-06 (allowed 1.9e-05); expanded 1.2e-03 (x706), two-gas 1.1e-02 (x6471)
  (20, 26, 40): 1.4e-04 (allowed 5.2e-04); expanded 1.2e-02 (x86), two-gas 3.1e-03 (x22)
 Open: the ends of the cut, the other parts of E, two twists at once; large j.
+
+### 12.111 Inverse matrix at the threshold: Theorem CC (candidate)
+unequal/DRESSED.md. The kernel S is dressed on one loop through the neck; the jump of the new kernel removes the critical loop from the error on both rays (Lemma 2). Level conditions follow from Theorem Y (closed cone), so three different sides are included.
+Exact inverses: error 1e-5 ... 2e-12 (rounding), falling with the size; without dressing .85-.95 for tau=.4. Not registered in advance.
+Open: condition (D) with written constants; the law of the two heights (twist) - only the inverse is done.
