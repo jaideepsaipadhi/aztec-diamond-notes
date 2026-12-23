@@ -11,3 +11,11 @@ the estimates of Theorem H should persist. Hence
 (b) r_N is even in lam up to O(1/N): no term linear in lam that grows with N. Control: with t replaced by t+.05 the remainder grows linearly in N, slope lam*.05.
 (c) For lam well above lam_c the remainder grows like N^2.
 **Test.** tau=.3, .5; t=.1; eps=1/6; N=12, 18, 24, 30. Pass for (a): |r_30 - r_24| < |r_24 - r_18| or < .02 for the lam < .8 lam_c; and |r_30| < .1 N lam.
+
+## Result of the first test: FAILED
+eps=1/6, all lam: remainder grows like N^2 (tau=.3, .4 lam_c: 86, 249, 546, 933 for N=12...30). Two reasons.
+ 1. Offset. The strands crossing the line n_3=c number l_1-|c|, so the centre of hbar is l_1/2 - avg|f_3|/2, not l_1/2 (mean drifted by -.038 N).
+ 2. Condition (T) is not enough. The force on the window can lift the window by a local step in the gas. By line tension this is favourable for lam > lam_r = sum over the sides s of the window of max_u l(u).s (u on the inner oval). At eps=1/6 lam_r is about 1.7 (tau=.3), 7 times smaller than lam_c. All values of lam in the test were above it.
+## Second test, registered before the run (macro2.py)
+Same prediction with the offset and |lam| < lam_max = min(lam_c, lam_r). tau=.3, eps=.5, N=16, 24, 32, 40 and tau=.5, eps=.4, N=20, 30, 40; t=.1. lam/lam_max = +-.2, +-.5, +-.8, and 1.6 as control.
+Pass: for |lam| <= .8 lam_max (i) between the two largest N the remainder changes by less than 10% or .02; (ii) its odd part at the largest N is below .02 (with t+.05: .05 lam N, i.e. about 8 at the largest lam); (iii) at 1.6 the remainder grows at least 1.5 times between the last two N.
