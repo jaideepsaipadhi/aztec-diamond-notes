@@ -117,4 +117,24 @@ E_l is trace class in the weighted space, analytic in l, and converges uniformly
 7. (Dents.) Theorem I-K ratios are bounded at l=L' by the same argument, so steps 2-3 apply to the damaged hexagon. QED
 **Tests.** alltwist.py (registered): the Laurent coefficients of C from N and N+1 on |q|=1. tau=.3, .45: difference 2e-10 ... 1e-5 at (9,10), and below the registered 1e-3 at (8,9). tau=.6 MISSED the threshold: 1.41e-3 at (8,9); it keeps falling, 4.7e-4 at (11,12) (alltwist2.out).
 Dent formula at l = 2.5i, 3i, 3: relative error 8e-6 ... 6e-4 (crossing) and 8e-9 ... 5e-8 (near) at N=10.
-**Not proved.** All computed c_j are >= 0 up to the finite-N error, which would mean: central height = local gas variable + independent discrete Gaussian. Only the generating-function identity is proved here.
+All computed c_j are >= 0 up to the finite-N error; proved in Theorem M below.
+
+# The height field near the centre: gas field plus an independent discrete Gaussian
+**Theorem M.** Let 0 < tau <= 1. Along each parity of N the field (h(f)-m_N), f in any finite set of faces near the centre, converges in law (exponentially fast) to
+  h(f) = L + Y(f),
+where Y is an integer-valued field determined by the infinite gas dimer measure (it does not depend on N or its parity), and L is INDEPENDENT of Y with exactly the law P(L=k) = e^{-(2 pi/tau)(k+z)^2}/Th_0(z), z = -t+N/2 (up to orientation and an integer). In the range of Theorem I, dents change only z.
+In particular C(l) of Theorem L is, up to e^{l integer}, the generating function of Y(f0), so its coefficients are >= 0.
+*Proof.*
+1. (Several faces.) For faces f_0,...,f_k near the centre and twists l_i with sum l, run finite cuts from f_i to f_0 and one cut with weight e^{l} from f_0 to the boundary. The finite cuts change K_l in finitely many entries near f_0, so E e^{sum l_i h(f_i)}/E e^{l h(f_0)} is a finite determinant in entries of K_l^{-1} near f_0. These converge exponentially fast to limits that do not see N
+ (Theorems H, L). Hence E e^{sum l_i (h(f_i)-m_N)} -> C(l_0,...,l_k) Th_l(z)/Th_0(z), C independent of the parity. In particular gradients (sum l_i = 0) have a limit law without z: the gas measure.
+2. (Averages.) Cov(h(f)-h(f'),h(g)) = O(e^{-c dist}) for neighbours f,f' far from g: write both as sums over cuts that keep away from each other; the kernel decays exponentially, and pairs far out contribute e^{-gap N}. So for sets S_M of M faces at mutual distances >= D, the averages A_M of h over S_M form a Cauchy sequence in L^2 of the limit law as D, M -> infinity;
+ the limit A does not depend on the sets.
+3. (A = a + integer.) e^{2 pi i A_M} = e^{2 pi i (A_M-h(g))}, g in S_M, is a function of the gradient near S_M. Take two sets far apart: both variables approximate e^{2 pi i A}, and their covariance tends to 0 by decay of correlations (the weights are periodic, so sets can be moved by periods). Hence |E e^{2 pi i A}|^2 = E|e^{2 pi i A}|^2 = 1 and e^{2 pi i A} is constant. Put L = A - a, a constant.
+4. (Generating function of A.) Give each face of S_M the twist l/M, cuts along one line, so that the weight on the cut grows in M small steps to e^{l}. Approximate inverse: for columns near the set K^{-1} times the gauge factor of the cut at the column, for the others P_l. A row at distance d from the column on the cut sees a wrong gauge by at most d|l|/M, so the error matrix is O(|l|/M) plus o(1/M) for the far columns (start them far enough out).
+ In d/dl log E e^{l A_M} = (1/M) sum_i <h(f_i)>, computed by the trace formula, the main term is gas densities (no l) plus the telescoped far part <k>_l + const. The correction is linear in the error matrix, i.e. l v_M with v_M independent of l, plus quadratic terms O(M^{-2}) on each of O(MD) cut edges, together O(D/M). Let M -> infinity (then D; or D fixed and large in step 2 first):
+   E e^{lA} = e^{a' l + v l^2/2} Th_l(z)/Th_0(z).
+5. (v = 0.) L is an integer, so E e^{lL} is 2 pi i-periodic; so is Th_l(z). Hence (a'-a) l + v l^2/2 changes by a constant in 2 pi i Z under l -> l+2 pi i for all l. This forces v = 0 and a'-a an integer. So L has the law stated.
+6. (Independence.) Let Phi = exp(sum mu_j h(g_j)) with sum mu_j = 0 be a gradient observable near f_0, and take S_M (and the cut) far from the g_j. Then E Phi e^{l A_M}/E e^{l A_M} is a finite determinant in entries of the twisted inverse near the g_j, which differ from the untwisted ones by O(e^{-c dist}). In the limit E Phi e^{lA} = E Phi E e^{lA}. So L is independent of all gradients.
+ Y(f) := h(f) - L = (h(f)-A) + a is a limit of gradient observables, hence independent of L, and does not see N. QED
+**Tests.** joint_blind.py (registered): exact joint law of the heights at distance d against L+Y_0, L+Y_d with Y_0,Y_d independent, N=12,13. TV at d=4: 7e-7 ... 3.4e-4. Dropping the common L: up to .11. Cov - Var L falls with d (d<=3). The registered decay (monotone in d, factor 5 from d=1 to 3) held for tau=.45 and FAILED for tau=.6
+(2.9e-3, 3.3e-3, 5.6e-4 for t=.15; factor 4.5 for t=.3): the correlation length is longer there. The theorem claims no rate, so this is a miss of my guess, not of the statement.

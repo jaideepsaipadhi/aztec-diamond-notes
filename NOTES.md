@@ -2669,4 +2669,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The restriction to small twists is gone (hexagon, tau <= 1; dents in the range of Theorem I): analytic Fredholm gives one good large real twist, convexity of log E e^{l h} bounds everything below it, three circles carries the exponential error over. Convergence in total variation, exponentially fast.
 * The local factor C is entire and the same for even and odd N. Registered test: passed for tau=.3, .45; tau=.6 missed the threshold (1.41e-3 against 1e-3 at N=8,9), still falling (4.7e-4 at 11,12).
 * The central height is log-concave at every N (four functions theorem).
-* Open: c_j >= 0 (independent local part). Numerically true.
+* c_j >= 0 (independent local part): numerically true here, proved in 12.68.
+
+## 12.68 The height field near the centre is gas field + independent discrete Gaussian (Theorem M, hexproof/PROOF.md)
+* h(f) = L + Y(f) jointly for all faces near the centre; L exactly discrete Gaussian, independent of Y; Y is local and does not see N. So c_j >= 0 (question left in 12.67) is proved. Dents change only the parameter of L.
+* Mechanism: averaged heights = L + constant; generating function e^{al+vl^2/2} times theta ratio; L integer => periodic => v = 0.
+* Registered joint test: structure confirmed (common part needed: .11 against 1e-5); the registered decay rate failed for tau=.6.
