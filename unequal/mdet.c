@@ -8,7 +8,7 @@ int main(int ac,char**av){ int B=ac>1?atoi(av[1]):300; int h[3]; if(fread(h,4,3,
  for(int q=0;q<nl;q++){ int H=lo+1; mpfr_t*A=malloc((size_t)H*W*sizeof(mpfr_t)); for(long i=0;i<(long)H*W;i++){ mpfr_init2(A[i],B); mpfr_set_zero(A[i],1);} mpfr_t**R=malloc(H*sizeof(void*)); for(int i=0;i<H;i++)R[i]=A+(size_t)i*W;  // R[i]: row j+i, entry t = column j+t
   int*st=calloc(n+1,sizeof(int)),*ix=malloc(z*sizeof(int)); for(int i=0;i<z;i++)st[r[i]+1]++; for(int i=0;i<n;i++)st[i+1]+=st[i]; int*f=malloc(n*sizeof(int)); for(int i=0;i<n;i++)f[i]=st[i]; for(int i=0;i<z;i++)ix[f[r[i]]++]=i;
   mpfr_t e,x,ld; mpfr_inits2(B,e,x,ld,(mpfr_ptr)0); mpfr_set_zero(ld,1); int s=1;
-  #define LOAD(slot,row,j) if((row)<n) for(int a=st[row];a<st[(row)+1];a++){ int i=ix[a]; mpfr_set_d(e,l[q],MPFR_RNDN); mpfr_mul_d(e,e,co[i],MPFR_RNDN); mpfr_exp(e,e,MPFR_RNDN); mpfr_mul_d(e,e,v[i],MPFR_RNDN); mpfr_add(R[slot][c[i]-(j)],R[slot][c[i]-(j)],e,MPFR_RNDN); }
+  #define LOAD(slot,row,j) if((row)<n) for(int a=st[row];a<st[(row)+1];a++){ int I_=ix[a]; mpfr_set_d(e,l[q],MPFR_RNDN); mpfr_mul_d(e,e,co[I_],MPFR_RNDN); mpfr_exp(e,e,MPFR_RNDN); mpfr_mul_d(e,e,v[I_],MPFR_RNDN); mpfr_add(R[slot][c[I_]-(j)],R[slot][c[I_]-(j)],e,MPFR_RNDN); }
   for(int i=0;i<H;i++) LOAD(i,i,0)
   for(int j=0;j<n;j++){ int m=n-j<H?n-j:H,p=0; for(int i=1;i<m;i++) if(mpfr_cmpabs(R[i][0],R[p][0])>0)p=i; if(p){ s=-s; mpfr_t*t=R[0];R[0]=R[p];R[p]=t; }
    if(mpfr_sgn(R[0][0])<0)s=-s; mpfr_abs(x,R[0][0],MPFR_RNDN); mpfr_log(x,x,MPFR_RNDN); mpfr_add(ld,ld,x,MPFR_RNDN);

@@ -31,3 +31,10 @@ So with d = average height of the gas region minus its limit shape value: d in Z
  **log Z_{N,d} = A_N - (2 pi/tau)(d + s(t))^2,** i.e. F_1'(0) = -(4 pi/tau) s(t) in this normalisation; in terms of the integer label k = d-c it is t, as before.
 Test (macro4.py): window with equal weight of the three classes, arithmetic of 300 bits. tau=.3, eps=.5, N=16, 24, 33, 40; tau=.5, eps=.4, N=30, 45, 60; t=.1 and .23. lam = +-.2, +-.5, +-.8 lam_max.
 Pass: all determinants positive; |mean - (c + DG mean)| < 1e-4 at the two largest N; |odd part of the remainder after subtracting c lam N| < .02; even part changes by < 10% between the last two N.
+
+## Third test: FAILED at the first series (tau=.3, N=16, 24): the formula for c is wrong
+mean-DG-c = -2.46e-3 at both sizes, odd remainder up to -.22. The arithmetic is right (300 bits, all determinants positive).
+Accurate values (cgas2.out; t=k/24, tau=.3, .4, .5) give the Fourier coefficients 2, -2, 2 times tau e^{-3 pi n tau}: a sign (-1)^{n+1} was missing.
+ **s(t) = tau sum_{n>=1} (-1)^{n+1} sin(6 pi n t)/sinh(3 pi n tau) = -(tau/6 pi) d/dt log theta_3(3t | 3 i tau).**
+## Fourth test, registered before the run
+Same program and criteria with this s; new values t=.07, .23 and tau=.35, .45 besides the old ones. Additional requirement: |mean-DG-c| < 1e-6 at the largest N of every series.

@@ -1,7 +1,7 @@
 """Third test of macro.md: window with equal weight of the three classes of faces, 300 bit determinants (mdet.c), constant c(t) from the formula."""
 import sys,subprocess
 import macro2 as M2; from macro2 import *
-def cth(t,tau): return t-tau*sum(math.sin(6*math.pi*n*t)/math.sinh(3*math.pi*n*tau) for n in range(1,12))
+def cth(t,tau): return t-tau*sum((-1)**(n+1)*math.sin(6*math.pi*n*t)/math.sinh(3*math.pi*n*tau) for n in range(1,12))
 def runm(N,lams):
     X=Hex(Hx(tau,t),(N,)*3); m=int(round(eps*N)); co={}; fc=[(a,b,-a-b) for a in range(-m,m+1) for b in range(-m,m+1) if abs(a+b)<=m]; cl=[(f[1]+2*f[2])%3 for f in fc]; nc=[cl.count(k) for k in range(3)]; off=0
     for f,k in zip(fc,cl):
