@@ -12,6 +12,10 @@ def T(a,tau,jm=7):
     th,f,d2,nm,_=crit(a,tau); e1=math.exp(float(logEh(np.array([1.]),tau)[0])); G=[1.]; 
     for j in range(jm): G.append(G[-1]*math.gamma(j+1))
     return np.array([G[j]**2*(2*np.pi)**-j*(e1**2*abs(d2))**(-j*j)*np.exp(-2*f*j) for j in range(jm+1)]),th,f,d2,e1
+def T2(a,tau,jm=7):     # corrected: one Selberg integral (the points near th+1 are the images of the points near th)
+    th,f,d2,nm,_=crit(a,tau); e1=math.exp(float(logEh(np.array([1.]),tau)[0])); G=[1.]
+    for j in range(jm): G.append(G[-1]*math.gamma(j+1))
+    return np.array([G[j]*(2*np.pi)**(-j/2)*(2*e1**2*abs(d2))**(-j*j/2)*np.exp(-2*f*j) for j in range(jm+1)]),th,f,d2,e1
 if __name__=='__main__':
     for tau in (.3,.4,.5):
         for n in (8,12,16,20,24,30):

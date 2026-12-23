@@ -8,3 +8,6 @@
 **Status of the derivation:** heuristic. In particular the constant (2 pi)^{-j} assumes that the l-free factor in the trace formula is a Cauchy kernel with residue 1 and the same prime form.
 **Test.** Sides (n,n,m): tau=.5, n=20, m=32,34,36 and n=28, m=44,46,48; tau=.4, n=12, m=20,22,24 and n=16, m=26,28,30. Faces = nearest to the gas centres of the genus 2 curve. t=.05,.2,.4,.7. Predicted weights: pinch_blind.py ... table.
  PASS: with one global choice of the exchange, total variation (max over t) below .03 in all 12 cases; and in the 8 cases where weight(0) < .95 the one-gas law is at least 5 times worse. The two-gas law is reported for comparison, without a criterion.
+
+**Result (pinch_blind.out): FAILED.** Error above .03 (max over t) in all 12 cases; the one-gas criterion fails too. The two-gas law was accurate in all 12 cases (.0001-.016).
+What was wrong: the points near th+1 are not independent of the points near th; there is one Selberg integral, not two. The first weight scales like N^{-1/2}, not N^{-1}. Corrected formula: pinch2.md.
