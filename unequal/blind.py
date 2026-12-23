@@ -1,6 +1,6 @@
 """Registered test of README.md."""
 import sys,numpy as np
-sys.path.insert(0,'../hexproof'); sys.argv=['x']
+sys.path.insert(0,'../hexproof'); TAU=float(sys.argv[1]) if len(sys.argv)>1 and sys.argv[1][:1] in '0.1' else 0
 from hexinv import Hx,AL
 p=np.array([7/6,1/2,11/6]); q=np.array([1/6,3/2,5/6])
 def logdet(h,A,B,ls):
