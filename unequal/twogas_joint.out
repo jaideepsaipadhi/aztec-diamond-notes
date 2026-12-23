@@ -1,0 +1,5 @@
+RES tau 0.3 t 0.1 min |C| 1.000
+RES  N 8 m 9 points 4 misfit 0.0000 Q11 0.4104 Q22 1.8875 Q12 -1.5706 z [-0.419  0.323] | most negative G/max -5e-06, imag 3e-15 | TV from independent 0.013
+RES  N 12 m 15 points 4 misfit 0.0000 Q11 1.7764 Q22 0.1118 Q12 -1.8944 z [0.008 0.132] | most negative G/max -4e-06, imag 3e-15 | TV from independent 0.005
+    raise LinAlgError("Singular matrix")
+numpy.linalg.LinAlgError: Singular matrix
