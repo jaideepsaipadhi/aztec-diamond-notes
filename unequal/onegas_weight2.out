@@ -1,0 +1,12 @@
+tau 0.3 a (1, 1, 1) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -4.21e-02, length 0.077, th 1.447 -> 1.607 | chords with larger values, all leaving G: 8000
+tau 0.3 a (1, 1, 0.8) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -4.47e-02, length 0.048, th 1.740 -> 1.880 | chords with larger values, all leaving G: 8000
+tau 0.3 a (1, 1, 0.765) sign changes 2 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = 2.52e-02, length 1.075, th 0.853 -> 1.850 | chords with larger values, all leaving G: 0
+tau 0.3 a (1, 0.9, 0.8) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -4.33e-02, length 0.147, th 1.960 -> 1.778 | chords with larger values, all leaving G: 8000
+tau 0.3 a (1, 0.8, 0.7) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -3.79e-02, length 0.066, th 0.795 -> 0.947 | chords with larger values, all leaving G: 8000
+tau 0.3 a (1, 1, 1.4) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -3.49e-02, length 0.104, th 0.628 -> 0.467 | chords with larger values, all leaving G: 8000
+tau 0.3 a (1, 1, 1.6) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -3.02e-02, length 0.051, th 1.485 -> 1.622 | chords with larger values, all leaving G: 7000
+tau 0.6 a (1, 1, 1) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -1.27e-02, length 0.034, th 0.557 -> 0.470 | chords with larger values, all leaving G: 7000
+tau 0.6 a (1, 1, 0.9) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -1.74e-02, length 0.053, th 0.222 -> 0.110 | chords with larger values, all leaving G: 8000
+tau 0.6 a (1, 0.95, 0.88) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -1.87e-02, length 0.047, th 0.805 -> 0.910 | chords with larger values, all leaving G: 8000
+tau 0.9 a (1, 1, 1) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -5.45e-03, length 0.038, th 1.468 -> 1.558 | chords with larger values, all leaving G: 8000
+tau 0.9 a (1, 0.98, 0.96) sign changes 6 | worst chord inside the gas: (c(y)-c(x)-d)/|x-y| = -3.95e-03, length 0.037, th 0.543 -> 0.457 | chords with larger values, all leaving G: 7000

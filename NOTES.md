@@ -2919,3 +2919,8 @@ Theorem DD is now a complete candidate proof for two equal sides, Phi_3 >= -eps 
 
 ### 12.115 Hostile read of the threshold chain
 unequal/REFEREE_THRESHOLD.md. One labelling error corrected (f_1, f_2 exchanged in STEP4.md, with the charts of Lemma 9); a missing argument added in step 3 (the contour shift does not cross the pole of H); the bound of (1+gB)^{-1} is now a localisation argument, checked numerically; the propagation to all L needs eps small against kappa. No step was found false after 12.113. The read was done by the author of the proofs.
+
+### 12.116 One gas region for all shapes: reduction to one inequality
+unequal/ONEGAS_ALL.md. Because F_x(u)-F_x(u+1) = 2F(u) for every x, six sign changes of F force at least four critical points of F_x on the inner oval for every x (Lemma 12, proved). So the one-gas structure holds for all shapes up to the threshold, also with three different sides.
+The law itself (Theorem FF) is reduced to inequality (W) on the boundary of the gas region. Test: true in 98 of 98 random shapes with six sign changes, false in 236 of 236 with two. Not proved.
+Positivity of the eigenvalues of M_L for unequal sides: no proof found; not needed near the threshold.

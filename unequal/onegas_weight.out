@@ -1,0 +1,15 @@
+tau 0.3 a (1, 1, 1) | sign changes 6 lowest max 1.0540 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0285 | det sign share 1.00
+tau 0.3 a (1, 1, 0.8) | sign changes 6 lowest max 0.1455 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0258 | det sign share 1.00
+tau 0.3 a (1, 1, 0.74) | sign changes 2 lowest max -0.1271 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.2457 | det sign share 1.00
+tau 0.3 a (1, 0.9, 0.8) | sign changes 6 lowest max 0.3262 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0267 | det sign share 1.00
+tau 0.3 a (1, 0.8, 0.75) | sign changes 6 lowest max 0.2943 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0267 | det sign share 1.00
+tau 0.3 a (1, 0.8, 0.7) | sign changes 6 lowest max 0.0692 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0253 | det sign share 1.00
+tau 0.3 a (1, 1, 1.4) | sign changes 6 lowest max 0.4390 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0313 | det sign share 1.00
+tau 0.6 a (1, 1, 1) | sign changes 6 lowest max 0.2378 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0450 | det sign share 1.00
+tau 0.6 a (1, 1, 0.9) | sign changes 6 lowest max 0.0453 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0375 | det sign share 1.00
+tau 0.6 a (1, 0.95, 0.88) | sign changes 6 lowest max 0.0506 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0377 | det sign share 1.00
+tau 0.6 a (1, 0.9, 0.8) | sign changes 2 lowest max -0.0553 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.1416 | det sign share 1.00
+tau 0.6 a (1, 1, 0.7) | sign changes 2 lowest max -0.3397 | least number of critical points on the oval over x: 2 | sup (c(y)-c(x)-d)/|x-y| = 9.8086 | det sign share 1.00
+tau 0.9 a (1, 1, 1) | sign changes 6 lowest max 0.0576 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0236 | det sign share 1.00
+tau 0.9 a (1, 0.98, 0.96) | sign changes 6 lowest max 0.0257 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.0209 | det sign share 1.00
+tau 0.9 a (1, 1, 0.9) | sign changes 2 lowest max -0.0478 | least number of critical points on the oval over x: 4 | sup (c(y)-c(x)-d)/|x-y| = 0.2161 | det sign share 1.00
