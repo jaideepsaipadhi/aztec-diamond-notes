@@ -32,4 +32,4 @@ Candidate proof, read only inside the project. a_1 = a_2, shape fixed beyond the
 
 ## 5. Not covered
  * (Covered now, up to a uniformity statement: F(th)/N -> 0, -F(th) >> log N. See MATCHING_HYP.md.)
- * Unequal sides: G is not positive on gamma; one would need a Riemann-Hilbert or steepest descent argument on a curved arc.
+ * Unequal sides: G is not positive on gamma; one would need a Riemann-Hilbert or steepest descent argument on a curved arc. (Update: RH_MATCHING.md.)

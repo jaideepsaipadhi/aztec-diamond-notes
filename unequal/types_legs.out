@@ -1,0 +1,20 @@
+legs to the inner oval / sign of F on O_1: {(0, 'F has one sign on O_1'): 43, (1, 'F changes sign on O_1'): 37}
+near the inner oval, Im c0 = (1-eps) tau/2: share of Re c0 in [0,1) of type A, and the type-B intervals
+  tau 0.3 eps 0.7 share A 0.750 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.038
+  tau 0.3 eps 0.5 share A 0.800 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.029
+  tau 0.3 eps 0.3 share A 0.900 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.013
+  tau 0.3 eps 0.1 share A 0.950 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.004
+  tau 0.3 eps 0.03 share A 1.000 | distance of type B points from the nearest of 0, 1/3, 2/3: max -
+  tau 0.3 eps 0.01 share A 1.000 | distance of type B points from the nearest of 0, 1/3, 2/3: max -
+  tau 0.6 eps 0.7 share A 0.450 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.088
+  tau 0.6 eps 0.5 share A 0.600 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.062
+  tau 0.6 eps 0.3 share A 0.750 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.038
+  tau 0.6 eps 0.1 share A 0.950 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.004
+  tau 0.6 eps 0.03 share A 1.000 | distance of type B points from the nearest of 0, 1/3, 2/3: max -
+  tau 0.6 eps 0.01 share A 1.000 | distance of type B points from the nearest of 0, 1/3, 2/3: max -
+  tau 1.0 eps 0.7 share A 0.200 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.129
+  tau 1.0 eps 0.5 share A 0.350 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.104
+  tau 1.0 eps 0.3 share A 0.600 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.062
+  tau 1.0 eps 0.1 share A 0.900 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.013
+  tau 1.0 eps 0.03 share A 0.950 | distance of type B points from the nearest of 0, 1/3, 2/3: max 0.004
+  tau 1.0 eps 0.01 share A 1.000 | distance of type B points from the nearest of 0, 1/3, 2/3: max -

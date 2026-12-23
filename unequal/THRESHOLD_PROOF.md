@@ -1,4 +1,5 @@
 # Theorem GG: the threshold for all shapes
+**Exception:** "all shapes" means all marginal shapes with (S0). This excludes the shapes whose two smaller half-widths are equal, where the critical point th is degenerate at the threshold; see RH_MATCHING.md, section 4.
 Candidate proof, read only inside the project. It rests on ONEGAS_PROOF.md (Theorem FF, A1, A2, part B), THRESHOLD_ALL.md (Lemmas 17, 18), THRESHOLD.md (Lemmas 4, 5) and STEP4.md (Lemmas 10, 11). For two equal sides it gives a second proof of Theorems CC, DD in the window, and removes the restriction to gas points near the neck.
 
 **Setting.** a^{(N)} -> a, a marginal ((S0): the lowest of the three maxima of F on O is 0, at th, nondegenerate; the other two positive). F(th) >= -C log N for the actual half-widths. Any three sides, any tau > 0. G = gas region of the marginal shape. By Lemma 17 the weight inequality is strict except on the segment [T,-T], F'(th) = 0 = T.l'(th).
