@@ -18,7 +18,9 @@ class G1:
     def model(s): return s.w
 class G2:
     def __init__(s): s.f=F2(**PAR); s.ang=s.f.ang; s.t=s.f.t; s.uu=s.f.Aab; s.Y=s.f.Y; s.k=s.f.k; s.wt=s.f.w
-    def E(s,x,u): return s.f.E(x,u)
+    def E(s,x,u):      # vectorised version of genus2.F2.E
+        if np.ndim(u): return s.f.E(x,u)
+        a,b,c,d=s.f.half[:,0,0],s.f.half[:,0,1],s.f.half[:,1,0],s.f.half[:,1,1]; gx=(a*x+b)/(c*x+d); gu=(a*u+b)/(c*u+d); return (u-x)*np.prod((x-gu)*(u-gx)/((x-gx)*(u-gu)))
     def imu(s,q): return np.array([-np.sum(np.log(np.abs((q-c[:,1])/(q-c[:,0]))))/(2*np.pi) for c in s.f.cos])
     def oval(s,i,n=60): return s.f.c[i]+s.f.r[i]*np.exp(2j*np.pi*(np.arange(n)+.3)/n)
     def model(s): return Kf(s.f)
@@ -27,11 +29,12 @@ def th(g,z): return (g.wt*np.cos(2*np.pi*g.k@z)).sum()
 def zn(g,n): return -g.t+n*(g.uu[2]-g.uu[1])
 def pred(g,z,q,x,y): return -(np.angle(g.E(g.ang[x],q))-np.angle(g.E(g.ang[y],q)))/np.pi+(L(g,z-g.uu[x]+g.uu[y])-L(g,z))@g.imu(q)/np.pi
 def mean(g,z): Yi=np.linalg.inv(g.Y); v=g.k+z; w=np.exp(-np.pi*np.einsum('ai,ij,aj->a',v,Yi,v)); return (g.k*w[:,None]).sum(0)/w.sum()
-def crit(g,X,Y):
+def crit(g,X,Y,u0=None):
     c=(X,-(1-Y),1-X,-Y); h=1e-5; f=lambda u:sum(ci*(np.log(g.E(x,u+h)/g.E(x,u))-np.log(g.E(x,u-h)/g.E(x,u))) for ci,x in zip(c,g.ang))/(2*h)
     rng=np.random.default_rng(1)
-    for _ in range(300):
-        if isinstance(g,G1): u=rng.random()+1j*rng.random()*g.Y[0,0]/2
+    for att in range(300 if u0 is None else 3):
+        if att==0 and u0 is not None: u=u0
+        elif isinstance(g,G1): u=rng.random()+1j*rng.random()*g.Y[0,0]/2
         else: u=rng.uniform(-4,4)+1j*rng.uniform(.02,4)
         for _ in range(60):
             d=(f(u+1e-4)-f(u-1e-4))/2e-4; s=f(u)/d; u=u-s*min(1,.2/abs(s))

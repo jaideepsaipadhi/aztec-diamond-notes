@@ -1,0 +1,6 @@
+RES G1 points [(0.5, 0.12), (0.12, 0.5), (0.5, 0.88), (0.25, 0.25), (0.75, 0.75), (0.75, 0.25)]
+RES  n 12 pointwise 0.321 0.350 0.212 0.491 0.431 0.106 | max*sqrt n 1.70, rms*sqrt n 1.19
+RES  n 24 pointwise 0.218 0.037 0.030 0.158 0.076 0.457 | max*sqrt n 2.24, rms*sqrt n 1.08
+RES  n 48 pointwise 0.163 0.027 0.068 0.103 0.060 0.056 | max*sqrt n 1.13, rms*sqrt n 0.63
+RES  n 72 pointwise 0.089 0.015 0.009 0.070 0.026 0.079 | max*sqrt n 0.76, rms*sqrt n 0.49
+RES  n 96 pointwise 0.077 0.009 0.028 0.028 0.033 0.174 | max*sqrt n 1.71, rms*sqrt n 0.79

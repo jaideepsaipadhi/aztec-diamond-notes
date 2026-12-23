@@ -1,0 +1,6 @@
+a_n^2 genus 2, n 12 exact 0.224676 formula 0.224721
+a_n^2 genus 2, n 24 exact 4.450679 formula 4.452234
+pair 0 best single-circle representation: residual 6.6e-02 (0, 0, -1) next 6.6e-02
+pair 1 best single-circle representation: residual 2.4e-16 (0.8, 0.45, 1) next 6.0e-16
+pair 2 best single-circle representation: residual 2.2e-16 (0.2, 0, 1) next 4.5e-16
+pair 3 best single-circle representation: residual 4.4e-16 (0.2, 0, 1) next 4.7e-16

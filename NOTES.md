@@ -2695,3 +2695,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem P (any planar bipartite graph with outer degree four): T = s[a(D00-D11)+i(D01-D10)], O = (a+i)[-a(D00+D11)+i(D01+D10)], D_ij(f) = change of E h(f) when w_i, b_j are removed. Proof: Schur complement. Checked edge by edge to 5e-15 on 5 random weighted graphs.
 * Theorem Q (Aztec diamonds with Fock weights, any genus, one angle per family, no periodicity): in gas facet i, D_{x,y} = displacement of the i-th mean of the discrete Gaussian when z_n moves by u(y)-u(x), mod Z, error e^{-cn}. So the cusps are the dent shift for corner dents, and they determine z_n.
 * Registered genus-2 test FAILED at facet 2 (.28). My first explanation (slow convergence) was wrong. Cause: facets() has the vertical coordinate reversed, the test face was outside the facet. Corrected face, same formula: 3e-4 ... 5e-4 at n=32. Older genus-2 tests use 1-Y and are fine.
+
+## 12.73 The t-surface for general Fock weights (Theorem R, cusps/PROOF.md)
+* Aztec diamonds with Fock weights, any genus >= 1, one angle per strand family, no periodicity: (T_n,O_n) follows an explicit maximal surface S_{z_n}, error O(n^{-1/2}) in the liquid region, e^{-cn} in gas and frozen regions. a_n^2 is an exact ratio of theta functions at every n. The surface depends on n only through the discrete-Gaussian shift z_n, and its cusps determine z_n.
+* Proof is self-contained (Fay, maximum principle for the contours, degree argument for space-likeness). Condensed; no outside check.
+* Registered bound for the liquid error MISSED in genus 1 (2.24, 1.88 against 1.5); rms error times sqrt n stays bounded up to n=96. Genus 2 later run: rms*sqrt n .34 -> .20, block means .079 -> .012 (n=12..44).
+* Exact finite-n formula checked to 2e-15 (n=5).

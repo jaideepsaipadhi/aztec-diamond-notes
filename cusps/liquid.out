@@ -1,0 +1,9 @@
+genus 1 oval 0 formula on the oval: spread 4e-16, against gas formula 4e-16
+liquid points [(0.5, 0.12), (0.12, 0.5), (0.5, 0.88), (0.25, 0.25), (0.75, 0.75), (0.75, 0.25)]
+genus 1 n 12 errors 0.321 0.350 0.212 0.491 0.431 0.106 | max*sqrt(n) 1.70 median 0.3356 | -a_n^2 exact -0.27864532 formula -0.27864532
+genus 1 n 16 errors 0.149 0.162 0.205 0.365 0.198 0.220 | max*sqrt(n) 1.46 median 0.2014 | -a_n^2 exact -0.27864532 formula -0.27864532
+genus 1 n 20 errors 0.109 0.188 0.069 0.245 0.096 0.319 | max*sqrt(n) 1.43 median 0.1485 | -a_n^2 exact -0.27864532 formula -0.27864532
+genus 1 n 28 errors 0.183 0.044 0.017 0.109 0.018 0.356 | max*sqrt(n) 1.88 median 0.0763 | -a_n^2 exact -0.27864532 formula -0.27864532
+genus 1 n 36 errors 0.212 0.024 0.035 0.105 0.108 0.023 | max*sqrt(n) 1.27 median 0.0697 | -a_n^2 exact -0.27864532 formula -0.27864532
+genus 2 oval 0 formula on the oval: spread 1e-05, against gas formula 7e-06
+genus 2 oval 1 formula on the oval: spread 1e-05, against gas formula 5e-06
