@@ -19,3 +19,15 @@ eps=1/6, all lam: remainder grows like N^2 (tau=.3, .4 lam_c: 86, 249, 546, 933 
 ## Second test, registered before the run (macro2.py)
 Same prediction with the offset and |lam| < lam_max = min(lam_c, lam_r). tau=.3, eps=.5, N=16, 24, 32, 40 and tau=.5, eps=.4, N=20, 30, 40; t=.1. lam/lam_max = +-.2, +-.5, +-.8, and 1.6 as control.
 Pass: for |lam| <= .8 lam_max (i) between the two largest N the remainder changes by less than 10% or .02; (ii) its odd part at the largest N is below .02 (with t+.05: .05 lam N, i.e. about 8 at the largest lam); (iii) at 1.6 the remainder grows at least 1.5 times between the last two N.
+
+## Result of the second test: FAILED as registered, with an identified reason
+Double precision was not enough (negative determinants); repeated in quadruple precision (qdet.c, macro3.py). Even part of the remainder bounded (tau=.5: .264, .279, .289, .289 for N=20...50; tau=.3: .546, .572 for N=16, 24), growth above lam_max: condition (i) and (iii) met where the arithmetic is valid. Quadruple precision fails at tau=.3, N>=32 and tau=.5, N=60 (signs).
+Condition (ii) FAILS: the odd part is c lam N with a constant c = .065 (tau=.3), .0913 (tau=.5): the heights of the gas region, averaged over a window, lie on Z-l_1/2+c, not Z-l_1/2.
+## The constant c. Third test, registered before macro4.py was run
+Found from cgas.out (20 values, window with slightly unequal numbers of the three classes of faces, agreement 1-5%):
+ c(t) = t - s(t),  s(t) = tau sum_{n>=1} sin(6 pi n t)/sinh(3 pi n tau) = (tau/2 pi) * average over r=0,1,2 of (log theta_4)'(t+r/3 | i tau).
+ s has period 1/3 (translation of the weights by a face), t has not.
+So with d = average height of the gas region minus its limit shape value: d in Z - l_1/2 + c(t), and
+ **log Z_{N,d} = A_N - (2 pi/tau)(d + s(t))^2,** i.e. F_1'(0) = -(4 pi/tau) s(t) in this normalisation; in terms of the integer label k = d-c it is t, as before.
+Test (macro4.py): window with equal weight of the three classes, arithmetic of 300 bits. tau=.3, eps=.5, N=16, 24, 33, 40; tau=.5, eps=.4, N=30, 45, 60; t=.1 and .23. lam = +-.2, +-.5, +-.8 lam_max.
+Pass: all determinants positive; |mean - (c + DG mean)| < 1e-4 at the two largest N; |odd part of the remainder after subtracting c lam N| < .02; even part changes by < 10% between the last two N.
