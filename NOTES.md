@@ -2844,3 +2844,10 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Relaxation: inside a gas region the interface may leave the cell, because the jump between two charts solves K u=0 everywhere.
 * Exhaustive test on 27 blocked shapes: 89322 gas points, 2576 contacts with a strip, no cut. (J1) stays unproved.
 * Tried without result: counting argument along the segment from x' to x (the levels c- and c+ cross zero in a way that the count allows); propagation of the bound from the edge of the gas region (needs the same false inequality between edge points).
+
+## 12.103 Two-gas law: a complete candidate proof (unequal/THEOREM_BB.md)
+* The local terms of order 1 on "bad" interfaces are solutions of K u=0 and can be subtracted; done consistently ("minimal linking") the conditions (T), (T') are not needed.
+* The partition with routings follows from a compactness argument. The centre is as in Theorem AA.
+* What remains is one inequality on a segment in each gas region. It holds near a cusp (Lemma 2, proved; checked on 1280 segments, ratio <= .45), and such cusps always exist (Lemma 1).
+* Refuted on the way: "P' n Q is connected" (0 of 113).
+* Status: written once, not re-read, Lemmas 3 and 4 not tested. Still to be called a conjecture.

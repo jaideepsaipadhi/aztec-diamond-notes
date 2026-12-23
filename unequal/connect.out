@@ -1,0 +1,4 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) interface points 34 | y=x: bad gaps 32 connected 0 | y!=x on the same ray: bad gaps 34 connected 0 | distances of the unconnected [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04]
+RES tau 0.65 a (1.5, 1.5, 1.0) interface points 35 | y=x: bad gaps 23 connected 0 | y!=x on the same ray: bad gaps 25 connected 0 | distances of the unconnected [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04]
+RES tau 0.4 a (2.0, 1.75, 1.25) interface points 30 | y=x: bad gaps 28 connected 0 | y!=x on the same ray: bad gaps 34 connected 0 | distances of the unconnected [0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.05]
+RES tau 0.5 a (1.375, 1.375, 1.0) interface points 32 | y=x: bad gaps 30 connected 0 | y!=x on the same ray: bad gaps 35 connected 0 | distances of the unconnected [0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03]
