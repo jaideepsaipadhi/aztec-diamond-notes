@@ -2805,3 +2805,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The twist is produced by the contours: level curves can pass a hole on two sides, the two versions differ by an exponentially small loop times (e^l-1), and one turn round a gas region gives the factor e^l.
 * The trace then gives the two-dimensional discrete Gaussian with Q and z. Every step of the two-gas law now has an argument; four points are not written in detail, and nothing in steps 2-4 has been re-read.
 * Numerical test of the twisted formula: 4-8 times better than no twist in 5 of 6 cases, inconclusive in one.
+
+## 12.96 Hostile read of step 4: an error (unequal/KERNEL2.md, end)
+* The twisted approximate inverse has local terms of order 1 along the whole routing lines, not only near the gas centres. Step 4 had overlooked them.
+* Repaired for one hole at a time (Lemma I: a distance d from the inner oval, a weight that is strictly Lipschitz for it, every line drawn twice). Numerically a common weight for both holes exists on samples in four cases.
+* Real gap: chart interfaces with a twist. The simple weight argument fails there in two of four cases. The two-gas law stays a conjecture; the blind test and the untwisted inverse are not affected.

@@ -1,0 +1,8 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 1 centre [ 1.21 -1.21  0.  ] | p-cells round the gas region: ['B12', 'side', 'B12', 'A1', 'side', 'A1'] | q-cells: ['a0', 'side', 'a0', 'b02', 'side', 'b02']
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 2 centre [-1.21  1.21 -0.  ] | p-cells round the gas region: ['B02', 'side', 'B02', 'A0', 'side', 'A0'] | q-cells: ['a1', 'side', 'a1', 'b12', 'side', 'b12']
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 1 centre [ 1.67 -1.4  -0.27] | p-cells round the gas region: ['B12', 'side', 'B12', 'A1'] | q-cells: ['a0', 'side', 'a0', 'b02']
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 2 centre [-1.67  1.4   0.27] | p-cells round the gas region: ['B02', 'A0', 'side', 'A0'] | q-cells: ['a1', 'b12', 'side', 'b12']
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 1 centre [ 1.15 -1.15  0.  ] | p-cells round the gas region: ['B12', 'A1'] | q-cells: ['a0', 'b02']
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 2 centre [-1.15  1.15 -0.  ] | p-cells round the gas region: ['B02', 'A0'] | q-cells: ['a1', 'b12']
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 1 centre [ 2.17 -1.6  -0.57] | p-cells round the gas region: ['B12', 'A1', 'A0'] | q-cells: ['a0', 'b02']
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 2 centre [-2.17  1.6   0.57] | p-cells round the gas region: ['B02', 'A0'] | q-cells: ['a1', 'a0', 'b12']

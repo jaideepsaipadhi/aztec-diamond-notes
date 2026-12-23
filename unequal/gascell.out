@@ -1,0 +1,12 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 1 gas points 163 | centre x* [ 1.2 -1.2  0. ] gap 0.216 lam-c+ -0.124, c--lam -0.093 | over the region: min(lam-c+) -0.315, min(c--lam) -0.280
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 2 gas points 163 | centre x* [-1.2  1.2  0. ] gap 0.216 lam-c+ -0.093, c--lam -0.124 | over the region: min(lam-c+) -0.280, min(c--lam) -0.315
+RES tau 0.5 a (1.5, 1.5, 1.0) oval 1 gas points 111 | centre x* [ 1.2 -1.2  0. ] gap 0.139 lam-c+ -0.081, c--lam -0.057 | over the region: min(lam-c+) -0.230, min(c--lam) -0.204
+RES tau 0.5 a (1.5, 1.5, 1.0) oval 2 gas points 111 | centre x* [-1.2  1.2  0. ] gap 0.139 lam-c+ -0.057, c--lam -0.081 | over the region: min(lam-c+) -0.204, min(c--lam) -0.230
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 1 gas points 54 | centre x* [ 1.15 -1.15  0.  ] gap 0.066 lam-c+ -0.041, c--lam -0.024 | over the region: min(lam-c+) -0.152, min(c--lam) -0.133
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 2 gas points 54 | centre x* [-1.15  1.15  0.  ] gap 0.066 lam-c+ -0.024, c--lam -0.041 | over the region: min(lam-c+) -0.133, min(c--lam) -0.152
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 1 gas points 154 | centre x* [ 1.67 -1.4  -0.27] gap 0.279 lam-c+ -0.110, c--lam -0.169 | over the region: min(lam-c+) -0.377, min(c--lam) -0.400
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 2 gas points 154 | centre x* [-1.67  1.4   0.27] gap 0.279 lam-c+ -0.169, c--lam -0.110 | over the region: min(lam-c+) -0.400, min(c--lam) -0.377
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 1 gas points 135 | centre x* [ 2.17 -1.6  -0.57] gap 0.294 lam-c+ -0.050, c--lam -0.244 | over the region: min(lam-c+) -0.310, min(c--lam) -0.456
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 2 gas points 135 | centre x* [-2.17  1.6   0.57] gap 0.294 lam-c+ -0.244, c--lam -0.050 | over the region: min(lam-c+) -0.456, min(c--lam) -0.310
+RES tau 0.5 a (1.375, 1.375, 1.0) oval 1 gas points 175 | centre x* [ 1.01 -1.01  0.  ] gap 0.158 lam-c+ -0.089, c--lam -0.069 | over the region: min(lam-c+) -0.262, min(c--lam) -0.239
+RES tau 0.5 a (1.375, 1.375, 1.0) oval 2 gas points 175 | centre x* [-1.01  1.01  0.  ] gap 0.158 lam-c+ -0.069, c--lam -0.089 | over the region: min(lam-c+) -0.239, min(c--lam) -0.262

@@ -128,6 +128,7 @@ P' = component of {F_x < h1} on S (doubled), Q = component of {F_y > h2}, h = h2
  So a component P' or Q that swallows a whole oval O_j cannot be used for Stokes' theorem as above. Levels have to stay below the maximum of F_x on that oval, or the terms k of the theta series have to be treated one by one, each with its own saddle (as in the dents section of ../hexproof). Open.
 
 # Step 4: the twisted matrix and the two-gas law
+(CORRECTED at the end of this file, "Hostile read of step 4": the paragraph "Error matrix" overlooks local terms on the routing lines and interfaces.)
 K_l: weights e^{+-l_j} on a cut from the gas centre f_j to the side, l=(l_1,l_2) real or complex, small. Kernel kappa_l = Th_{S,l}(z+D)/Th_{S,l}(z) * h h/Th_odd(D). Multipliers: 1 along V_1,V_2 as before (each term k of the series has the same one), e^{-l_j} along O_j (up to orientation), a sign round c_0.
 **Routing.** P_l(b,w) = double integral of the same integrand over dP_i(x) and dQ_k(y), the level curves at c+(x), c-(y) (doubled), not over small circles. For l=0 this is the same as before. For l != 0 a contour that has to pass an oval O_j can do so on two sides, and the two versions differ.
  Let nu_j, mu_j be the minimum and maximum of F_x on O_j. For b in chart i:
@@ -150,3 +151,28 @@ K_l: weights e^{+-l_j} on a cut from the gas centre f_j to the side, l=(l_1,l_2)
  There is now an argument for every step of the two-gas law. It is NOT yet a proof that I would sign:
  (1) two standard expansions at the centre are not written; (2) the partition with routings (analogue of Lemma G) is described, not proved in detail; (3) Lemma H has to be repeated for the routing rows and with the factor e^{l}; (4) the local analysis at f_1, f_2 is only referred to Theorem H.
  And no part of steps 2-4 has had a critical re-reading.
+
+# Hostile read of step 4 (first pass): an error, a repair for one hole, and what stays open
+**Error.** Step 4, "Error matrix", took only the double part into account when the routing is changed, and dealt with the local part only near f_j. That is wrong. When the factor of the loop V through the maximum of O_j is changed from 1 to e^l, the row also contains (e^l-1) times the local integral over V, if V crosses the contour of the column. This is about e^{N nu(x,y)}, with
+   nu(x,y) = min over the inner oval of H = sum_l (y-x)_l log|E(al_l,.)|,
+ so it is of order 1 for columns next to the routing line, at ANY distance from f_j. Lemma H does not cover it (it assumes the untwisted kernel). The same can happen at a chart interface i|j when both contours touch the same hole.
+**Lemma I (one hole).** Put d(x,y) = -nu(x,y).
+ (a) d(x,y) >= const |x-y|, const > 0.
+ (b) phi = (1-s) max_{O_j} F + s min_{O_j} F, 0<s<1, satisfies phi(x)-phi(y) <= (1-delta) d(x,y) on compact sets, delta > 0.
+ (c) On a compact piece of routing line where max_{O_j} F_x > c-(x), and s small: c- < phi < max_{O_j} F.
+*Proof.* (a) The mean of log|E(al,.)| over the inner oval does not depend on the real number al, and sum (y-x)_l = 0: H has mean 0 there. It is not constant for x != y, so nu < 0. nu depends only on y-x and is homogeneous of degree 1.
+ (b) max F_x - max F_y <= d with equality only if the maximum point of F_x is a minimum point of H; min F_x - min F_y <= d with equality only if the minimum point of F_y is a minimum point of H and also the minimum point of F_x. H has only one minimum on the oval, and the maximum and minimum points of F_x differ. So not both equalities hold. The same for derivatives (d and phi are homogeneous resp. piecewise smooth); compactness gives delta.
+ (c) c- < max on the piece; take s small. QED
+**Repair of the routing rows of one hole.** Draw every routing line twice, as L and L', disjoint except at f_j. For a column w on L use the approximate inverse whose routing changes on L', and conversely. Each such column is legitimate: for fixed w the lines may be placed anywhere in the region where both routings are available. Then a row on L' and a column on L are at distance >= const max(r,r'), r = distance to f_j.
+ With the weight phi of the lemma the local part is <= e^{-delta N d(x,y)}, i.e. e^{-const r}, and the double part is <= e^{N(c-(y)-phi(y))} e^{-N(max F_x-phi(x))}: exponentially small. Only |w-f_j| < R is left, and there the exact columns are used as in Theorem H, step 5. QED for these rows.
+ Lines have to start at f_j on the curve where the two maxima on O_j are equal. This curve is not empty: outside the gas region the position of the maximum on O_j is continuous and has winding number 1 round it; if the two maxima were never equal inside, it would extend continuously over the gas region and have winding number 0.
+**Still open.**
+ (A) Chart interfaces with a twist: the same doubling removes the terms near the diagonal, but a weight phi with c- < phi < min(lambda, max F on the touched ovals) is needed that is also Lipschitz for d. The explicit phi does not do it, because lambda does not dominate in d.
+ (B) Both holes at once: rows of hole 1 and columns on lines of hole 2.
+**Checks.** Existence of phi on sampled points is a linear problem, equivalent to a positive minimal cycle mean (weight2.out; 110 points, four cases (tau,sides); ALL pairs that touch the same oval are assumed to carry a local term).
+   Hole 1 alone: .051 .059 .038 .047; hole 2 alone: .068 .039 .023 .065: positive, as the lemma says.
+   (B), each hole on its own half of the hexagon: .051 .039 .042 .047: a weight exists on the sample.
+   (A), interfaces: .029 -.052 -.077 .014: NOT always. So for (A) one must show that most of these local terms are absent, or choose the interfaces better.
+   A single weight for all rows everywhere fails (weight.out); that demand was unnecessarily strong.
+ Shortcut that does NOT work: letting the interfaces run through the gas centres so that no routing is needed. At the gas centre c- < lambda < c+ in all 6 cases (gascell.out), and only one chart is allowed there. (around.out: which charts are allowed round the gas region.)
+**Status.** The untwisted statements (K^{-1} for two gas regions) are not touched by this error. The two-gas law remains a conjecture with an incomplete proof; (A) is a real gap, not a detail.
