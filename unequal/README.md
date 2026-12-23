@@ -8,3 +8,5 @@ Idea: if there is one gas region, the liquid region is an annulus and covers the
 **Validity (guess).** The odd part of log|R| on the inner oval, first harmonic against third, must still have six sign changes.
 **Test** (blind.py): exact determinants, ratio to the regular hexagon with the same (tau,t,N), l = .5, 1, 1.5i. Free: one global sign, one integer m per layout. tau=.3,.45, t=.1,.27, N=8 and 11, six perturbations (dA;dB).
  PASS: error (max over l of |ratio/prediction - 1|) < .02 in every case with N=11, and smaller at N=11 than at N=8 whenever it exceeds 1e-6 at N=8.
+
+**Threshold (one gas region splits into two).** `pinch2.md`: conjectured law for the number of paths through the neck, no free constant, blind test passed on 8 shapes (`pinch2.py`, `pinch2.out`, `pinch_match.py`). `pinch.md`: the first version, which failed its test (`pinch_blind.py`, `pinch_blind.out`, `pinch_diag.py`).
