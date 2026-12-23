@@ -1,0 +1,6 @@
+seed 11 samples 131072 mean z^2 1.118 max |z| 4.10 at edge 739; edge 739 of seed 11: z = 4.10
+seed 101 samples 1048576 mean z^2 0.868 max |z| 3.31 at edge 244; edge 739 of seed 11: z = -0.81
+seed 102 samples 1048576 mean z^2 1.035 max |z| 3.67 at edge 661; edge 739 of seed 11: z = 0.29
+seed 103 samples 1048576 mean z^2 1.135 max |z| 3.53 at edge 585; edge 739 of seed 11: z = 1.17
+seed 104 samples 1048576 mean z^2 1.057 max |z| 3.32 at edge 124; edge 739 of seed 11: z = 0.00
+four new seeds together, 4194304 samples: mean z^2 1.081, max |z| 3.41, edges 978

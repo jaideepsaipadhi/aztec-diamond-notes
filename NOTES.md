@@ -2971,3 +2971,6 @@ Nearly equal half-widths (f_0 != 0): same functions, tested separately (ktacnode
 
 ### 12.127 Equation (100) of Berggren-Nicoletti for the hexagon; list of requests
 ANSWERS.md: Professor Nicoletti's requests one by one with status. unequal/bn45.md: (100) checked for hexagons, log Z_{N,d} = A_N - (2 pi/tau)(d+t)^2, no 1/N corrections; e_0 = -t. First registered test 7 of 12 (one side named wrongly, sizes too small), second 8 of 8.
+
+### 12.128 GPU sampler
+code/gpu_shuffle.py, code/GPU.md: bit-parallel domino shuffling for periodic weights, one source for CPU and GPU. Checked on CPU (enumeration, Kasteleyn, facet law), compiled for CUDA, not run on a GPU.

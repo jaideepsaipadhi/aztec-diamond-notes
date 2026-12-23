@@ -1,0 +1,8 @@
+(0) Philox4x32-10 known answer: 6627e8d5 e169c58d bc57ac4c 9b00dbd8 expected 6627e8d5 e169c58d bc57ac4c 9b00dbd8
+(1) max difference of creation probabilities, n=9: 3.3e-16
+(2) n=2: 8 matchings, 262144 samples, unknown configurations 0, chi^2 = 7.2 for 7 degrees of freedom
+(2) n=3: 64 matchings, 262144 samples, unknown configurations 0, chi^2 = 53.8 for 63 degrees of freedom
+(3) n=12: 131072 samples, edges tested 564, mean z^2 = 1.092 (1), max |z| = 3.14
+(3) n=16: 131072 samples, edges tested 969, mean z^2 = 1.118 (1), max |z| = 4.10
+(4) n=3000, double against long double: max difference 1.0e-12
+(5) correlation between different bits, max |c| = 0.025, expected size 0.155

@@ -10,7 +10,7 @@
 | 5 | The same check for hexagons with periodic weights | Done for one angle per family (below) |
 | 6 | "Going backwards" from the free energy to spectral data | Done for the same class: formula below, candidate proof |
 | 7 | General polygons: precise conjecture for the shift, checked numerically | **Partly.** All hexagons of the class, one gas region; two gas regions; boundary dents of bounded size (NOTES 12.43-12.49). **Open: polygons with macroscopic corners** |
-| 8 | GPU domino shuffling | **Not built.** A CPU sampler exists; an exact method made large samples unnecessary for the questions above |
+| 8 | GPU domino shuffling | Written and checked on CPU, compiles for CUDA; **never run on a GPU** (code/GPU.md) |
 
 ## 5 and 6: equation (100) for the hexagon
 Hexagon with half-widths a, sides l_i = a_j+a_k-a_i, one gas region, Fock weights with one angle per family: spectral curve C/(Z+i tau Z), parameter t (position of the divisor). d = height of the gas region minus its limit shape value l_1/2. Then
@@ -23,5 +23,5 @@ Best case: N=28, tau=.5, t=.1: relative error 4e-8 in F_2'', absolute error 4e-7
 ## Not done
 * The constant e_0 for hexagons with several angles per family. Scale and step laws are known there numerically (NOTES 12.44), the constant is not.
 * Polygons whose corners are macroscopic: no conjecture with a checked constant.
-* A GPU sampler.
+* A run of the GPU sampler on an actual GPU.
 * The transition from one to two gas regions was not asked for. It is announced as future work by van Horssen-Kuijlaars, see unequal/LITERATURE.md.
