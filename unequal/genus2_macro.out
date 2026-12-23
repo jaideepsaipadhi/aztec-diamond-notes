@@ -1,0 +1,2 @@
+RES n 60 positive True max |G| 140.8 | rms 1.20e-01 v -0.00811 -0.01266 e [0.8946 0.9738] | free off-diagonal entry: 0.18499 (theory 0.19684), rms 8.52e-02 | off-diagonal 0: rms 1.39e+00
+RES n 84 positive True max |G| 275.0 | rms 5.47e-01 v -0.00127 -0.00437 e [0.9651 0.0672] | free off-diagonal entry: 0.16860 (theory 0.19684), rms 2.62e-01 | off-diagonal 0: rms 2.20e+00

@@ -4,3 +4,9 @@ G(l) = log E exp(l.h) for l = 2 pi (Im B)^{-1} delta n, delta in {0,+-.01,+-.02}
 Prediction: G(l) = c.l + (v_1 l_1^2 + v_2 l_2^2)/2 + log of the generating function of the discrete Gaussian exp(-pi (k-e)(Im B)^{-1}(k-e)), k in Z^2. Unknown: c, e (2+2 numbers), noise v_1, v_2 >= 0 of the averages. Im B is not fitted.
  The diagonal of Im B is partly hidden by v, the off-diagonal entry is not (the noise of distant boxes is independent).
 Pass: rms residual < .01 at both n; v_1, v_2 between 0 and .02; with the off-diagonal entry free its fitted value is within 2% of .1968. Control: off-diagonal entry 0 must give a residual at least 20 times larger.
+
+## Result of the first test: FAILED (rms .12 and .55; off-diagonal entry .185 and .169 instead of .197; negative noise)
+Reason found afterwards (genus2_range.py): the box of side 12 is lifted off the gas for |l| > 12.0-12.3 (line tension, widths of the holes of the amoeba about .5 in each direction); the test used |l_i| up to 15 (n=60) and 21 (n=84). The gas regions are also small: half-widths .06-.08 n (code/scan600.txt), centres (.24,.24)n and -(.23,.21)n.
+## Second test, registered before the run (genus2_macro2.py)
+Box 12x12 at these centres, n = 108, 132, l in {(+-4,0),(0,+-4),(+-8,0),(0,+-8),(+-4,+-4),(+-8,+-8)}: |l| <= .67 of the bound. Heights reached: about 1. So this tests the coupling of two gas regions, NOT heights proportional to n.
+Pass at n=132: off-diagonal entry, fitted freely, within 5% of .1968 and closer than at n=108; rms residual with the theoretical matrix < .02 and at least 20 times smaller than with entry 0.
