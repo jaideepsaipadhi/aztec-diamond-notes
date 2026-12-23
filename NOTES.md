@@ -2648,3 +2648,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Exact determinants N=2...9 agree (twist.out; prediction committed first; sign and integer label are the only free choices).
 * Dents on the hexagon boundary (dents_hex.out, dents_hex2.out; formula fixed but NOT pre-registered): R agrees with the double integral to 1e-9 (tau=.3), 1e-5 (tau=.45) at N=9 for 8 pairs; tau=.45,l=1 and three t: at most 6e-4 at N=9; without shift .29-.41. Numerical only.
 * Related: van Horssen–Kuijlaars, arXiv 2611.24278 (18 Nov 2026), same model and same double cover: limit shape and rough-phase kernel. As far as I read it, no smooth-phase kernel and no height fluctuations. Must be cited.
+
+## 12.64 One pair of boundary dents on the hexagon (hexproof/PROOF.md, Theorem I)
+* Adjacent sides, both dents near the common corner (s_w < s_b): no change of the central height law. Otherwise (s_b < s_w, or opposite sides): discrete-Gaussian shift moves by (s_w-s_b)/2 on the double cover. Proof under explicit level inequalities (C1)-(C3), checked numerically for tau <= .8 (tau=1 except very near corners).
+* PRE-REGISTERED RULE FAILED (b3c303d): regimes interchanged for adjacent sides. The formula P_l/P_0 passed in all 24 cases (N=9: worst 6e-4). Corrected rule tested after the fact only (regimes.out).
+* levels_dent2.out: white column wrong (included a ray without single integrals); corrected in levels_dent3.out.
+* Leading-order shift converges slowly (large 1/N constant), as in the Aztec case; level-wise saddles fix it (shiftlimit.out).

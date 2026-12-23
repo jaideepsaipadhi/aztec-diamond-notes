@@ -1,0 +1,20 @@
+check E/(Eh Eh(+1)) constant: -0.42559290360609936 -0.4255929036060993
+calibration N=8 0.125 0.125 ratio here 1.00744039 high precision 1.00744039 s_b,s_w 0.397 0.270
+calibration N=8 0.25 0.5 ratio here 1.03282728 high precision 1.03282733 s_b,s_w 0.337 0.575
+calibration N=8 0.5 0.5 ratio here 1.03283419 high precision 0.46408187 s_b,s_w 0.092 0.575
+tau 0.45 t 0.4 distances 0.125 0.125 s_b 0.446 s_w 0.221 rule: no shift | misfit no shift +7.4e-03 +5.4e-04 +4.5e-06 +5.1e-10 | leading-order shift +1.3e-01 +2.5e-01 +3.2e-01 +3.6e-01
+tau 0.45 t 0.4 distances 0.125 0.25 s_b 0.446 s_w 0.272 rule: no shift | misfit no shift +3.0e-02 +3.1e-03 +4.7e-04 +2.2e-06 | leading-order shift +7.6e-02 +1.3e-01 +1.9e-01 +2.2e-01
+tau 0.45 t 0.4 distances 0.25 0.25 s_b 0.395 s_w 0.272 rule: no shift | misfit no shift +3.2e-02 +5.7e-03 +2.5e-03 +1.1e-04 | leading-order shift +3.6e-02 +6.0e-02 +9.8e-02 +1.2e-01
+tau 0.45 t 0.4 distances 0.25 0.375 s_b 0.395 s_w 0.340 rule: no shift | misfit no shift +3.2e-02 +3.0e-02 +1.1e-02 +5.9e-03 | leading-order shift +9.7e-03 +2.9e-02 +3.1e-02 +4.0e-02
+tau 0.45 t 0.4 distances 0.375 0.375 s_b 0.327 s_w 0.340 rule: shift | misfit no shift +3.2e-02 +3.2e-02 +1.9e-02 +1.7e-02 | leading-order shift +2.6e-03 +1.0e-02 +6.7e-03 +1.2e-02
+tau 0.45 t 0.4 distances 0.5 0.5 s_b 0.149 s_w 0.518 rule: shift | misfit no shift +3.2e-02 +3.2e-02 +3.2e-02 +3.2e-02 | leading-order shift +4.1e-05 +7.4e-05 +1.2e-04 +1.7e-04
+tau 0.45 t 0.4 distances 0.25 0.5 s_b 0.395 s_w 0.518 rule: shift | misfit no shift +3.2e-02 +3.2e-02 +3.1e-02 +3.0e-02 | leading-order shift +1.2e-03 +2.2e-03 +3.5e-03 +3.8e-03
+tau 0.45 t 0.4 distances 0.5 0.25 s_b 0.149 s_w 0.272 rule: shift | misfit no shift +3.2e-02 +3.2e-02 +3.1e-02 +3.0e-02 | leading-order shift +1.2e-03 +2.2e-03 +3.5e-03 +3.8e-03
+tau 0.3 t 0.2 distances 0.125 0.125 s_b 0.463 s_w 0.204 rule: no shift | misfit no shift +1.9e-06 +1.6e-08 +1.8e-12 +0.0e+00 | leading-order shift +1.0e-04 +2.4e-04 +3.6e-04 +4.3e-04
+tau 0.3 t 0.2 distances 0.125 0.25 s_b 0.463 s_w 0.238 rule: no shift | misfit no shift +1.9e-06 +2.9e-08 +5.0e-10 +3.8e-15 | leading-order shift +4.0e-05 +1.1e-04 +1.7e-04 +2.1e-04
+tau 0.3 t 0.2 distances 0.25 0.25 s_b 0.429 s_w 0.238 rule: no shift | misfit no shift +1.9e-06 +5.2e-08 +3.1e-09 +5.1e-13 | leading-order shift +1.5e-05 +4.9e-05 +8.1e-05 +1.0e-04
+tau 0.3 t 0.2 distances 0.25 0.375 s_b 0.429 s_w 0.285 rule: no shift | misfit no shift +1.9e-06 +1.9e-06 +1.1e-07 +1.0e-08 | leading-order shift +2.1e-06 +1.4e-05 +2.7e-05 +3.7e-05
+tau 0.3 t 0.2 distances 0.375 0.375 s_b 0.382 s_w 0.285 rule: no shift | misfit no shift +1.9e-06 +1.9e-06 +2.8e-07 +1.0e-07 | leading-order shift +2.8e-07 +3.9e-06 +8.3e-06 +1.3e-05
+tau 0.3 t 0.2 distances 0.5 0.5 s_b 0.104 s_w 0.563 rule: shift | misfit no shift +1.9e-06 +1.9e-06 +1.9e-06 +1.9e-06 | leading-order shift -3.8e-08 -1.8e-08 -7.9e-09 -3.2e-09
+tau 0.3 t 0.2 distances 0.25 0.5 s_b 0.429 s_w 0.563 rule: shift | misfit no shift +1.9e-06 +1.9e-06 +1.9e-06 +1.9e-06 | leading-order shift +1.3e-08 +3.2e-08 +6.1e-08 +1.0e-07
+tau 0.3 t 0.2 distances 0.5 0.25 s_b 0.104 s_w 0.238 rule: shift | misfit no shift +1.9e-06 +1.9e-06 +1.9e-06 +1.9e-06 | leading-order shift +1.3e-08 +3.2e-08 +6.1e-08 +1.0e-07

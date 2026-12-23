@@ -44,5 +44,24 @@ So d_l log E e^{l h} = c(l) + integer + d_l log Th_{+-l}(z_N) + O(e^{-kappa N}).
 ## Not covered
 * |l| is small in the theorem; the numbers for l=.5, 1 suggest it holds there too. Large tau (small gap) needs better loops than straight ones.
 * Faces other than f0 in the facet, other angles, hexagons that are not regular, other polygons.
-* Boundary dents: dents_hex.out, dents_hex2.out support the shift (s_w-s_b)/2 on the double cover, error e^{-kappa N}, but there is no proof here.
+* Dents at a corner, or with s_b = s_w; several dents; notches.
 * Not refereed by anyone outside this project.
+
+# Boundary dents on the regular hexagon
+Remove one black vertex b on a side n_i=N and one white vertex w on a side n_j=-N. For x_b=b/N fixed, F_b has one zero s_b on the outer oval between the two neighbouring zeros p of R (it is a maximum there); F_w has one zero s_w between two poles q (a minimum). A = F_b(s_b), B = F_w(s_w).
+**Two types.** All symmetries used: rotation; u->2/3-u with n->-n (exchanges colours); u->1/3-u (exchanges n_2,n_3). So take b on n_1=N. For w on the adjacent side n_2=-N: the pair is NEAR if s_w < s_b (both close to the common corner), CROSSING if s_b < s_w. Mirror image for n_3=-N. Pairs on opposite sides are always CROSSING.
+**Condition (C3)** for x_b and x_w (levels_dent3.py, "singles" and D0, D1): (a) on the vertical loop through s_b, suitably deformed, F_b >= A with equality only at s_b; (b) every other loop needed for the zeta circle has min F_b > A;
+(c) for b in chart i and w' on the rays of step 3, some loop in the two cells next to p_i has max(F_{w'}-F_b) < phi(s')-A. The same for w with signs reversed. Checked numerically for tau=.1 ... .8 for all sampled positions up to 2% from a corner, tau=1 up to 5%.
+
+**Theorem I.** Assume (C1)-(C3), |l| <= l0. Then E' e^{l h'}/E e^{l h} = K_l^{-1}(b,w)/K^{-1}(b,w) (up to e^{l integer}) equals
+ NEAR: 1+O(e^{-kappa N}): the law of the central height does not change, up to an integer.
+ CROSSING: I_l/I_0 (1+O(e^{-kappa N})), I_l = double integral over the loops through s_b, s_w; I_l/I_0 -> Th_l(z+(s_w-s_b)/2) Th_0(z)/(Th_0(z+(s_w-s_b)/2) Th_l(z)): the shift of the discrete Gaussian moves by (s_w-s_b)/2.
+*Proof.* K_l^{-1} = P(1+E)^{-1} with E as in Theorem H (columns w in chart form).
+1. P_l(b,w). Take the circle round p_2 as V_{q3} - V_{s_b} and the circle round q_1 as V_{s_w} - V_{p3}. In adjacent position the formula has a single integral. If s_w < s_b the circles are disjoint and it stays. If s_b < s_w the loops have to be exchanged, and the residue at zeta=eta cancels it exactly.
+2. Size. The double integral over the two saddle loops is c N^{-1} e^{N(B-A)}(1+o(1)), c != 0: all theta factors are positive at real points, and Th_l(z+..) != 0 for small |l|. The remaining loops are smaller by (b). In the NEAR case the single integral does not contain l and is of size N^{-1/2} e^{N g},
+ g = min over real u in (s_w,s_b) of F_w-F_b > B-A, because F_w >= B and F_b <= A there, with equality at different points. So it dominates exponentially.
+3. Corrections. P(b,w') has a double part <= e^{N(e(s')-A)} and a single part <= e^{N(phi(s')-A-kappa)} by (c): the single integrals of row b only use the cells next to p_i. Likewise E(w'',w) <= e^{N(B-phi(s'')-kappa)}. (1+E)^{-1} is bounded in the weighted norm, so the total correction is <= e^{N(B-A-kappa)}, smaller than step 2 in both cases. QED
+
+**Checks.** dents_hex.out, dents_hex2.out, dents_blind.out: exact solves against P_l/P_0, 24 new pairs at N=9: worst 6e-4, error falls with N in every case.
+regimes.out: NEAR: misfit of "no shift" falls to 5e-10 (tau=.45) or below 1e-14 (tau=.3) at N=64 for pairs well inside the regime, slower near s_b=s_w. shiftlimit.out: CROSSING: leading order .0019 at N=256 in the worst case (it first rises, then falls), 10-100 times better when every level k gets its own saddle.
+**Failed prediction.** The rule pre-registered in b3c303d had the two regimes interchanged for adjacent sides (the single integral had been forgotten in step 1). The run refuted it: "no shift" missed by up to .2 where I had predicted it. The rule above was corrected afterwards; regimes.out is a test after the fact. The full formula P_l/P_0, registered in the same script, passed.
