@@ -2945,3 +2945,8 @@ Weak points listed in section 5, first of all the elements near the ends T, -T.
 ### 12.121 The ends of the critical segment
 unequal/ENDS.md. Normal form of the critical values at T, -T with explicit margins (Lemma 19). Two cases: tangency (generic) and cusp (two equal sides, by symmetry). CORRECTION: THRESHOLD_PROOF.md had claimed tangency for all shapes. The construction works in both cases; margin w0^3/(6q^2) resp. w0^2/(2|k|) on the dropping line.
 Checked numerically on 5 marginal shapes.
+
+### 12.122 Matching: threshold law -> two-gas law (Theorem HH, candidate, two equal sides)
+unequal/MATCHING.md. W_j is a Coulomb gas of j particles on the loop; its equilibrium measure is the curve of Theorem Z (cut from c0 to conj c0, zero chemical potential = vanishing integrals over the ovals). One-cut expansion (Borot-Guionnet-Kozlowski) gives a Gaussian in j with centre 2H-l2 and curvature q/2, i.e. the two-gas law.
+Checked with 600 digits: centre error halves, curvature error falls by 4 when the size doubles.
+So in the window -eps N <= F(th) <= -eps' N the two-gas law has a second derivation, independent of the genus 2 kernel.

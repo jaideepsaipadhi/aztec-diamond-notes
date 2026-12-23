@@ -1,0 +1,15 @@
+tau 0.4 (12, 12, 8) c0 (0.83333+0.136282j) | q/2 (g2pred) 9.32271 | curvature of log W (large size) 9.37034
+     half period 0 kappa 9.32360  kappa/2 4.66180  | period 1 of nu^2: 4e-16
+     half period 0.5 kappa 4.11139  kappa/2 2.05569  | period 1 of nu^2: 2e-15
+     half period 0.2j kappa 14.46658  kappa/2 7.23329  | period 1 of nu^2: 1e-15
+     half period (0.5+0.2j) kappa 1.22240  kappa/2 0.61120  | period 1 of nu^2: 2e-15
+tau 0.3 (12, 12, 7) c0 (0.83333+0.090188j) | q/2 (g2pred) 11.54021 | curvature of log W (large size) 11.59870
+     half period 0 kappa 11.54127  kappa/2 5.77063  | period 1 of nu^2: 3e-16
+     half period 0.5 kappa 3.63879  kappa/2 1.81939  | period 1 of nu^2: 2e-15
+     half period 0.15j kappa 15.12582  kappa/2 7.56291  | period 1 of nu^2: 2e-15
+     half period (0.5+0.15j) kappa 0.96653  kappa/2 0.48327  | period 1 of nu^2: 2e-15
+tau 0.6 (20, 20, 14) c0 (0.83333+0.193856j) | q/2 (g2pred) 6.51478 | curvature of log W (large size) 6.45640
+     half period 0 kappa 6.51539  kappa/2 3.25770  | period 1 of nu^2: 1e-16
+     half period 0.5 kappa 3.85760  kappa/2 1.92880  | period 1 of nu^2: 2e-15
+     half period 0.3j kappa 8.08578  kappa/2 4.04289  | period 1 of nu^2: 1e-15
+     half period (0.5+0.3j) kappa 1.26253  kappa/2 0.63126  | period 1 of nu^2: 1e-15

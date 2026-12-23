@@ -1,0 +1,12 @@
+RES tau 0.4 a (12, 12, 8) F(th) -5.4 | j*: from W 1.05360, 2H-l2 = 1.06005, diff -6.5e-03 | curvature: -d2 log W 9.26345, q/2 9.32271, diff -5.9e-02 | TV of the two laws 1.5e-03 | rel.rad 0e+00  7s
+RES tau 0.4 a (24, 24, 16) F(th) -10.8 | j*: from W 2.11669, 2H-l2 = 2.12010, diff -3.4e-03 | curvature: -d2 log W 9.30567, q/2 9.32271, diff -1.7e-02 | TV of the two laws 1.6e-04 | rel.rad 0e+00  8s
+RES tau 0.4 a (48, 48, 32) F(th) -21.7 | j*: from W 4.23847, 2H-l2 = 4.24020, diff -1.7e-03 | curvature: -d2 log W 9.31826, q/2 9.32271, diff -4.5e-03 | TV of the two laws 7.2e-05 | rel.rad 0e+00  9s
+RES tau 0.4 a (96, 96, 64) F(th) -43.3 | j*: from W 8.47953, 2H-l2 = 8.48041, diff -8.7e-04 | curvature: -d2 log W 9.32158, q/2 9.32271, diff -1.1e-03 | TV of the two laws 8.2e-04 | rel.rad 5e-148  13s
+RES tau 0.3 a (12, 12, 7) F(th) -10.1 | j*: from W 1.62171, 2H-l2 = 1.62481, diff -3.1e-03 | curvature: -d2 log W 11.51339, q/2 11.54021, diff -2.7e-02 | TV of the two laws 4.0e-03 | rel.rad 0e+00  7s
+RES tau 0.3 a (24, 24, 14) F(th) -20.1 | j*: from W 3.24803, 2H-l2 = 3.24962, diff -1.6e-03 | curvature: -d2 log W 11.53300, q/2 11.54021, diff -7.2e-03 | TV of the two laws 2.2e-04 | rel.rad 0e+00  9s
+RES tau 0.3 a (48, 48, 28) F(th) -40.3 | j*: from W 6.49844, 2H-l2 = 6.49925, diff -8.1e-04 | curvature: -d2 log W 11.53836, q/2 11.54021, diff -1.8e-03 | TV of the two laws 8.9e-04 | rel.rad 4e-196  10s
+RES tau 0.3 a (96, 96, 56) F(th) -80.5 | j*: from W nan, 2H-l2 = 12.99849, diff nan | curvature: -d2 log W nan, q/2 11.54021, diff nan | TV of the two laws nan | rel.rad 4e+07  15s
+RES tau 0.6 a (20, 20, 14) F(th) -6.8 | j*: from W 1.84012, 2H-l2 = 1.84571, diff -5.6e-03 | curvature: -d2 log W 6.49245, q/2 6.51478, diff -2.2e-02 | TV of the two laws 4.8e-04 | rel.rad 0e+00  7s
+RES tau 0.6 a (40, 40, 28) F(th) -13.6 | j*: from W 3.68858, 2H-l2 = 3.69143, diff -2.9e-03 | curvature: -d2 log W 6.50890, q/2 6.51478, diff -5.9e-03 | TV of the two laws 1.0e-03 | rel.rad 0e+00  8s
+RES tau 0.6 a (80, 80, 56) F(th) -27.2 | j*: from W 7.38143, 2H-l2 = 7.38286, diff -1.4e-03 | curvature: -d2 log W 6.51328, q/2 6.51478, diff -1.5e-03 | TV of the two laws 1.2e-03 | rel.rad 2e-321  11s
+RES tau 0.6 a (160, 160, 112) F(th) -54.4 | j*: from W 14.76500, 2H-l2 = 14.76572, diff -7.2e-04 | curvature: -d2 log W 6.51438, q/2 6.51478, diff -4.0e-04 | TV of the two laws nan | rel.rad 6e+07  19s
