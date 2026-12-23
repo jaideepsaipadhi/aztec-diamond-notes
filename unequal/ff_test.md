@@ -4,3 +4,5 @@ Law: gas noise + independent discrete Gaussian, z = t - l_2/2, orientation fixed
 Predicted size of the finite-size error: p_1(t) = W_1 Th(z+1/2)/Th(z), the probability of one path through the narrowest place (pinch3.md; the other necks are negligible here).
  tau=.3: (28,19,18), (20,14,13), (22,15,14), (12,9,8), (26,21,18);  tau=.4: (26,19,18), (20,15,14), (28,20,19).
 PASS: total variation <= 1.5 p_1(t) for all 24 pairs (shape, t).
+
+**Result (ff_test.out): PASS, 24 of 24.** TV/p_1 between .32 and .55. Sharper than asked: the ratio depends on t and tau but hardly on the shape.

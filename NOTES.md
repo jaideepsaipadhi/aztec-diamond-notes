@@ -2928,3 +2928,8 @@ Positivity of the eigenvalues of M_L for unequal sides: no proof found; not need
 ### 12.117 Inequality (W) proved (Lemma 14)
 unequal/ONEGAS_ALL.md. If a maximum lies below a minimum at a gas point p, then {F_p < c} is one arc, of length < 1 for all c between them or > 1 for all c; the type cannot change along a path, and the two ends of the path exclude the two types. Uses only F_x(u)-F_x(u+1) = 2F(u) and the six sign changes of F.
 So Theorem FF (one gas region, all shapes with six sign changes) no longer has an extra assumption. Left: line-by-line adaptation of THEOREM_BB.md. Numerically no such inversion occurs at all before the threshold.
+
+### 12.118 Theorem FF: one gas region, all shapes (candidate proof)
+unequal/ONEGAS_PROOF.md. THEOREM_BB.md adapted section by section to the unbranched double cover: no disc round 0, so the errors are exponentially small; trace by exact telescoping instead of a saddle expansion; Lemma 14 strict for all paths; weight function constructed.
+Test registered at 77441b4: three different sides beyond the cone of Theorem Y, 24 of 24 passed; error = .32-.55 times the probability of one path through the narrowest place.
+This settles (as a candidate) the "if" part of the conjecture in unequal/PROOF.md.
