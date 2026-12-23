@@ -38,3 +38,11 @@ Accurate values (cgas2.out; t=k/24, tau=.3, .4, .5) give the Fourier coefficient
  **s(t) = tau sum_{n>=1} (-1)^{n+1} sin(6 pi n t)/sinh(3 pi n tau) = -(tau/6 pi) d/dt log theta_3(3t | 3 i tau).**
 ## Fourth test, registered before the run
 Same program and criteria with this s; new values t=.07, .23 and tau=.35, .45 besides the old ones. Additional requirement: |mean-DG-c| < 1e-6 at the largest N of every series.
+
+## Fourth test: 6 of 6 series pass (macro4.out)
+* mean of the window height minus (c + DG mean): below 1.1e-10 at the largest N of every series.
+* odd part of the remainder at most .015 and falling with N; even part converges, and is quadratic in lam to 3 digits (.5933 : .2318 : .0371 at .8, .5, .2; purely quadratic .5933 : .2318 : .0371): this is the variance of the gas noise. No term of order 4 of size N^2 (d/N)^4 is seen.
+* d up to 3.9 at N=40, i.e. d/N up to .097.
+* Control (macro_control.out): for odd N the means detect a change of the shift by .001 or of the scale by .1%; for even N they do not (the mass is on one point). So the evidence for shift and scale comes from odd N and from the dependence on lam.
+**Status.** (100) with F_2(d') = -(2 pi/tau)d'^2, F_1(d') = -(4 pi/tau) s(t) d' exactly, |d'| < tau lam_max/(4 pi): numerical, with a heuristic derivation. At fixed d it follows from Theorem H (candidate proof), except for the formula of c(t), which was found numerically.
+ Record of this file: three registered tests failed (offset and rigidity; constant c not foreseen; sign in the formula for c), the fourth passed.

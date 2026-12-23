@@ -1,0 +1,4 @@
+RES tau 0.3 t 0.1 N 33 | mean - formula: right 2.4e-09, shift +.001: 6.0e-04, scale x1.001: 6.2e-05, shift 0 instead of t: -4.9e-01
+RES tau 0.3 t 0.1 N 40 | mean - formula: right 3.6e-11, shift +.001: 2.3e-09, scale x1.001: -8.4e-10, shift 0 instead of t: -5.3e-08
+RES tau 0.5 t 0.1 N 45 | mean - formula: right 1.3e-08, shift +.001: 1.7e-03, scale x1.001: 1.7e-04, shift 0 instead of t: -4.3e-01
+RES tau 0.5 t 0.1 N 60 | mean - formula: right 6.7e-11, shift +.001: 1.1e-06, scale x1.001: -4.3e-07, shift 0 instead of t: -4.3e-05

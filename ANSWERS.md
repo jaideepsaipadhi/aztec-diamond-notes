@@ -13,13 +13,14 @@
 | 8 | GPU domino shuffling | Written and checked on CPU, compiles for CUDA; **never run on a GPU** (code/GPU.md) |
 
 ## 5 and 6: equation (100) for the hexagon
-Hexagon with half-widths a, sides l_i = a_j+a_k-a_i, one gas region, Fock weights with one angle per family: spectral curve C/(Z+i tau Z), parameter t (position of the divisor). d = height of the gas region minus its limit shape value l_1/2. Then
- log Z_{N,d} = A_N - (2 pi/tau)(d+t)^2 + (exponentially small in N, d fixed).
-* F_2'' = -4 pi/tau, the scale; the N-dependent part of the shift is the limit shape height l_1/2 mod 1, as in Conjecture 4.16.
-* F_1'(0) = -4 pi t/tau. So the constant which Conjecture 4.16 leaves open is **e_0 = -t** here.
-* There are no corrections in powers of 1/N at fixed d.
-This is a rewriting of Theorems H and FF (hexproof/PROOF.md, unequal/ONEGAS_PROOF.md; candidate proofs). Test on exact hexagons: unequal/bn45.md. First registered test 7 of 12 series (failures at sizes too small for the predicted error, and one side was named wrongly in the prediction); second 8 of 8, with some loose bounds.
-Best case: N=28, tau=.5, t=.1: relative error 4e-8 in F_2'', absolute error 4e-7 in F_1'.
+Regular or unequal hexagon, one gas region, Fock weights with one angle per family: curve C/(Z+i tau Z), parameter t (position of the divisor). l_1 = side crossed by the cut. Heights of the gas region, averaged over a window as you suggested:
+ k in Z - l_1/2 (label), d = k + c(t) (average height minus its limit shape value, regular hexagon),
+ **log Z_{N,d} = A_N - (2 pi/tau)(k+t)^2 = A_N - (2 pi/tau)(d+s(t))^2,**   s(t) = t-c(t) = tau sum_n (-1)^{n+1} sin(6 pi n t)/sinh(3 pi n tau).
+* F_2(d') = -(2 pi/tau) d'^2 and F_1(d') = -(4 pi/tau) s(t) d'. Numerically this is exact also for d proportional to N (up to d/N = .097 tested), not only to second order: F_2 has no further terms.
+* The constant e_0 which Conjecture 4.16 leaves open is **-t** for the integer label, mod 1; the N-dependent part is the limit shape value l_1/2.
+* Evidence, without fitted constants: unequal/macro.md, fourth registered test, 6 of 6 series; mean heights agree to 1e-10; for odd N a change of the shift by .001 would be seen. Three earlier registered tests failed and are recorded there, with reasons.
+* At fixed k the formula is a rewriting of Theorems H and FF (candidate proofs). For d proportional to N there is a heuristic argument only. The formula for c(t) was found numerically.
+* unequal/bn45.md is an older test; for even sides it was circular (corrected there).
 ## Not done
 * The constant e_0 for hexagons with several angles per family. Scale and step laws are known there numerically (NOTES 12.44), the constant is not.
 * Polygons whose corners are macroscopic: no conjecture with a checked constant.

@@ -1,0 +1,26 @@
+RES tau 0.3 t 0.1 eps 0.500 lam_max 5.073 c(t) formula 0.0649656
+RES N 16 d up to 1.55 | mean-DG-c: -6.89e-09 | lam/lam_max=.8,.5,.2: odd remainder 0.0316 0.0076 0.0005 | even remainder 0.5508 0.2158 0.0345 | positive True
+RES N 24 d up to 2.33 | mean-DG-c: -4.53e-12 | lam/lam_max=.8,.5,.2: odd remainder 0.0225 0.0055 0.0004 | even remainder 0.5746 0.2244 0.0359 | positive True
+RES N 33 d up to 3.20 | mean-DG-c: 2.37e-09 | lam/lam_max=.8,.5,.2: odd remainder 0.0190 0.0047 0.0003 | even remainder 0.6211 0.2426 0.0388 | positive True
+RES N 40 d up to 3.88 | mean-DG-c: 3.64e-11 | lam/lam_max=.8,.5,.2: odd remainder 0.0143 0.0035 0.0002 | even remainder 0.5933 0.2318 0.0371 | positive True
+RES tau 0.3 t 0.23 eps 0.500 lam_max 5.073 c(t) formula 0.2644992
+RES N 16 d up to 1.55 | mean-DG-c: -2.82e-08 | lam/lam_max=.8,.5,.2: odd remainder -0.0306 -0.0078 -0.0005 | even remainder 0.5729 0.2239 0.0358 | positive True
+RES N 24 d up to 2.33 | mean-DG-c: -1.87e-12 | lam/lam_max=.8,.5,.2: odd remainder -0.0212 -0.0055 -0.0004 | even remainder 0.5952 0.2330 0.0373 | positive True
+RES N 33 d up to 3.20 | mean-DG-c: 3.95e-13 | lam/lam_max=.8,.5,.2: odd remainder -0.0192 -0.0047 -0.0003 | even remainder 0.6452 0.2520 0.0403 | positive True
+RES N 40 d up to 3.88 | mean-DG-c: 1.07e-11 | lam/lam_max=.8,.5,.2: odd remainder -0.0146 -0.0035 -0.0002 | even remainder 0.6160 0.2407 0.0385 | positive True
+RES tau 0.35 t 0.07 eps 0.500 lam_max 4.078 c(t) formula 0.0454101
+RES N 20 d up to 1.82 | mean-DG-c: -8.52e-09 | lam/lam_max=.8,.5,.2: odd remainder 0.0103 0.0028 0.0002 | even remainder 0.3345 0.1335 0.0213 | positive True
+RES N 30 d up to 2.73 | mean-DG-c: -2.11e-11 | lam/lam_max=.8,.5,.2: odd remainder 0.0080 0.0020 0.0001 | even remainder 0.3534 0.1393 0.0223 | positive True
+RES N 40 d up to 3.63 | mean-DG-c: -1.33e-11 | lam/lam_max=.8,.5,.2: odd remainder 0.0062 0.0016 0.0001 | even remainder 0.3613 0.1417 0.0227 | positive True
+RES tau 0.45 t 0.23 eps 0.400 lam_max 2.208 c(t) formula 0.2421713
+RES N 30 d up to 1.90 | mean-DG-c: -4.50e-09 | lam/lam_max=.8,.5,.2: odd remainder -0.0039 -0.0009 -0.0001 | even remainder 0.3205 0.1251 0.0200 | positive True
+RES N 40 d up to 2.53 | mean-DG-c: -2.24e-10 | lam/lam_max=.8,.5,.2: odd remainder -0.0028 -0.0007 -0.0000 | even remainder 0.3279 0.1280 0.0205 | positive True
+RES N 50 d up to 3.16 | mean-DG-c: -9.89e-11 | lam/lam_max=.8,.5,.2: odd remainder -0.0024 -0.0006 -0.0000 | even remainder 0.3335 0.1302 0.0208 | positive True
+RES tau 0.5 t 0.1 eps 0.400 lam_max 1.843 c(t) formula 0.0914087
+RES N 30 d up to 1.76 | mean-DG-c: -4.58e-08 | lam/lam_max=.8,.5,.2: odd remainder 0.0018 0.0005 0.0000 | even remainder 0.2796 0.1097 0.0175 | positive True
+RES N 45 d up to 2.64 | mean-DG-c: 1.29e-08 | lam/lam_max=.8,.5,.2: odd remainder 0.0016 0.0004 0.0000 | even remainder 0.2914 0.1138 0.0182 | positive True
+RES N 60 d up to 3.52 | mean-DG-c: 6.69e-11 | lam/lam_max=.8,.5,.2: odd remainder 0.0013 0.0003 0.0000 | even remainder 0.2967 0.1159 0.0185 | positive True
+RES tau 0.5 t 0.23 eps 0.400 lam_max 1.843 c(t) formula 0.2384081
+RES N 30 d up to 1.76 | mean-DG-c: -1.26e-07 | lam/lam_max=.8,.5,.2: odd remainder -0.0029 -0.0006 -0.0000 | even remainder 0.2816 0.1103 0.0176 | positive True
+RES N 45 d up to 2.64 | mean-DG-c: 2.65e-09 | lam/lam_max=.8,.5,.2: odd remainder -0.0017 -0.0004 -0.0000 | even remainder 0.2933 0.1145 0.0183 | positive True
+RES N 60 d up to 3.52 | mean-DG-c: -5.73e-11 | lam/lam_max=.8,.5,.2: odd remainder -0.0012 -0.0003 -0.0000 | even remainder 0.2988 0.1167 0.0187 | positive True

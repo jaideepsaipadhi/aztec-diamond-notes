@@ -2974,3 +2974,6 @@ ANSWERS.md: Professor Nicoletti's requests one by one with status. unequal/bn45.
 
 ### 12.128 GPU sampler
 code/gpu_shuffle.py, code/GPU.md: bit-parallel domino shuffling for periodic weights, one source for CPU and GPU. Checked on CPU (enumeration, Kasteleyn, facet law), compiled for CUDA, not run on a GPU.
+
+### 12.129 Equation (100) for d proportional to N; correction of 12.127
+unequal/macro.md. The test of 12.127 was circular for even sides. New test without reference (window average, 300 bit determinants): log Z_{N,d} = A_N-(2 pi/tau)(d+s(t))^2 also for d proportional to N, d in Z-l_1/2+t-s(t), s(t)=tau sum (-1)^{n+1} sin(6 pi n t)/sinh(3 pi n tau). Three registered tests failed, the fourth passed 6 of 6.
