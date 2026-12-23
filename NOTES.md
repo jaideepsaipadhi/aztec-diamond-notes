@@ -2959,3 +2959,7 @@ Taken for granted: uniformity of the expansion in a compact family of interactio
 unequal/RH_MATCHING.md. Steepest descent for the jump problem of the dressed kernel. Needs one leg of the zero set of F from c0 to the inner oval: true iff F changes sign on O_1 (Lemma 22, type A; 80 of 80 random cases). Then S* tends to the genus 2 kernel and the threshold law to the two-gas law; extends Theorem GG to a linear window.
 Numbers for unequal sides: centre error O(1/N), curvature error O(1/N^2).
 CORRECTION: the threshold theorem does not cover "every shape": shapes whose two smaller half-widths are equal have a degenerate critical point at the threshold (two necks open together). They need a separate treatment.
+
+### 12.125 The exceptional shapes: tacnode, F_2 and Painleve II
+unequal/TACNODE.md. Two equal smaller half-widths: at the threshold the gas region is pinched at one point and two liquid regions touch. Two loops, weights W_{j1 j2}. Scaling limits: balanced sector F_2(xi), one unpaired path h q(xi) F_2(xi), h ~ N^{-1/3} (checked, error N^{-2/3}, no free constant). So the one-gas law survives this threshold with error N^{-1/3}.
+Two-loop law for the two heights: registered at 42cfc6e, 7 of 7 shapes passed (5.5 to 80 times better than the one-gas law). Not proved.

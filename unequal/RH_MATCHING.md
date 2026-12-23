@@ -37,4 +37,5 @@ Notation: S = double cover of E branched at c_0, conj c_0; F = Re int_{c_0} omeg
 
 ## 4. Correction: special shapes at the threshold
  Theorem GG is stated for marginal shapes with a *nondegenerate* lowest maximum (S0). I described this as "every shape". It leaves out the shapes whose two smaller half-widths are equal, a_j = a_k < a_i. There F(4/3-u) = -F(u) (for i = 1; combine the reflection with F(u+1) = -F(u)), the maximum and the neighbouring minimum approach each other symmetrically, and at the threshold F has a triple zero: th is degenerate. In terms of sides: (1,1,1-rho), one side much shorter than two equal ones.
+ (Update: the law at these shapes is in TACNODE.md.)
  At these shapes, and beyond them in the type B region, two necks open together. Neither the threshold law nor Theorem II applies; THEOREM_BB.md (fixed shapes beyond the threshold) and ONEGAS_PROOF.md (before it) are not affected.

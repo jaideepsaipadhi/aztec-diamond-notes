@@ -19,3 +19,14 @@
 ## 3. Registered test
  tau=.4: (26,26,45) k=21, (22,22,40) k=19, (22,22,36) k=16; tau=.3: (25,25,47) k=22, (34,34,64) k=31; tau=.6: (23,23,33), (30,30,43) with k from special_run.centre. t = .05, .3, .6.
  PASS: in every shape the largest total variation over t is (i) < .3 e^{-gap} and (ii) at most half that of the one-gas law.
+
+**Result (special_test.out): PASS in all 7 shapes, (i) and (ii).** Largest total variation over t, two-loop law / allowed / one-gas law:
+ (26,26,45): 2.0e-3 / 1.6e-2 / .16;  (22,22,40): 2.7e-2 / .105 / .15;  (22,22,36): 9.5e-4 / 5.0e-3 / 1.6e-2;  (23,23,33): 6.1e-3 / 4.5e-2 / .17;  (25,25,47): 4.4e-3 / 4.5e-2 / .16;  (34,34,64): 2.9e-3 / 1.2e-2 / 5.9e-2;  (30,30,43): 2.7e-3 / 2.3e-2 / .15.
+ The two-loop law is better by factors 5.5 to 80. The two orientations agree because W_{10} = W_{01} by symmetry; an unsymmetric shape would be needed to test them.
+ *Remark.* The one-gas law is the limit in the window, but its error at these sizes is large (up to .17): h q is multiplied by Th(z+1/2)/Th(z), up to e^{pi/(2 tau)}, when z is near an integer.
+
+## 4. Status
+ * Section 1: derivation; the convergence M_{12}M_{21} -> -K_Ai in trace norm is standard steepest descent and not written out.
+ * The two-loop law: conjecture with a passed registered test. The proof should follow THRESHOLD_PROOF.md with two critical waves; the critical segment is degenerate there (T = -T = 0), so the construction of P0 has to be changed: the liquid regions touch.
+ * f_0 != 0 (two smaller half-widths nearly equal): e^{-2f_0} of order N^{1/3} makes j = +-1 likely; this interpolates to the generic threshold. Then the weights with |j| >= 2 involve further Painleve II tau functions. Not worked out.
+ * Outside literature on tacnodes in tiling models exists for liquid regions separated by frozen regions; I have not compared.
