@@ -2901,3 +2901,8 @@ Open: the ends of the cut, the other parts of E, two twists at once; large j.
 unequal/DRESSED.md. The kernel S is dressed on one loop through the neck; the jump of the new kernel removes the critical loop from the error on both rays (Lemma 2). Level conditions follow from Theorem Y (closed cone), so three different sides are included.
 Exact inverses: error 1e-5 ... 2e-12 (rounding), falling with the size; without dressing .85-.95 for tau=.4. Not registered in advance.
 Open: condition (D) with written constants; the law of the two heights (twist) - only the inverse is done.
+
+### 12.112 Law of the two heights at the threshold: Theorem DD (candidate, last step sketched)
+unequal/THRESHOLD.md. Twist at a gas centre instead of the neck: the jump factor must be 1 on one side and e^L on the other (Lemma 3). Trace: d_L log(Th_L D_L) (Lemmas 4, 5; exact identities, checked to 8 digits). Joint law by a determinant on the cut through the neck (sketch).
+Numerics for Lemma 3: clear on (18,18,13) at the gas centres (1e-4 and 6e-6 against >= 4e-2), but the scan over 7 shapes does not separate the factors everywhere; see the file.
+Open: norms and tail estimates in step 4; condition (D) with constants.

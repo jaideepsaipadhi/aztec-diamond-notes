@@ -1,0 +1,11 @@
+x (0.3+0.05j) y (1.1+0.11j) L 0.7 | (dS -+ I)/S, loop between / outside: -1.000000+0.000000i -0.982925-0.000674i 0.000000+0.000000i -1.982925-0.000674i
+x (1.4+0.02j) y (0.2+0.09j) L 0.7 | (dS -+ I)/S, loop between / outside: 1.000000+0.000000i -0.983036-0.000743i -0.000000+0.000000i 0.016964-0.000743i
+x (0.3+0.05j) y (0.9+0.11j) L (-0.5+0.3j) | (dS -+ I)/S, loop between / outside: -1.000000-0.000000i -0.943551-0.019038i 0.000000-0.000000i -1.943551-0.019038i
+a (12, 12, 9) lam = e^{0L} loop at th+0.5 | -T - z = -0.00065851 d_L log(Th D) = -0.24441563 difference 0.24375712
+a (12, 12, 9) lam = e^{0L} loop at th+1.5 | -T - z = -0.24441563 d_L log(Th D) = -0.24441563 difference -0.00000000
+a (12, 12, 9) lam = e^{1L} loop at th+0.5 | -T - z = -0.00048964 d_L log(Th D) = -0.00048964 difference -0.00000000
+a (12, 12, 9) lam = e^{1L} loop at th+1.5 | -T - z = -0.39410054 d_L log(Th D) = -0.00048964 difference -0.39361091
+a (12, 10, 8) lam = e^{0L} loop at th+0.5 | -T - z = 0.23508732 d_L log(Th D) = -0.00010915 difference 0.23519647
+a (12, 10, 8) lam = e^{0L} loop at th+1.5 | -T - z = -0.00010915 d_L log(Th D) = -0.00010915 difference 0.00000000
+a (12, 10, 8) lam = e^{1L} loop at th+0.5 | -T - z = 0.38218307 d_L log(Th D) = 0.38218307 difference 0.00000000
+a (12, 10, 8) lam = e^{1L} loop at th+1.5 | -T - z = -0.00030481 d_L log(Th D) = 0.38218307 difference -0.38248788

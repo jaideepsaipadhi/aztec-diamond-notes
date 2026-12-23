@@ -1,0 +1,7 @@
+RES tau 0.3 a (10, 10, 7) F(th) -3.1 | side +: lam=1 4e-03 at (6, -6, 0) (all 4e-03 6e-02 3e-02 4e-02 3e-01), lam=e^L best 2e-03 | side -: lam=e^L 6e-04 at (-4, 8, -4) (all 3e-03 2e-03 1e-02 1e-02 6e-04), lam=1 best 3e-01
+RES tau 0.3 a (18, 18, 13) F(th) -3.7 | side +: lam=1 3e-03 at (11, -7, -4) (all 3e-03 3e-03 4e-03 2e-02 2e-01), lam=e^L best 4e-03 | side -: lam=e^L 2e-04 at (-4, 11, -7) (all 2e-04 2e-03 2e-04 4e-03 8e-04), lam=1 best 2e-01
+RES tau 0.3 a (24, 24, 17) F(th) -6.5 | side +: lam=1 1e-03 at (18, -10, -8) (all 2e-03 2e-03 7e-03 3e-02 1e-03), lam=e^L best 5e-03 | side -: lam=e^L 8e-04 at (-6, 14, -8) (all 2e-02 2e-02 8e-04 2e-03 2e-02), lam=1 best 1e-03
+RES tau 0.3 a (14, 12, 9) F(th) -4.2 | side +: lam=1 1e-02 at (8, -8, 0) (all 1e-02 3e-02 7e-02 1e-01 4e-02), lam=e^L best 9e-02 | side -: lam=e^L 2e-05 at (-6, 10, -4) (all 5e-04 7e-05 1e-03 1e-03 2e-05), lam=1 best 1e-01
+RES tau 0.3 a (14, 14, 10) F(th) -3.4 | side +: lam=1 1e-03 at (10, -6, -4) (all 2e-03 2e-03 2e-03 4e-03 1e-03), lam=e^L best 3e-01 | side -: lam=e^L 3e-03 at (-8, 8, 0) (all 3e-03 9e-03 3e-03 2e-02 9e-03), lam=1 best 3e-01
+RES tau 0.3 a (20, 20, 14) F(th) -6.2 | side +: lam=1 2e-04 at (12, -12, 0) (all 2e-04 1e-03 2e-03 2e-02 3e-04), lam=e^L best 3e-03 | side -: lam=e^L 2e-03 at (-12, 12, 0) (all 2e-03 5e-03 4e-03 1e-02 2e-03), lam=1 best 8e-03
+RES tau 0.3 a (24, 22, 17) F(th) -2.9 | side +: lam=1 1e-03 at (14, -10, -4) (all 1e-03 1e-03 4e-03 8e-03 4e-03), lam=e^L best 8e-02 | side -: lam=e^L 3e-06 at (-10, 18, -8) (all 2e-05 1e-04 3e-03 2e-04 3e-06), lam=1 best 2e-01
