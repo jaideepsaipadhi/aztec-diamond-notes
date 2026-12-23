@@ -2937,3 +2937,7 @@ This settles (as a candidate) the "if" part of the conjecture in unequal/PROOF.m
 ### 12.119 Threshold for all shapes: where the margin is lost
 unequal/THRESHOLD_ALL.md. Lemma 17: exactly at the threshold the inequality of Lemma 14 stays strict except along one segment [T,-T] through the centre, the route of a path through the neck. Lemma 18: the dressing determinant is >= 1-o(1) for all sides (loop of steepest ascent), no nearly-equal-sides assumption.
 Not proved: CC, DD for all sides. Reduced to one construction: an approximate inverse that carries the critical waves in a tube around the segment.
+
+### 12.120 Theorem GG: the threshold for all shapes (candidate proof)
+unequal/THRESHOLD_PROOF.md. The critical waves are exact solutions on the whole lattice; they are dropped on one curve Gamma near the end of the critical segment [T,-T]. The error is E_s+UV with VU = M_L (pairing identity on a shifted line, checked to 1e-12), and 1+M_L is invertible by Lemma 18. Gives the inverse matrix and the joint law for any three sides and for any two gas points on the two sides of the segment, F(th) >= -C log N.
+Weak points listed in section 5, first of all the elements near the ends T, -T.

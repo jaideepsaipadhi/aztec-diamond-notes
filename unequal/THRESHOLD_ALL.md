@@ -1,4 +1,5 @@
 # The threshold for all shapes: what is proved, what is a plan
+**Update:** the plan at the end is carried out in THRESHOLD_PROOF.md (Theorem GG, candidate).
 Read only inside the project. Notation: ONEGAS_ALL.md, ONEGAS_PROOF.md, POSITIVE.md, THRESHOLD.md. The hexagon has any three sides.
 **(S0)** marginal shape: F has three local maxima on O, the lowest one, at th, has the value 0 (nondegenerate), the other two are positive. **Window:** half-widths N a^{(N)} with a^{(N)} -> a (S0) and F(th) >= -C log N (F with the half-widths themselves).
 

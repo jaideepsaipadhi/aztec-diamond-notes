@@ -17,5 +17,5 @@ Read by the author of the proofs, so this replaces no outside check.
 | Lemma 11 (c): (1+gB)^{-1} | **replaced** by a localisation argument; norms measured: independent of d up to 32 |
 
 **Still weak.** No explicit constants. Localisation at the ends of T is a compactness argument. Theorem Y itself uses interval arithmetic for its one-variable inequalities.
-**Not covered.** Sides not nearly equal; gas points at a distance from the neck that is not small; j comparable with N beyond eps N.
+**Not covered here** (see THRESHOLD_PROOF.md for all sides and all gas points in the logarithmic window). Sides not nearly equal; gas points at a distance from the neck that is not small; j comparable with N beyond eps N.
 **Independent evidence.** pinch4.out (law, registered in advance, 1.7e-6 to 1.8e-4, including three different sides); dressed_scan.out (inverse, to 2e-12); step4b.out; trace_id.out; positive.out; referee_thr.out.
