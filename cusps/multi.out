@@ -1,0 +1,24 @@
+n 12 (1) exact -0.16574561 formula -0.16574561 control -0.13996886
+      gas points 19 max 1.8e-01 median 1.1e-01 
+      frozen points 26 max 3.7e-02 median 1.3e-03 
+      liquid points 55 max 5.0e-01 median 2.3e-01 rms*sqrt n 0.95
+n 18 (1) exact -0.79057698 formula -0.79057698 control -0.75826509
+      gas points 30 max 1.4e-01 median 6.2e-03 
+      frozen points 41 max 2.9e-02 median 7.3e-04 
+      liquid points 73 max 2.3e-01 median 6.8e-02 rms*sqrt n 0.43
+n 24 (1) exact -0.91266362 formula -0.91266362 control -0.75826509
+      gas points 32 max 2.5e-01 median 3.0e-02 
+      frozen points 46 max 2.7e-02 median 1.2e-04 
+      liquid points 66 max 4.9e-01 median 1.5e-01 rms*sqrt n 0.96
+n 30 (1) exact -0.14525422 formula -0.14525422 control -0.13996886
+      gas points 31 max 8.7e-02 median 3.7e-03 
+      frozen points 45 max 4.7e-02 median 8.7e-05 
+      liquid points 68 max 2.7e-01 median 5.5e-02 rms*sqrt n 0.54
+n 36 (1) exact -4.20073913 formula -4.20073913 control -3.41221478
+      gas points 26 max 1.2e-01 median 6.5e-03 
+      frozen points 50 max 1.9e-02 median 1.6e-05 
+      liquid points 67 max 4.7e-01 median 6.7e-02 rms*sqrt n 0.84
+n 48 (1) exact -6.72653586 formula -6.72653586 control -5.60896933
+      gas points 32 max 6.2e-02 median 2.0e-03 
+      frozen points 42 max 4.0e-02 median 2.0e-05 
+      liquid points 69 max 2.1e-01 median 4.5e-02 rms*sqrt n 0.49

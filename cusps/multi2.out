@@ -1,0 +1,5 @@
+n 12 a_n^2 exact 0.44366807 formula 0.44366807 | gas centre ((12, 11), np.float64(0.004726248757493667)) | quasi-frozen faces 0  | by gap (midpoint: count, median, typical Delta): {}
+n 20 a_n^2 exact 2.30118902 formula 2.30118902 | gas centre ((20, 19), np.float64(0.0028133754337829053)) | quasi-frozen faces 0  | by gap (midpoint: count, median, typical Delta): {}
+n 28 a_n^2 exact 0.57661336 formula 0.57661336 | gas centre ((28, 25), np.float64(0.00013938851476336112)) | quasi-frozen faces 0  | by gap (midpoint: count, median, typical Delta): {}
+n 36 a_n^2 exact 0.04228601 formula 0.04228601 | gas centre ((36, 33), np.float64(5.097970320665397e-05)) | quasi-frozen faces 0  | by gap (midpoint: count, median, typical Delta): {}
+n 48 a_n^2 exact 0.11216008 formula 0.11216008 | gas centre ((48, 43), np.float64(2.782291884662058e-06)) | quasi-frozen faces 2 max 5.4e-02 median 4.0e-02 | by gap (midpoint: count, median, typical Delta): {0.09: (1, '5e-02', (0.96, 0.95, 0.0, -0.04)), 0.52: (1, '3e-02', (-0.03, 0.0, -0.99, -0.99))}

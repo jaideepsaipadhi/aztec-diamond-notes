@@ -1,0 +1,5 @@
+n 12 a_n^2 exact 0.97821557 formula 0.97821557 | gas centre error 1e-02 | quasi-frozen by gap midpoint (count, max, median error, deepest face and its Delta): {}
+n 20 a_n^2 exact 0.32326270 formula 0.32326270 | gas centre error 4e-03 | quasi-frozen by gap midpoint (count, max, median error, deepest face and its Delta): {}
+n 28 a_n^2 exact 0.41919027 formula 0.41919027 | gas centre error 7e-04 | quasi-frozen by gap midpoint (count, max, median error, deepest face and its Delta): {}
+n 36 a_n^2 exact 1.59796912 formula 1.59796912 | gas centre error 3e-04 | quasi-frozen by gap midpoint (count, max, median error, deepest face and its Delta): {0.21: (1, '4e-02', '4e-02', (4, 35), (1.0, 0.96, 0.0, -0.0))}
+n 48 a_n^2 exact 0.61649157 formula 0.61649157 | gas centre error 7e-05 | quasi-frozen by gap midpoint (count, max, median error, deepest face and its Delta): {0.21: (6, '6e-02', '3e-02', (6, 45), (0.99, 0.99, 0.0, -0.01)), 0.65: (1, '6e-02', '6e-02', (92, 49), (-0.03, 0.03, -0.96, -0.94))}
