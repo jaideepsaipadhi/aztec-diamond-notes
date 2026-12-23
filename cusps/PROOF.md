@@ -38,3 +38,29 @@ In this form the proof does not need Corollary 5.21: write omega_{q',p'} = c_{q'
 5. (Converse.) Scaling by c conjugates Phi and Q by diag(1,c) and leaves a and f Q g, f Q gbar unchanged. QED
 **Test** (weights_from_cusps.py): 12 random weight choices, l=3: all six weights rebuilt from the two apices, the curve and a; relative error at most 1.8e-13.
 **Consequence.** The cusp apices carry exactly the g parameters that the limit shape does not see. The limit shape and the conformal structure depend on the curve only; the surface determines curve and divisor, hence the full law of the model at every size, not only the discrete-Gaussian shift.
+
+# Perfect t-embeddings are expected height changes
+Let G be a finite planar bipartite weighted graph with outer face of degree four, outer vertices w_0,b_0,w_1,b_1, a = a_G, and T, O its perfect t-embedding and origami map in the normalisation of Theorem 1.14 / Corollary 3.7 of the paper. Let h be the dimer height function on the faces of G and
+ Delta_ij(f) = E_{G - w_i - b_j} h(f) - E_G h(f)
+(both heights normalised at the same outer face, orientation of h chosen once; Delta_ij is a multivalued function on the augmented dual only through the choice of the outer face).
+**Theorem P.** With s = sqrt(a^2+1), up to the additive constants,
+  T = s [ a (Delta_00 - Delta_11) + i (Delta_01 - Delta_10) ],   O = (a+i) [ -a (Delta_00 + Delta_11) + i (Delta_01 + Delta_10) ].
+So the point (T,O)(f) in C x C is the same thing as the four real numbers Delta_ij(f).
+*Proof.* Removing w_i and b_j changes the inverse Kasteleyn matrix by a rank-one term (Schur complement): K'^{-1}(w,b) = K^{-1}(w,b) - K^{-1}(w,b_j) K^{-1}(w_i,b) / K^{-1}(w_i,b_j). Multiply by K(b,w): the probability of an edge e=bw changes by
+ P'(e) - P(e) = - K^{-1}(w_i,b) K(b,w) K^{-1}(w,b_j) / K^{-1}(w_i,b_j), and this is, up to orientation, the increment of Delta_ij across e. On the other hand dT = F(b)K(b,w)F(w) with F(b), F(w) the linear combinations (3.7),(3.8) of K^{-1}(w_i,b) and K^{-1}(w,b_j), so dT is the combination of these increments with coefficients x_i y_j K^{-1}(w_i,b_j).
+ With K^{-1}(w_i,b_j) = a, 1, -1, a and sqrt(-a-i) = -i sqrt(a+i), sqrt(-a+i) = i sqrt(a-i) they are s(a, i, -i, -a); for O, with conjugated F(w), (a+i)(-a, i, i, -a). QED
+**Test** (delta.py, part A): random weights on a 6x6 grid closed up to outer degree four, 5 cases: dT and dO agree edge by edge to 5e-15.
+
+# Gas regions for general weights: the cusp is the displacement of the discrete Gaussian
+**Theorem Q.** Aztec diamond of size n with Fock weights on an M-curve of any genus g >= 1, four angles alpha < beta < gamma < delta on the outer oval (no periodicity, no (2 x l) structure). z_n = -t + n(u(gamma)-u(beta)) is the shift of the discrete Gaussian of the central heights, m(z) in R^g its mean vector.
+ For a face f inside the i-th gas facet (macroscopic position fixed)
+  Delta_{x,y}(f) = -( m_i(z_n - u(x) + u(y)) - m_i(z_n) ) mod Z + O(e^{-cn}),  x in {alpha,gamma} (left, right black corner), y in {delta,beta} (lower, upper white corner).
+ Equivalently Delta = integral over the loop gamma_i of the normalised form of Proposition 5.19 with t replaced by z_n. Hence: in the gas facets (T_n,O_n) is within O(e^{-cn}) of the cusp apices computed with t = z_n; and, by the argument of Theorem N, for given curve and angles these apices determine z_n in R^g/Z^g.
+*Proof.* K^{-1}(b,w) is the double contour integral with kernel S(zeta,eta) = th(z_n+u(eta)-u(zeta))/(th(z_n)E(zeta,eta)). If b or w is next to a side, one of the integrals has a single simple pole and is a residue: only S(zeta,y) resp. S(x,eta) is left. In the sum of K^{-1}(b_x,w)K(w,b)K^{-1}(b,w_y) over a dual path Fay's identity telescopes K g_w g_b (as in hexproof, step 6), leaving
+ the double integral of e^{F_f(eta)-F_f(zeta)} S(zeta,y) S(x,eta) H_f(zeta,eta). In a gas facet the two loops can be separated with a gap in the exponent (four critical points on the i-th oval), at the price of the residue at zeta=eta on gamma_i. That residue is the form th(u(q)-u(y)+z_n) th(u(q)-u(x)-z_n)/(E E), normalised by S(x,y). Fay turns it into omega_{x-y} + X.omega;
+ its integral over gamma_i is u(x)-u(y) plus Y/(2 pi) times a difference of grad log th, which by Poisson summation is the difference of means. QED
+**Remark.** This is why the cusps know the shift: removing two corners is the simplest case of our boundary dents (saddles at the angles themselves), and it moves the parameter of the discrete Gaussian by u(x)-u(y). For the (2 x l) family z_n = t for the sizes used in the paper; in general z_n depends quasi-periodically on n, and so do the cusps. A limiting surface then exists only along subsequences.
+**Tests.** Genus 1, two weight choices: angles assigned to corners by fitting (one assignment and sign out of all), error 6e-4 ... 1.6e-3 at n=16, falling exponentially (delta.out). Genus 2 (delta_genus2.py, registered with that convention): FAILED at facet 2 (.28 at n=20). First explanation (slow convergence) was wrong, refuted by 400-bit solves (facet2_hp.out).
+Cause: the auxiliary function facets() has the vertical coordinate reversed, so the test face lay outside facet 2 and at the edge of facet 1 (facet2_fix.out: gap -1 and .049). With the face taken from the exponents of the weights and the registered formula unchanged: errors facet 1 / facet 2 = 1.4e-2 / 1.8e-2 (n=12), 4e-3 / 8e-4 (n=20), 5e-4 / 3e-4 (n=32). This is a corrected, not a blind, test.
+The older genus-2 tests (crossing/g2test.py) use 1-Y explicitly and are not affected.
+A web search (22 Dec 2026) found no earlier statement of Theorem P; its proof is one line, so it may be known to experts.

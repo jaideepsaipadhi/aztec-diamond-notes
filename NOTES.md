@@ -2690,3 +2690,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.71 The limiting t-surface determines all weights (Theorem O, cusps/PROOF.md)
 * End-to-end test of Theorem N on real (2 x 3) Aztec weights: apices integrated directly, divisors recovered to 7e-13 (12/12). The proof no longer needs Corollary 5.21 of the paper, only its definitions and Lemma 5.18.
 * Stronger: curve + a + cusps determine every (alpha_i,beta_i) up to one common factor (gauge). Elementary: interpolate the transfer matrix from the divisor, then peel factors at z=1. Rebuilt weights agree to 2e-13 (12/12).
+
+## 12.72 Perfect t-embeddings are expected height changes; cusps for general weights (Theorems P, Q, cusps/PROOF.md)
+* Theorem P (any planar bipartite graph with outer degree four): T = s[a(D00-D11)+i(D01-D10)], O = (a+i)[-a(D00+D11)+i(D01+D10)], D_ij(f) = change of E h(f) when w_i, b_j are removed. Proof: Schur complement. Checked edge by edge to 5e-15 on 5 random weighted graphs.
+* Theorem Q (Aztec diamonds with Fock weights, any genus, one angle per family, no periodicity): in gas facet i, D_{x,y} = displacement of the i-th mean of the discrete Gaussian when z_n moves by u(y)-u(x), mod Z, error e^{-cn}. So the cusps are the dent shift for corner dents, and they determine z_n.
+* Registered genus-2 test FAILED at facet 2 (.28). My first explanation (slow convergence) was wrong. Cause: facets() has the vertical coordinate reversed, the test face was outside the facet. Corrected face, same formula: 3e-4 ... 5e-4 at n=32. Older genus-2 tests use 1-Y and are fine.

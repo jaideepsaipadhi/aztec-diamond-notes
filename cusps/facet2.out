@@ -1,0 +1,7 @@
+best points (gap,X,Y): [(np.float64(0.1181), np.float64(0.2), np.float64(0.45)), (np.float64(0.1438), np.float64(0.57), np.float64(0.76))] gap at the faces used before: [np.float64(0.0959), np.float64(0.1148)]
+n 20 facet 1: error 6.6e-03 (precision 5e-10) | facet 2: error 2.7e-01 (precision 4e-10)
+n 28 facet 1: error 6.5e-02 (precision 1e-02) | facet 2: error 3.6e-01 (precision 4e-02)
+n 36 facet 1: error 3.8e-01 (precision 8e-02) | facet 2: error 4.7e-01 (precision 5e-01)
+n 44 facet 1: error 3.3e-01 (precision 1e-01) | facet 2: error 4.3e-01 (precision 3e+00)
+n 60 facet 1: error 3.1e-01 (precision 1e+02) | facet 2: error 1.5e-01 (precision 1e+02)
+n 80 facet 1: error 6.0e-02 (precision 3e-01) | facet 2: error 3.3e-01 (precision 3e+00)

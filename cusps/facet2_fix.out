@@ -1,0 +1,10 @@
+FIX gap (from the weights' exponents) at the faces used before: [0.049, -1.0] (-1 = not in the facet)
+FIX facet centres (gap,X,Y): [(0.118, 0.2, 0.55), (0.144, 0.57, 0.24)]
+FIX n 8 error facet 1 4.0e-01, facet 2 4.9e-02 | facet 2 (Delta, prediction) [(-0.0744, -0.0251), (0.018, 0.0088), (-0.9014, -0.9056), (-0.0112, -0.0045)]
+FIX n 12 error facet 1 1.4e-02, facet 2 1.8e-02 | facet 2 (Delta, prediction) [(-0.796, -0.8138), (0.1267, 0.1307), (-0.8308, -0.8443), (-0.5863, -0.6012)]
+FIX n 16 error facet 1 9.8e-03, facet 2 1.3e-02 | facet 2 (Delta, prediction) [(-0.012, -0.0096), (0.2582, 0.2451), (-0.2665, -0.2732), (-0.0091, -0.0079)]
+FIX n 20 error facet 1 4.2e-03, facet 2 8.0e-04 | facet 2 (Delta, prediction) [(-0.4601, -0.4594), (0.004, 0.0038), (-0.9415, -0.9423), (-0.0665, -0.0661)]
+FIX n 24 error facet 1 2.8e-03, facet 2 4.4e-04 | facet 2 (Delta, prediction) [(-0.194, -0.1938), (0.7196, 0.7199), (-0.2171, -0.2167), (-0.1675, -0.1676)]
+FIX n 28 error facet 1 2.6e-03, facet 2 5.8e-04 | facet 2 (Delta, prediction) [(-0.0276, -0.027), (0.006, 0.006), (-0.416, -0.4166), (-0.0058, -0.0058)]
+FIX n 32 error facet 1 5.3e-04, facet 2 3.2e-04 | facet 2 (Delta, prediction) [(-0.6693, -0.669), (0.1147, 0.1146), (-0.8702, -0.8703), (-0.3805, -0.3807)]
+FIX n 36 error facet 1 1.2e-03, facet 2 3.0e-04 | facet 2 (Delta, prediction) [(-0.1049, -0.1047), (0.1544, 0.1543), (-0.1369, -0.1366), (-0.0889, -0.089)]
