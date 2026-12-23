@@ -1,0 +1,9 @@
+RES tau 0.4 a (1.5, 1.5, 1.0) centre: F on O_1 in [-1.463,1.463], on O_2 in [-1.463,1.463] (critical level 0)
+RES   (cell, ovals: -=not swallowed, p, q): {('iface', '--'): 3, ('other', '--'): 11, ('other', '-p'): 1}
+RES   interface points with no swallowed oval: [(-1.07, 1.35, -0.28), (0.98, -0.27, -0.71), (-1.02, 1.41, -0.39)]
+RES tau 0.4 a (2.0, 1.75, 1.25) centre: F on O_1 in [-1.280,2.406], on O_2 in [-2.406,1.280] (critical level 0)
+RES   (cell, ovals: -=not swallowed, p, q): {('iface', '--'): 4, ('other', '--'): 11}
+RES   interface points with no swallowed oval: [(-1.42, 1.57, -0.15), (-0.68, 1.01, -0.33), (-1.36, 1.64, -0.29), (0.04, 0.89, -0.93)]
+RES tau 0.65 a (1.5, 1.5, 1.0) centre: F on O_1 in [-0.550,0.550], on O_2 in [-0.550,0.550] (critical level 0)
+RES   (cell, ovals: -=not swallowed, p, q): {('iface', '--'): 2, ('iface', '-q'): 1, ('other', '-p'): 3, ('other', '--'): 8, ('other', '-q'): 1}
+RES   interface points with no swallowed oval: [(-1.07, 1.35, -0.28), (-1.02, 1.41, -0.39)]

@@ -2800,3 +2800,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Bound for the residue terms on the interfaces proved by a homology argument on the base curve (conjugation symmetry; two integer counts). Checked on 200 random pairs: 163 of 166 counts as claimed, 3 not resolved by the grid.
 * So the inverse Kasteleyn matrix with two gas regions is complete up to two standard expansions; not yet re-read.
 * Correction: the last step to the two-gas law is not routine. It needs the twisted matrix, whose kernel is not single-valued along the holes. Open.
+
+## 12.95 The twisted matrix (unequal/KERNEL2.md, step 4)
+* The twist is produced by the contours: level curves can pass a hole on two sides, the two versions differ by an exponentially small loop times (e^l-1), and one turn round a gas region gives the factor e^l.
+* The trace then gives the two-dimensional discrete Gaussian with Q and z. Every step of the two-gas law now has an argument; four points are not written in detail, and nothing in steps 2-4 has been re-read.
+* Numerical test of the twisted formula: 4-8 times better than no twist in 5 of 6 cases, inconclusive in one.
