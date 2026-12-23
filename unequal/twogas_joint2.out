@@ -1,0 +1,4 @@
+RES tau 0.8 min |C| 0.1562 C check ref 60 vs 48: 4e-06
+RES  N 48 m 51 data points 39 max misfit 3.2892 (Q12=0: 3.512) | Q11 0.1027 Q22 0.1027 Q12 1.3649 u -1 z0 [0.5128 0.474 ] | min G -6e-02 | thr 1e-3: 233 pts misfit 6.433
+RES  N 72 m 75 data points 38 max misfit 5.0717 (Q12=0: 4.860) | Q11 0.0319 Q22 0.1162 Q12 0.2501 u -1 z0 [0.026  3.0165] | min G -4e+00 | thr 1e-3: 75 pts misfit 7.118
+RES  N 96 m 99 data points 209 max misfit 5.0676 (Q12=0: 5.068) | Q11 0.1041 Q22 0.1069 Q12 0.0003 u -1 z0 [0.4284 0.799 ] | min G -4e+01 | thr 1e-3: 219 pts misfit 6.713
