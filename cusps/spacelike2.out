@@ -1,0 +1,4 @@
+word length 4 [('min form -2.8e-05', 'conf 3e-03'), ('min form -2.4e-04', 'conf 8e-04')]
+word length 5 [('min form 9.1e-05', 'conf 5e-04'), ('min form 1.9e-05', 'conf 1e-04')]
+word length 6 [('min form 9.2e-05', 'conf 9e-05'), ('min form 2.1e-05', 'conf 2e-05')]
+word length 7 [('min form 9.2e-05', 'conf 1e-05'), ('min form 2.1e-05', 'conf 3e-06')]

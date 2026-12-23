@@ -1,0 +1,5 @@
+n 12 a_n^2 exact 0.276555 formula 0.276540 | facet: gap, face, error [(0.073, (4, 13), '3.0e-02'), (0.086, (16, 9), '1.7e-02')]
+n 16 a_n^2 exact 0.212179 formula 0.212186 | facet: gap, face, error [(0.095, (6, 17), '2.2e-02'), (0.095, (20, 9), '1.4e-02')]
+n 20 a_n^2 exact 3.232153 formula 3.233065 | facet: gap, face, error [(0.075, (8, 21), '7.0e-03'), (0.126, (26, 13), '4.9e-03')]
+n 28 a_n^2 exact 0.101073 formula 0.101080 | facet: gap, face, error [(0.094, (10, 29), '5.4e-03'), (0.124, (36, 17), '9.1e-04')]
+n 36 a_n^2 exact 1.967548 formula 1.968008 | facet: gap, face, error [(0.086, (12, 35), '1.5e-03'), (0.123, (46, 21), '2.2e-04')]

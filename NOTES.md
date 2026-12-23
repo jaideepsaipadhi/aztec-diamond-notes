@@ -2706,3 +2706,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorems P-R carry over. Only the four outermost strand angles, the curve and z_n enter the surface; other angles only move the critical point map. Quasi-frozen regions collapse to vertices of the rhombus. Zero count P+2g-2 = (P-4) + 2g + 2, contour argument by families.
 * Registered test (multi.py) passed for a_n, frozen, liquid; the quasi-frozen part was not reached by its sample and was tested later with other weights (multi4.py): 5.7e-3 -> 3.6e-4.
 * Not covered: genus >= 2 with several angles numerically; strands whose families are not separated on A_0 do not occur for positive weights.
+
+## 12.75 Hostile read of Theorems N-S (cusps/PROOF.md, Addendum)
+* No false statement found. Repaired: sources for "all periodic weights are Fock" (2112.12622, Thm 49 + Rem 50.2; nodes allowed) and for the inverse Kasteleyn matrix (Boutillier-de Tiliere 2405.20284, must be cited); reduced versus original corner vertices; contours through angles and ovals; homology; gap in gas regions; rounding.
+* Space-like check: genus 1 fine; genus 2 showed small negative values, traced to truncation (spacelike2.out).
+* Registered genus-2 test with several angles per family passed.
