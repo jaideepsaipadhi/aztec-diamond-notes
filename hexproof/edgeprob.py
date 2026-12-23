@@ -10,7 +10,7 @@ for tau,t in ((.9,.2),(.7,.35)):
         h=Hx(tau,t); B,W=region(N); from hexinv import Kmat
         K=Kmat(h,N,B,W); G=np.linalg.inv(K); ib={b:k for k,b in enumerate(B)}; PR=G.T*K; d=lambda n:float(np.dot(n,AL)); E=[]; 
         for r,w in enumerate(W):
-            x=np.array(w)/N; k,c=('',None) if max(abs(x))>.85 or (w[0]*7+w[1]*3)%(1 if N<14 else 3) else crit(h,N,w)
+            x=np.array(w)/N; k,c=('',None) if max(abs(x))>.85 or (w[0]*7+w[1]*3)%(1 if N<14 else 3) else crit(h,N,tuple(y+1/3 for y in w))
             if k!='liquid' or not .15<c.imag/(tau/2)<.85: continue
             for i,j in ((0,1),(1,2),(2,0)):
                 b=list(w); b[i]+=1; b[j]+=1; b=tuple(b); f1=list(w); f1[i]+=1; f2=list(w); f2[j]+=1

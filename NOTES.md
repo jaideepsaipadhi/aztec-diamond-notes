@@ -2725,3 +2725,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.78 Conditions (C4),(C5) proved (hexproof/PROOF.md)
 * Theorem V (liquid region, t-surface of the hexagon) now holds for 0 < tau <= .8645, with one cited input: van Horssen-Kuijlaars Theorem 3.3 (four zeros on the bounded oval). Threshold tau_0 = .8648 from an explicit series; above it only our bound for the local terms fails.
 * Their differential is 3 dF_x with x=(xi1-xi2,-xi1,xi2): same critical point, so our local limit agrees with their Theorem 3.9 (same Gibbs measure).
+
+## 12.79 Hostile read of 12.78, and what happens above tau_0
+* Gap found and closed: (C4) in the gas region had no proof. Now proved in hexproof/PROOF.md.
+* edgeprob.py used white faces (coordinate sum -1) as points x; corrected and rerun.
+* The bound e^{N(L-c)} is not attained: the error keeps decreasing above tau_0=.8648. Conjecture: size N^{-3/2} e^{-2MN}. Registered blind test: 2 of 4 rates within tolerance, 2 missed (one by .0002). Not proved.

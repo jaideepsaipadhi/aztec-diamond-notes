@@ -1,9 +1,9 @@
 RES signs (-1, -1)
-RES tau 0.9 N 8 edges 144 row sums-1 4e-16 rms error 0.0779 rms*sqrt N 0.220 mean -0.0000 | without the theta term rms 0.1197
-RES tau 0.9 N 12 edges 303 row sums-1 1e-15 rms error 0.0623 rms*sqrt N 0.216 mean 0.0000 | without the theta term rms 0.1018
-RES tau 0.9 N 16 edges 153 row sums-1 3e-14 rms error 0.0501 rms*sqrt N 0.201 mean -0.0000 | without the theta term rms 0.0960
-RES tau 0.9 N 20 edges 219 row sums-1 3e-14 rms error 0.0346 rms*sqrt N 0.155 mean -0.0000 | without the theta term rms 0.0874
-RES tau 0.7 N 8 edges 66 row sums-1 4e-16 rms error 0.0860 rms*sqrt N 0.243 mean 0.0000 | without the theta term rms 0.1782
-RES tau 0.7 N 12 edges 180 row sums-1 2e-15 rms error 0.0745 rms*sqrt N 0.258 mean 0.0000 | without the theta term rms 0.1573
-RES tau 0.7 N 16 edges 84 row sums-1 4e-14 rms error 0.0522 rms*sqrt N 0.209 mean 0.0000 | without the theta term rms 0.1553
-RES tau 0.7 N 20 edges 207 row sums-1 2e-14 rms error 0.0451 rms*sqrt N 0.202 mean 0.0000 | without the theta term rms 0.1439
+RES tau 0.9 N 8 edges 216 row sums-1 4e-16 rms error 0.0531 rms*sqrt N 0.150 mean -0.0000 | without the theta term rms 0.1045
+RES tau 0.9 N 12 edges 648 row sums-1 1e-15 rms error 0.0462 rms*sqrt N 0.160 mean -0.0000 | without the theta term rms 0.0922
+RES tau 0.9 N 16 edges 342 row sums-1 3e-14 rms error 0.0337 rms*sqrt N 0.135 mean -0.0000 | without the theta term rms 0.0867
+RES tau 0.9 N 20 edges 546 row sums-1 3e-14 rms error 0.0301 rms*sqrt N 0.134 mean -0.0000 | without the theta term rms 0.0826
+RES tau 0.7 N 8 edges 144 row sums-1 4e-16 rms error 0.0850 rms*sqrt N 0.240 mean -0.0000 | without the theta term rms 0.1701
+RES tau 0.7 N 12 edges 450 row sums-1 2e-15 rms error 0.0720 rms*sqrt N 0.249 mean -0.0000 | without the theta term rms 0.1544
+RES tau 0.7 N 16 edges 222 row sums-1 4e-14 rms error 0.0523 rms*sqrt N 0.209 mean 0.0000 | without the theta term rms 0.1484
+RES tau 0.7 N 20 edges 396 row sums-1 2e-14 rms error 0.0438 rms*sqrt N 0.196 mean -0.0000 | without the theta term rms 0.1457
