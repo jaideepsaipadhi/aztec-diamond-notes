@@ -1,0 +1,186 @@
+RES N 18 t 0.35 z mod 1 [0.843 0.457]
+RES admissible whites 276 of 1620, blacks 276 of 1620
+RES  w (-27, 23, 3) b (-21, 15, 7) N|lam-c| 6.6 3.2 cr 1 | rel err 0.116 0.070 0.116 0.070 | twist effect exact +0.645 +0.002 +0.640 formula +0.730 +0.002 +0.725
+RES  w (-27, 23, 3) b (-19, 9, 11) N|lam-c| 6.6 2.9 cr 1 | rel err 0.008 0.004 0.008 0.004 | twist effect exact +0.645 +0.002 +0.640 formula +0.652 +0.002 +0.647
+RES  w (-27, 23, 3) b (-18, 6, 13) N|lam-c| 6.6 2.5 cr 1 | rel err 0.007 0.004 0.008 0.004 | twist effect exact +0.644 +0.002 +0.640 formula +0.651 +0.002 +0.646
+RES  w (-27, 23, 3) b (-20, 10, 11) N|lam-c| 6.6 3.7 cr 1 | rel err 0.011 0.006 0.011 0.006 | twist effect exact +0.645 +0.002 +0.640 formula +0.653 +0.002 +0.649
+RES  path grazes a boundary (18, -23, 4) (12, -21, 10)
+RES  path grazes a boundary (18, -23, 4) (15, -24, 10)
+RES  path grazes a boundary (18, -23, 4) (11, -20, 10)
+RES  path grazes a boundary (18, -23, 4) (6, -19, 14)
+RES  w (7, -20, 12) b (15, -21, 7) N|lam-c| 3.5 3.2 cr 1 | rel err 0.004 0.005 0.004 0.004 | twist effect exact +0.000 -0.000 +0.001 formula +0.001 -0.000 +0.001
+RES  w (7, -20, 12) b (21, -25, 5) N|lam-c| 3.5 6.1 cr 1 | rel err 0.006 0.005 0.006 0.005 | twist effect exact +0.045 +0.003 +0.040 formula +0.045 +0.002 +0.040
+RES  w (7, -20, 12) b (-20, 11, 10) N|lam-c| 3.5 3.5 cr 1 | rel err 0.028 0.029 0.029 0.026 | twist effect exact -0.369 -0.015 -0.344 formula -0.368 -0.013 -0.345
+RES  w (7, -20, 12) b (12, -20, 9) N|lam-c| 3.5 3.1 cr 1 | rel err 0.003 0.003 0.003 0.003 | twist effect exact +0.040 +0.002 +0.036 formula +0.041 +0.002 +0.037
+RES  not liquid (saddle within .02 tau of an oval) (23, -15, -9) (24, -20, -3)
+RES  w (23, -15, -9) b (19, -7, -11) N|lam-c| 5.9 2.6 cr 1 | rel err 0.015 0.016 0.015 0.016 | twist effect exact +0.001 +0.002 -0.003 formula +0.002 +0.002 -0.003
+RES  path grazes a boundary (23, -15, -9) (-14, 24, -9)
+RES  path grazes a boundary (23, -15, -9) (20, -6, -13)
+RES  path grazes a boundary (12, -22, 9) (9, -21, 13)
+RES  not liquid (saddle within .02 tau of an oval) (12, -22, 9) (24, -26, 3)
+RES  saddle lost (12, -22, 9) (25, -26, 2) dphi 8e-15 1e-14 level 0.00 0.09
+RES  w (12, -22, 9) b (17, -22, 6) N|lam-c| 4.5 3.6 cr 1 | rel err 0.020 0.020 0.020 0.020 | twist effect exact -0.001 -0.000 +0.000 formula -0.001 -0.000 +0.000
+RES  saddle lost (20, -27, 6) (13, -23, 11) dphi 9e-15 5e-15 level 0.05 0.07
+RES  saddle lost (20, -27, 6) (9, -19, 11) dphi 9e-15 6e-15 level 0.05 0.00
+RES  saddle lost (20, -27, 6) (14, -22, 9) dphi 9e-15 5e-15 level 0.05 0.00
+RES  saddle lost (20, -27, 6) (8, -20, 13) dphi 9e-15 2e-14 level 0.05 0.01
+RES  path grazes a boundary (-16, 22, -7) (-13, 24, -10)
+RES  w (-16, 22, -7) b (-11, 22, -10) N|lam-c| 4.1 4.8 cr 1 | rel err 0.042 0.048 0.042 0.048 | twist effect exact -0.128 -0.000 -0.127 formula -0.123 -0.000 -0.122
+RES  w (-16, 22, -7) b (-20, 26, -5) N|lam-c| 4.1 6.9 cr 1 | rel err 0.046 0.029 0.046 0.029 | twist effect exact +0.519 +0.002 +0.515 formula +0.546 +0.001 +0.542
+RES  w (-16, 22, -7) b (-7, 20, -12) N|lam-c| 4.1 3.5 cr 1 | rel err 0.004 0.005 0.004 0.005 | twist effect exact -0.155 -0.001 -0.153 formula -0.155 -0.001 -0.154
+RES SUMMARY N 18 t 0.35 entries 13 | rel error median 0.010 max 0.116 | twist effects >10%: 16, median |formula-exact| 0.007, median |exact| 0.579 | correlation 0.9987
+RES N 18 t 0.35 z mod 1 [0.843 0.457]
+RES admissible whites 276 of 1620, blacks 276 of 1620
+RES  saddle lost (-18, 22, -5) (-17, 27, -9) dphi 1e-14 1e-14 level 0.00 0.24
+RES  path grazes a boundary (-18, 22, -5) (-9, 22, -12)
+RES  not liquid (saddle within .02 tau of an oval) (-18, 22, -5) (-5, 19, -13)
+RES  not liquid (saddle within .02 tau of an oval) (-18, 22, -5) (-11, 21, -9)
+RES  saddle lost (23, -13, -11) (-15, 24, -8) dphi 4e-15 9e-15 level 0.07 0.00
+RES  saddle lost (23, -13, -11) (20, -9, -10) dphi 4e-15 6e-15 level 0.07 0.00
+RES  saddle lost (23, -13, -11) (24, -16, -7) dphi 4e-15 5e-15 level 0.07 0.00
+RES  saddle lost (23, -13, -11) (-15, 25, -9) dphi 4e-15 1e-14 level 0.07 0.07
+RES  path grazes a boundary (19, -10, -10) (27, -25, -1)
+RES  w (19, -10, -10) b (19, -5, -13) N|lam-c| 2.6 2.9 cr 1 | rel err 0.005 0.005 0.005 0.005 | twist effect exact +0.050 +0.002 +0.046 formula +0.051 +0.002 +0.046
+RES  path grazes a boundary (19, -10, -10) (-7, 20, -12)
+RES  w (19, -10, -10) b (25, -20, -4) N|lam-c| 2.6 5.1 cr 1 | rel err 0.003 0.002 0.004 0.000 | twist effect exact +0.013 -0.029 +0.070 formula +0.014 -0.030 +0.073
+RES  not liquid (saddle within .02 tau of an oval) (10, -22, 11) (21, -26, 6)
+RES  not liquid (saddle within .02 tau of an oval) (10, -22, 11) (7, -20, 14)
+RES  not liquid (saddle within .02 tau of an oval) (10, -22, 11) (19, -23, 5)
+RES  not liquid (saddle within .02 tau of an oval) (10, -22, 11) (-22, 14, 9)
+RES  not liquid (saddle within .02 tau of an oval) (-20, 8, 11) (-20, 14, 7)
+RES  not liquid (saddle within .02 tau of an oval) (-20, 8, 11) (-21, 16, 6)
+RES  saddle lost (-20, 8, 11) (17, -25, 9) dphi 2e-14 9e-15 level 0.00 0.08
+RES  not liquid (saddle within .02 tau of an oval) (-20, 8, 11) (-23, 20, 4)
+RES  not liquid (saddle within .02 tau of an oval) (-8, 20, -13) (-11, 21, -9)
+RES  not liquid (saddle within .02 tau of an oval) (-8, 20, -13) (-17, 23, -5)
+RES  not liquid (saddle within .02 tau of an oval) (-8, 20, -13) (19, -5, -13)
+RES  not liquid (saddle within .02 tau of an oval) (-8, 20, -13) (-22, 27, -4)
+RES  path grazes a boundary (9, -21, 11) (13, -20, 8)
+RES  path grazes a boundary (9, -21, 11) (20, -26, 7)
+RES  path grazes a boundary (9, -21, 11) (14, -22, 9)
+RES  path grazes a boundary (9, -21, 11) (6, -18, 13)
+RES SUMMARY N 18 t 0.35 entries 2 | rel error median 0.004 max 0.005 | twist effects >10%: 0, median |formula-exact| 0.000, median |exact| 0.000 | correlation 0.9997
+RES N 18 t 0.35 z mod 1 [0.843 0.457]
+RES admissible whites 276 of 1620, blacks 276 of 1620
+RES  path grazes a boundary (-26, 20, 5) (-21, 10, 12)
+RES  path grazes a boundary (-26, 20, 5) (-26, 25, 2)
+RES  path grazes a boundary (-26, 20, 5) (-20, 14, 7)
+RES  saddle lost (-26, 20, 5) (-26, 17, 10) dphi 4e-15 2e-14 level 0.00 0.24
+RES  not liquid (saddle within .02 tau of an oval) (22, -12, -11) (-11, 22, -10)
+RES  not liquid (saddle within .02 tau of an oval) (22, -12, -11) (-12, 21, -8)
+RES  saddle lost (22, -12, -11) (26, -17, -8) dphi 2e-14 2e-15 level 0.00 0.08
+RES  not liquid (saddle within .02 tau of an oval) (22, -12, -11) (24, -15, -8)
+RES  not liquid (saddle within .02 tau of an oval) (-25, 19, 5) (-26, 24, 3)
+RES  w (-25, 19, 5) b (-19, 8, 12) N|lam-c| 5.8 3.1 cr 1 | rel err 0.010 0.005 0.010 0.005 | twist effect exact +0.579 +0.002 +0.575 formula +0.587 +0.001 +0.583
+RES  w (-25, 19, 5) b (-21, 12, 10) N|lam-c| 5.8 4.3 cr 1 | rel err 0.011 0.006 0.011 0.006 | twist effect exact +0.546 +0.002 +0.542 formula +0.554 +0.001 +0.551
+RES  path grazes a boundary (-25, 19, 5) (-22, 12, 11)
+RES  saddle lost (24, -19, -6) (25, -15, -9) dphi 2e-15 9e-15 level 0.00 0.07
+RES  w (24, -19, -6) b (22, -14, -7) N|lam-c| 5.6 3.8 cr 1 | rel err 0.005 0.006 0.005 0.006 | twist effect exact -0.004 +0.002 -0.008 formula -0.004 +0.002 -0.008
+RES  path grazes a boundary (24, -19, -6) (20, -5, -14)
+RES  saddle lost (24, -19, -6) (27, -17, -9) dphi 2e-15 1e-14 level 0.00 0.24
+RES  path grazes a boundary (5, -20, 14) (-20, 13, 8)
+RES  path grazes a boundary (5, -20, 14) (12, -22, 11)
+RES  path grazes a boundary (5, -20, 14) (19, -23, 5)
+RES  path grazes a boundary (5, -20, 14) (-26, 20, 7)
+RES  saddle lost (-11, 22, -12) (-17, 24, -6) dphi 2e-15 4e-15 level 0.05 0.00
+RES  saddle lost (-11, 22, -12) (-6, 20, -13) dphi 2e-15 9e-15 level 0.05 0.01
+RES  saddle lost (-11, 22, -12) (-25, 27, -1) dphi 2e-15 6e-15 level 0.05 0.10
+RES  saddle lost (-11, 22, -12) (23, -14, -8) dphi 2e-15 4e-15 level 0.05 0.00
+RES  path grazes a boundary (14, -22, 7) (11, -22, 12)
+RES  path grazes a boundary (14, -22, 7) (6, -19, 14)
+RES  path grazes a boundary (14, -22, 7) (8, -20, 13)
+RES  w (14, -22, 7) b (5, -18, 14) N|lam-c| 3.8 2.6 cr 1 | rel err 0.000 0.000 0.000 0.000 | twist effect exact -0.007 +0.004 -0.014 formula -0.007 +0.004 -0.015
+RES SUMMARY N 18 t 0.35 entries 4 | rel error median 0.005 max 0.011 | twist effects >10%: 4, median |formula-exact| 0.008, median |exact| 0.561 | correlation 1.0000
+RES N 24 t 0.6 z mod 1 [0.99 0.81]
+RES admissible whites 558 of 2880, blacks 558 of 2880
+RES  path grazes a boundary (-32, 19, 12) (16, -26, 11)
+RES  not liquid (saddle within .02 tau of an oval) (-32, 19, 12) (-30, 24, 7)
+RES  path grazes a boundary (-32, 19, 12) (17, -29, 13)
+RES  not liquid (saddle within .02 tau of an oval) (-32, 19, 12) (-26, 13, 14)
+RES  path grazes a boundary (34, -24, -11) (-18, 32, -13)
+RES  path grazes a boundary (34, -24, -11) (33, -28, -4)
+RES  path grazes a boundary (34, -24, -11) (-12, 26, -13)
+RES  path grazes a boundary (34, -24, -11) (35, -33, -1)
+RES  w (-30, 16, 13) b (7, -23, 17) N|lam-c| 7.0 2.6 cr 0 | rel err 0.006 0.007 0.007 0.006 | twist effect exact +0.003 -0.002 +0.003 formula +0.003 -0.002 +0.004
+RES  w (-30, 16, 13) b (11, -24, 14) N|lam-c| 7.0 2.6 cr 0 | rel err 0.006 0.006 0.007 0.006 | twist effect exact +0.003 -0.004 +0.004 formula +0.003 -0.004 +0.004
+RES  not liquid (saddle within .02 tau of an oval) (-30, 16, 13) (-29, 22, 8)
+RES  not liquid (saddle within .02 tau of an oval) (-30, 16, 13) (-35, 32, 4)
+RES  path grazes a boundary (-31, 34, -4) (-6, 26, -19)
+RES  not liquid (saddle within .02 tau of an oval) (-31, 34, -4) (-7, 25, -17)
+RES  not liquid (saddle within .02 tau of an oval) (-31, 34, -4) (-17, 30, -12)
+RES  not liquid (saddle within .02 tau of an oval) (-31, 34, -4) (-14, 29, -14)
+RES  path grazes a boundary (-35, 35, -1) (-15, 29, -13)
+RES  path grazes a boundary (-35, 35, -1) (-9, 27, -17)
+RES  path grazes a boundary (-35, 35, -1) (-26, 34, -7)
+RES  path grazes a boundary (-35, 35, -1) (-23, 36, -12)
+RES  path grazes a boundary (-32, 24, 7) (-26, 17, 10)
+RES  w (-32, 24, 7) b (-25, 9, 17) N|lam-c| 6.5 4.0 cr 1 | rel err 0.002 0.002 0.002 0.002 | twist effect exact +0.003 +0.000 +0.003 formula +0.003 +0.000 +0.003
+RES  w (-32, 24, 7) b (-13, -10, 24) N|lam-c| 6.5 2.7 cr 1 | rel err 0.002 0.002 0.002 0.002 | twist effect exact +0.003 +0.000 +0.003 formula +0.003 +0.000 +0.003
+RES  not liquid (saddle within .02 tau of an oval) (-32, 24, 7) (-33, 30, 4)
+RES  w (-25, 9, 15) b (20, -30, 11) N|lam-c| 3.3 6.8 cr 0 | rel err 0.019 0.019 0.018 0.019 | twist effect exact -0.001 +0.001 -0.002 formula -0.001 +0.001 -0.001
+RES  not liquid (saddle within .02 tau of an oval) (-25, 9, 15) (-30, 25, 6)
+RES  not liquid (saddle within .02 tau of an oval) (-25, 9, 15) (-29, 22, 8)
+RES  w (-25, 9, 15) b (-27, 18, 10) N|lam-c| 3.3 3.6 cr 1 | rel err 0.019 0.019 0.019 0.019 | twist effect exact -0.001 +0.000 -0.001 formula -0.000 +0.000 -0.001
+RES SUMMARY N 24 t 0.6 entries 6 | rel error median 0.006 max 0.019 | twist effects >10%: 0, median |formula-exact| 0.000, median |exact| 0.000 | correlation 0.9961
+RES N 24 t 0.09 z mod 1 [0.5  0.32]
+RES admissible whites 558 of 2880, blacks 558 of 2880
+RES  path grazes a boundary (23, -35, 11) (-29, 19, 11)
+RES  path grazes a boundary (23, -35, 11) (-27, 10, 18)
+RES  path grazes a boundary (23, -35, 11) (-26, 12, 15)
+RES  path grazes a boundary (23, -35, 11) (34, -35, 2)
+RES  w (15, -28, 12) b (22, -31, 10) N|lam-c| 4.9 7.3 cr 1 | rel err 0.003 0.002 0.003 0.002 | twist effect exact +0.031 +0.318 -0.243 formula +0.030 +0.318 -0.243
+RES  w (15, -28, 12) b (28, -34, 7) N|lam-c| 4.9 9.1 cr 1 | rel err 0.004 0.005 0.002 0.007 | twist effect exact +0.045 +0.462 -0.354 formula +0.044 +0.465 -0.357
+RES  w (15, -28, 12) b (23, -31, 9) N|lam-c| 4.9 6.9 cr 1 | rel err 0.000 0.000 0.001 0.001 | twist effect exact +0.030 +0.303 -0.232 formula +0.029 +0.304 -0.233
+RES  path grazes a boundary (15, -28, 12) (-30, 17, 14)
+RES  w (-30, 20, 9) b (-26, 15, 12) N|lam-c| 5.5 3.6 cr 1 | rel err 0.239 0.175 0.232 0.190 | twist effect exact +0.333 +0.037 +0.217 formula +0.443 +0.046 +0.295
+RES  w (-30, 20, 9) b (-35, 30, 6) N|lam-c| 5.5 9.7 cr 1 | rel err 0.003 0.002 0.003 0.001 | twist effect exact -0.066 -0.008 -0.042 formula -0.067 -0.007 -0.044
+RES  path grazes a boundary (-30, 20, 9) (-29, 15, 15)
+RES  w (-30, 20, 9) b (-13, -10, 24) N|lam-c| 5.5 2.7 cr 1 | rel err 0.020 0.024 0.018 0.088 | twist effect exact -4.189 -0.576 -2.343 formula -4.331 -0.559 -2.490
+RES  path grazes a boundary (-5, 24, -20) (-12, 26, -13)
+RES  path grazes a boundary (-5, 24, -20) (24, -4, -19)
+RES  path grazes a boundary (-5, 24, -20) (-21, 31, -9)
+RES  path grazes a boundary (-5, 24, -20) (-13, -10, 24)
+RES  not liquid (saddle within .02 tau of an oval) (25, -35, 9) (19, -30, 12)
+RES  path grazes a boundary (25, -35, 9) (-26, 12, 15)
+RES  not liquid (saddle within .02 tau of an oval) (25, -35, 9) (14, -28, 15)
+RES  not liquid (saddle within .02 tau of an oval) (25, -35, 9) (8, -25, 18)
+RES  w (27, -13, -15) b (33, -22, -10) N|lam-c| 5.3 9.1 cr 1 | rel err 0.037 0.041 0.114 0.024 | twist effect exact -0.081 -0.672 +0.505 formula -0.077 -0.647 +0.487
+RES  w (27, -13, -15) b (34, -24, -9) N|lam-c| 5.3 9.8 cr 1 | rel err 0.134 0.147 0.389 0.090 | twist effect exact -0.078 -0.652 +0.491 formula -0.068 -0.575 +0.433
+RES  not liquid (saddle within .02 tau of an oval) (27, -13, -15) (-19, 32, -12)
+RES  saddle lost (27, -13, -15) (32, -18, -13) dphi 2e-14 2e-14 level 0.00 0.06
+RES  saddle lost (-10, 27, -18) (-19, 30, -10) dphi 2e-15 1e-14 level 0.06 0.00
+RES  saddle lost (-10, 27, -18) (-19, 31, -11) dphi 2e-15 4e-16 level 0.06 0.00
+RES  saddle lost (-10, 27, -18) (-30, 35, -4) dphi 2e-15 5e-15 level 0.06 0.00
+RES  saddle lost (-10, 27, -18) (31, -19, -11) dphi 2e-15 9e-15 level 0.06 0.00
+RES SUMMARY N 24 t 0.09 entries 8 | rel error median 0.013 max 0.389 | twist effects >10%: 15, median |formula-exact| 0.018, median |exact| 0.462 | correlation 0.9992
+RES N 24 t 0.09 z mod 1 [0.5  0.32]
+RES admissible whites 558 of 2880, blacks 558 of 2880
+RES  not liquid (saddle within .02 tau of an oval) (26, -13, -14) (27, -17, -9)
+RES  not liquid (saddle within .02 tau of an oval) (26, -13, -14) (27, -18, -8)
+RES  w (26, -13, -14) b (33, -24, -8) N|lam-c| 4.2 8.1 cr 1 | rel err 0.007 0.008 0.011 0.006 | twist effect exact -0.034 -0.323 +0.245 formula -0.033 -0.321 +0.244
+RES  w (26, -13, -14) b (-15, 27, -11) N|lam-c| 4.2 3.7 cr 0 | rel err 0.006 0.009 0.004 0.010 | twist effect exact +1.218 +0.591 +0.156 formula +1.211 +0.594 +0.151
+RES  path grazes a boundary (-28, 10, 17) (-30, 16, 15)
+RES  path grazes a boundary (-28, 10, 17) (18, -30, 13)
+RES  path grazes a boundary (-28, 10, 17) (-31, 22, 10)
+RES  path grazes a boundary (-28, 10, 17) (-25, 15, 11)
+RES  w (14, -26, 11) b (6, -24, 19) N|lam-c| 2.9 3.4 cr 1 | rel err 0.004 0.001 0.027 0.001 | twist effect exact -0.122 -1.151 +0.875 formula -0.120 -1.155 +0.879
+RES  w (14, -26, 11) b (21, -31, 11) N|lam-c| 2.9 7.8 cr 1 | rel err 0.015 0.013 0.005 0.003 | twist effect exact -0.430 -4.068 +3.098 formula -0.428 -4.133 +3.149
+RES  path grazes a boundary (14, -26, 11) (-29, 16, 14)
+RES  path grazes a boundary (14, -26, 11) (-28, 15, 14)
+RES  saddle lost (-32, 35, -4) (-24, 35, -10) dphi 1e-14 1e-14 level 0.02 0.07
+RES  not liquid (saddle within .02 tau of an oval) (-32, 35, -4) (-23, 32, -8)
+RES  path grazes a boundary (-32, 35, -4) (-17, 27, -9)
+RES  not liquid (saddle within .02 tau of an oval) (-32, 35, -4) (-22, 31, -8)
+RES  saddle lost (25, -10, -16) (-24, 35, -10) dphi 7e-15 2e-14 level 0.00 0.07
+RES  not liquid (saddle within .02 tau of an oval) (25, -10, -16) (-15, 30, -14)
+RES  saddle lost (25, -10, -16) (36, -26, -9) dphi 7e-15 1e-14 level 0.00 0.09
+RES  path grazes a boundary (25, -10, -16) (-15, 27, -11)
+RES  not liquid (saddle within .02 tau of an oval) (-29, 22, 6) (-28, 14, 15)
+RES  not liquid (saddle within .02 tau of an oval) (-29, 22, 6) (-26, 11, 16)
+RES  path grazes a boundary (-29, 22, 6) (-26, 9, 18)
+RES  not liquid (saddle within .02 tau of an oval) (-29, 22, 6) (-31, 19, 13)
+RES  path grazes a boundary (29, -23, -7) (25, -10, -14)
+RES  path grazes a boundary (29, -23, -7) (25, -6, -18)
+RES  path grazes a boundary (29, -23, -7) (36, -27, -8)
+RES  path grazes a boundary (29, -23, -7) (27, -12, -14)
+RES SUMMARY N 24 t 0.09 entries 4 | rel error median 0.007 max 0.027 | twist effects >10%: 11, median |formula-exact| 0.004, median |exact| 0.591 | correlation 1.0000

@@ -1,14 +1,21 @@
 """Direct test of the master formula  E_{A,B} = dbl(A x B) + sum_p eps_p e^{l.n_p} J(p)  with A=A(x) (steepest ascent through c(x)), B=B(y) (steepest descent through c(y)) on the genus 2 curve,
 against exact entries of K_l^{-1}. Branches are transported along the segment from y to x (path of the saddle). usage: master.py N ..."""
-import sys
+import sys,os
 ARGS=sys.argv[1:]; from centre5 import *
 from twist2 import Sl,twisted
 from jkernel import JK
 from hexdd import Hex
 class M(Cs,Sl):
     pass
-tau=.4;a=(1.5,1.5,1.);t=.1; S=M(tau,a,t); S.lv=np.zeros(2); g=S.g; t1=g.t1; JJ=JK(tau,t); LP=lambda u:S.lp(u)
-R2=lambda u:t1(u-S.c0)*t1(u-np.conj(S.c0)); Jf=lambda u:S.J(np.array([u]))[0]
+tau=.4;a=(1.5,1.5,1.);t=float(os.environ.get('T','.1')); S=M(tau,a,t); S.lv=np.zeros(2); g=S.g; t1=g.t1; JJ=JK(tau,t)
+_k=np.arange(6); _c=np.array([(-1)**k*2*g.q**((k+.5)**2) for k in _k]); _m=(2*_k+1)*np.pi; _d=_c*_m
+def t1(u): return (_c*np.sin(_m*u)).sum()             # scalar versions (fast)
+def dt1(u): return (_d*np.cos(_m*u)).sum()
+_k4=np.arange(1,7); _c4=2*(-1.)**_k4*g.q**(_k4*_k4)
+def t4(u): return 1+(_c4*np.cos(2*np.pi*_k4*u)).sum()
+_ref=.31+.07j; _j0=S.J(np.array([_ref]))[0]; _jj=lambda u:t4(u-S.P[1]-S.P[2])*t4(u-S.P[1]+S.P[2])/(t1(u-AL[0])*t1(u-AL[1])*t1(u-AL[2])); _jc=_j0/_jj(_ref)
+R2=lambda u:t1(u-S.c0)*t1(u-np.conj(S.c0)); Jf=lambda u:_jc*_jj(u)
+_lc=S.lp(_ref)-np.array([dt1(_ref-b)/t1(_ref-b) for b in AL]); LP=lambda u:np.array([dt1(u-b)/t1(u-b) for b in AL])+_lc
 class St:      # state on S: u, r=root, ab (abelian map), Io, h
     __slots__=('u','r','ab','I','h')
     def __init__(s,u,r,ab,I,h): s.u,s.r,s.ab,s.I,s.h=u,r,ab,I,h
@@ -29,8 +36,15 @@ def newton(s,x):
     return move(s,u)
 def start(d):
     x=.12*d/np.linalg.norm(d); v=S.sad(x); u=S.c0+v*v; r=(S.sgn*v*S.Rt(np.array([v])))[0]; q=np.sqrt(complex(h2(u,r))); return x,St(u,r,S.ab(v),S.Io_(v),q)
-def track(s,x0,x1,n=60):
-    for k in range(1,n+1): s=newton(s,x0+(x1-x0)*k/n)
+def track(s,x0,x1,n=60):       # adaptive: the saddle may move at most by .1*(distance to c0, ovals) per step, and the root must turn by less than 60 degrees
+    a_,h_=0.,1./n
+    while a_<1-1e-12:
+        h1=min(h_,1-a_); q=newton(s,x0+(x1-x0)*(a_+h1)); d=abs(q.u-s.u); lim=.12*min(abs(((s.u-S.c0).real+.5)%1-.5+1j*(s.u-S.c0).imag),.15)+1e-4
+        if d>lim or not 0<q.u.imag<tau/2:
+            h_=h1/2
+            if h_<2e-4: raise ArithmeticError('track')
+            continue
+        s=q; a_+=h1; h_=min(h_*1.6,1./n)
     return s
 def arm(s,x,sg,dirn,N,step):       # flow from the saddle; sg=+1 ascent of F, -1 descent
     F0=(s.I+x@np.log(np.array([S.h1.E(b,s.u) for b in AL]))).real; P=[s]; e=1e-5; pp=((om(s.u+e,rt(s.u+e,s.r))+x@LP(s.u+e))-(om(s.u-e,rt(s.u-e,s.r))+x@LP(s.u-e)))/(2*e); d=np.exp(-.5j*np.angle(sg*pp))*dirn; s=move(s,s.u+step*d); P.append(s)
@@ -99,3 +113,4 @@ if __name__=='__main__':
         for s1 in (1,-1): ranks.append((np.median([np.max(errs(r,mp,s1)) for r in REC]),nm,s1))
     ranks.sort(); print("RES global choices (median of max error):",[(round(float(m),4),n,q) for m,n,q in ranks[:4]]); _,nm,s1=ranks[0]; mp=MAPS[nm]
     for r in REC: e=errs(r,mp,s1); G=r[6]; print("RES N",r[0],"w",r[1],"b",r[2],"crossings",r[3],"| rel err l=0,(1,0),(0,1),(1,-1):"," ".join("%.1e"%v for v in e),"| if the twist is ignored:"," ".join("%.1e"%abs(G[0]/G[q]-1) for q in (1,2,3)),"| only integral %.1e only J %.1e"%(max(errs(r,mp,s1,0)),max(errs(r,mp,s1,1))),"" if r[7]<1e-6 else "SADDLE LOST %.0e"%r[7])
+

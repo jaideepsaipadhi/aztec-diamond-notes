@@ -2873,3 +2873,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.107 Two-gas law: direct test of the master formula (unequal/THEOREM_BB.md, section 2)
 * The invariance of (double integral + J at the crossings) under moving the contours, tested on the genus 2 curve with twists: intersection numbers +-1.000; values constant to 1e-3 or better in 13 of 16 comparisons although the integral alone changes completely; two exceptions are the predicted ones (contour on the other side of c_0), one is still converging in the step size.
 * Hostile read of sections 3-6: no new error; two points made explicit (exact columns near f_j, side of c_0).
+
+## 12.108 Two-gas law: the twisted formula against exact inverses (unequal/THEOREM_BB.md, section 2)
+* 37 liquid entries at N=18, 24 with N|lambda-c| > 2.5, three twists: median relative error .006; 46 large twist effects (-4.2 ... +3.1) reproduced with median error .007, correlation .9996. This replaces the inconclusive comparison of 12.107.
+* The programs lost the saddle in many first attempts (wrong sheet near c_0, points that are not liquid); those pairs are counted as skipped in the file.
+* Not to be done here: polygons with macroscopic notches.
