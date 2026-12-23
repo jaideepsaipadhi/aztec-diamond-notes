@@ -2664,3 +2664,9 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Rule: match near pairs so that the sum of r is maximal; matched dents drop out; the rest move the shift by sum(s_w-s_b)/2. Proof by expanding det(I+G). Same range as Theorem I; ties excluded.
 * First registered test (mixed_blind) MISSED its criteria in part and was insensitive. Second one (mixed_blind2, tau=.6, t tuned by the rule) passed: misfit <= .017 at N=1024, competing matchings with another limit .062-.332. Large-N part uses the entry formula, not exact solves.
 * Lemma on the size of the single integral: closes a gap in Theorem I, step 2.
+
+## 12.67 All twists (Theorem L, hexproof/PROOF.md)
+* The restriction to small twists is gone (hexagon, tau <= 1; dents in the range of Theorem I): analytic Fredholm gives one good large real twist, convexity of log E e^{l h} bounds everything below it, three circles carries the exponential error over. Convergence in total variation, exponentially fast.
+* The local factor C is entire and the same for even and odd N. Registered test: passed for tau=.3, .45; tau=.6 missed the threshold (1.41e-3 against 1e-3 at N=8,9), still falling (4.7e-4 at 11,12).
+* The central height is log-concave at every N (four functions theorem).
+* Open: c_j >= 0 (independent local part). Numerically true.

@@ -43,7 +43,7 @@ So d_l log E e^{l h} = c(l) + integer + d_l log Th_{+-l}(z_N) + O(e^{-kappa N}).
 * ingred.py: Fay identity of step 6 (4e-14).
 
 ## Not covered
-* |l| is small in the theorem; the numbers for l=.5, 1 suggest it holds there too. Large tau (small gap) needs better loops than straight ones.
+* (|l| small: removed later, see Theorem L.) Large tau (small gap) needs better loops than straight ones.
 * Faces other than f0 in the facet, other angles, hexagons that are not regular, other polygons.
 * Dents at a corner, or with s_b = s_w; ties between matchings; notches.
 * Not refereed by anyone outside this project.
@@ -101,3 +101,20 @@ its level is <= (d_b+d_w) max X_ = -(d_b+d_w) X. And g >= 0: for real u between 
 In its complement all pairs are CROSSING: a NEAR one could be added and would raise the sum. So Theorem J applies to det I_{S^c T^c}. All other terms are smaller by e^{-kappa N}, and det G_{ST} cancels in the ratio. QED
 **Tests.** mixed_blind.py (registered) missed its criteria: exact solves above the threshold in 2 of 10 cases at N=10, and in L1, t=.1 still .10 off at N=512 (halving with N); it also hardly separated the alternatives. mixed_blind2.py (registered; t tuned by the rule itself so that the alternatives differ): passed.
 Misfit of the rule at N=1024: .0000 .0067 .0034 .0169 .0012 (five layouts, 2 or 3 pairs), alternatives with a different limit: .062 to .332. Exact solves at N=10: at most 8.6e-3 in the three well-conditioned layouts; the two ill-conditioned ones (cond < .001) give .095 and .012 and were not counted, as registered.
+
+# All twists: the full law of the central height
+**Theorem L.** Let 0 < tau <= 1. There are integers m_N and an entire, 2 pi i-periodic function C(l), the same for even and odd N, such that for every compact set D of complex l there is kappa_D > 0 with
+  E e^{l(h(f0)-m_N)} = C(l) Th_{l'}(z_N)/Th_0(z_N) + O(e^{-kappa_D N}) uniformly on D  (l' = +-l as in Theorem H).
+So along each parity h(f0)-m_N converges in total variation, with exponentially small error, to a log-concave law on Z with tails lighter than any exponential. For dents (range of Theorem I, no ties) the same holds for all l: K_l^{-1} minors as in Theorems I, J, K, and the limit law is C(l) Th_{l'}(z')/Th_0(z'), z' the shifted parameter, with the SAME C.
+*Proof.* Write f_N(l) = E e^{l(h-m_N)}.
+1. (A good real twist.) Fix L > 0 and a thin complex neighbourhood U of [0,L+1] on which Th_l(z_N) has no zero for either parity (it is positive for real l). Form the approximate inverse of step 5 of Theorem H for l in U: columns K^{-1}(.,w') for |w'| < R, P_l(.,w') for |w'| >= R, with R = R(U) so large that the far columns of E_l are small. The near columns are finitely many and need not be small.
+E_l is trace class in the weighted space, analytic in l, and converges uniformly on U as N -> infinity (its parts that see N are O(e^{-kappa N}), the rest does not depend on N or its parity). So det(1+E_l) converges uniformly to an analytic function D(l). At l=0 the near columns of E_0 vanish, so D(0) != 0 and D has isolated zeros. Choose real L' in (L,L+1) with D(L') != 0.
+2. (Uniform bound.) At l=L' the inverse (1+E)^{-1} is bounded uniformly in N, so steps 6-8 of Theorem H apply there and give |(log f_N)'(L')| <= B. For real l, (log f_N)'' is a variance, so (log f_N)' is increasing; hence log f_N(L') <= L'B. The same at some -L''. Since |f_N(l)| <= f_N(Re l) <= f_N(L')+f_N(-L''), the f_N are uniformly bounded on the strip |Re l| <= L.
+3. (Propagation.) On |l| <= l0 Theorem H gives f_N = F + O(e^{-kappa N}) along each parity, F the limit. By step 2 the f_N are a normal family on |l| < L, and Hadamard's three circles theorem gives f_N - F = O(e^{-kappa_rho N}) on |l| <= rho < L. L is arbitrary, so F is entire.
+4. (C is entire.) C = F Th_0(z)/Th_l(z) for either parity. The zeros of l -> Th_l(z) are where e^{l-4 pi z/tau} = -e^{(2 pi/tau)(2j+1)}. Replacing z by z+1/2 moves them by 2 pi/tau, half their spacing: the two parities have no common zero, so C has no pole. Periodicity: h is an integer.
+5. (Total variation.) P(h-m_N=k) is a Fourier coefficient of f_N on the imaginary axis, so each converges exponentially fast; the bound of step 2 with large L controls the tails.
+6. (Log-concavity, at every finite N.) If h_1, h_2 are height functions of tilings with h_1(f0)=k-1, h_2(f0)=k+1, then min(h_1+1,h_2) and max(h_1+1,h_2)-1 are height functions of tilings with value k at f0, and together they use the same dimers. The four functions theorem (Ahlswede-Daykin) on the lattice of height functions gives P(k-1)P(k+1) <= P(k)^2.
+7. (Dents.) Theorem I-K ratios are bounded at l=L' by the same argument, so steps 2-3 apply to the damaged hexagon. QED
+**Tests.** alltwist.py (registered): the Laurent coefficients of C from N and N+1 on |q|=1. tau=.3, .45: difference 2e-10 ... 1e-5 at (9,10), and below the registered 1e-3 at (8,9). tau=.6 MISSED the threshold: 1.41e-3 at (8,9); it keeps falling, 4.7e-4 at (11,12) (alltwist2.out).
+Dent formula at l = 2.5i, 3i, 3: relative error 8e-6 ... 6e-4 (crossing) and 8e-9 ... 5e-8 (near) at N=10.
+**Not proved.** All computed c_j are >= 0 up to the finite-N error, which would mean: central height = local gas variable + independent discrete Gaussian. Only the generating-function identity is proved here.

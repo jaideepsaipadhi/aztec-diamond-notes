@@ -1,0 +1,10 @@
+tau .6 min c_j -2.4e-08
+tau .6 differences N=4..11: 1.35e-02 1.28e-02 4.27e-03 4.10e-03 1.41e-03 1.37e-03 4.77e-04 4.68e-04
+log-concave, tau 0.45 True
+log-concave, tau 0.6 True
+tau 0.45 t 0.1 l 2.5j rel. error N=4,6,8,10: crossing 3e-01 2e-02 8e-04 7e-05 | near 6e-05 4e-06 5e-07 9e-09
+tau 0.45 t 0.1 l 3j rel. error N=4,6,8,10: crossing 3e-01 2e-02 9e-04 8e-05 | near 4e-05 4e-06 5e-07 8e-09
+tau 0.45 t 0.1 l 3.0 rel. error N=4,6,8,10: crossing 9e-01 1e-01 7e-03 6e-04 | near 6e-04 2e-05 2e-06 3e-08
+tau 0.45 t 0.3 l 2.5j rel. error N=4,6,8,10: crossing 2e-02 1e-03 9e-05 8e-06 | near 2e-04 2e-05 2e-06 2e-08
+tau 0.45 t 0.3 l 3j rel. error N=4,6,8,10: crossing 2e-02 1e-03 9e-05 9e-06 | near 6e-05 1e-05 2e-06 1e-08
+tau 0.45 t 0.3 l 3.0 rel. error N=4,6,8,10: crossing 9e-02 5e-03 4e-04 4e-05 | near 2e-03 1e-04 9e-06 5e-08
