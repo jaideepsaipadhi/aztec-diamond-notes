@@ -1,0 +1,16 @@
+RES tau 0.3 a (1.5, 1.5, 1.0) oval 1 gas points 1648 min over pairs of c+(x')+d-c-(x): -0.0553 at [ 0.82 -0.04 -0.79] [ 0.11 -0.84  0.73] | interface x': -0.0060 | min gap c+-c- 0.0000
+RES tau 0.3 a (1.5, 1.5, 1.0) oval 2 gas points 1648 min over pairs of c+(x')+d-c-(x): -0.0553 at [-0.04  0.82 -0.79] [-0.84  0.11  0.73] | interface x': -0.0117 | min gap c+-c- 0.0000
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 1 gas points 1169 min over pairs of c+(x')+d-c-(x): -0.0380 at [ 0.92 -0.28 -0.64] [ 0.28 -0.92  0.64] | interface x': 0.0005 | min gap c+-c- 0.0000
+RES tau 0.4 a (1.5, 1.5, 1.0) oval 2 gas points 1169 min over pairs of c+(x')+d-c-(x): -0.0380 at [-0.28  0.92 -0.64] [-0.92  0.28  0.64] | interface x': -0.0050 | min gap c+-c- 0.0000
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 1 gas points 1101 min over pairs of c+(x')+d-c-(x): -0.0355 at [ 1.43 -0.5  -0.92] [ 0.33 -0.92  0.59] | interface x': 0.0021 | min gap c+-c- 0.0000
+RES tau 0.4 a (2.0, 1.75, 1.25) oval 2 gas points 1101 min over pairs of c+(x')+d-c-(x): -0.0355 at [-0.32  0.92 -0.59] [-1.42  0.5   0.92] | interface x': 0.0016 | min gap c+-c- 0.0000
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 1 gas points 956 min over pairs of c+(x')+d-c-(x): -0.0287 at [ 1.91 -0.8  -1.11] [ 0.53 -0.97  0.44] | interface x': 0.0012 | min gap c+-c- 0.0000
+RES tau 0.4 a (2.5, 2.0, 1.5) oval 2 gas points 956 min over pairs of c+(x')+d-c-(x): -0.0287 at [-0.53  0.98 -0.44] [-1.91  0.8   1.11] | interface x': 0.0038 | min gap c+-c- 0.0000
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 1 gas points 380 min over pairs of c+(x')+d-c-(x): -0.0095 at [ 1.03 -0.71 -0.32] [ 0.71 -1.03  0.32] | interface x': -0.0007 | min gap c+-c- 0.0000
+RES tau 0.65 a (1.5, 1.5, 1.0) oval 2 gas points 380 min over pairs of c+(x')+d-c-(x): -0.0095 at [-0.71  1.03 -0.32] [-1.03  0.71  0.32] | interface x': 0.0030 | min gap c+-c- 0.0000
+RES tau 0.5 a (1.375, 1.375, 1.0) oval 1 gas points 1248 min over pairs of c+(x')+d-c-(x): -0.0194 at [ 0.79 -0.22 -0.57] [ 0.22 -0.79  0.57] | interface x': 0.0007 | min gap c+-c- 0.0000
+RES tau 0.5 a (1.375, 1.375, 1.0) oval 2 gas points 1248 min over pairs of c+(x')+d-c-(x): -0.0194 at [-0.22  0.79 -0.57] [-0.79  0.22  0.57] | interface x': -0.0018 | min gap c+-c- 0.0000
+RES tau 0.8 a (2.0, 2.0, 1.0) oval 1 gas points 39 min over pairs of c+(x')+d-c-(x): 0.0000 at [ 1.75 -1.82  0.07] [ 1.75 -1.82  0.07] | interface x': 0.0118 | min gap c+-c- 0.0000
+RES tau 0.8 a (2.0, 2.0, 1.0) oval 2 gas points 39 min over pairs of c+(x')+d-c-(x): 0.0000 at [-1.75  1.83 -0.08] [-1.75  1.83 -0.08] | interface x': 0.0129 | min gap c+-c- 0.0000
+RES tau 0.65 a (3.0, 2.5, 1.0) oval 1 gas points 12 min over pairs of c+(x')+d-c-(x): 0.0001 at [ 2.78 -2.31 -0.46] [ 2.78 -2.31 -0.46] | interface x': 0.0620 | min gap c+-c- 0.0001
+RES tau 0.65 a (3.0, 2.5, 1.0) oval 2 gas points 12 min over pairs of c+(x')+d-c-(x): 0.0001 at [-2.78  2.31  0.46] [-2.78  2.31  0.46] | interface x': 1000000000.0000 | min gap c+-c- 0.0001

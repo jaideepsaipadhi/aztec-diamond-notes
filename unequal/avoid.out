@@ -1,0 +1,12 @@
+RES tau 0.3 a (1.5, 1.5, 1.0) liquid cells {lam>c} at the centre: 2 | 27992 cells, reaches outer oval: True ; 2776 cells, reaches outer oval: True
+RES tau 0.4 a (1.5, 1.5, 1.0) liquid cells {lam>c} at the centre: 2 | 28098 cells, reaches outer oval: True ; 2674 cells, reaches outer oval: True
+RES tau 0.4 a (2.0, 1.75, 1.25) liquid cells {lam>c} at the centre: 2 | 2707 cells, reaches outer oval: True ; 28060 cells, reaches outer oval: True
+RES tau 0.4 a (2.5, 2.0, 1.5) liquid cells {lam>c} at the centre: 3 | 12973 cells, reaches outer oval: True ; 15018 cells, reaches outer oval: True ; 2774 cells, reaches outer oval: True
+RES tau 0.65 a (1.5, 1.5, 1.0) liquid cells {lam>c} at the centre: 3 | 2554 cells, reaches outer oval: True ; 14114 cells, reaches outer oval: True ; 14114 cells, reaches outer oval: True
+RES tau 0.5 a (1.375, 1.375, 1.0) liquid cells {lam>c} at the centre: 3 | 13837 cells, reaches outer oval: True ; 3108 cells, reaches outer oval: True ; 13837 cells, reaches outer oval: True
+RES tau 0.8 a (2.0, 2.0, 1.0) liquid cells {lam>c} at the centre: 3 | 14758 cells, reaches outer oval: True ; 1242 cells, reaches outer oval: True ; 14758 cells, reaches outer oval: True
+RES tau 0.65 a (3.0, 2.5, 1.0) liquid cells {lam>c} at the centre: 3 | 5658 cells, reaches outer oval: True ; 24536 cells, reaches outer oval: True ; 556 cells, reaches outer oval: True
+RES tau 0.3 a (1.3, 1.3, 1.0) below threshold
+RES tau 0.5 a (2.2, 1.4, 1.2) liquid cells {lam>c} at the centre: 3 | 19962 cells, reaches outer oval: True ; 2947 cells, reaches outer oval: True ; 7834 cells, reaches outer oval: True
+RES tau 1.0 a (2.0, 2.0, 1.0) liquid cells {lam>c} at the centre: 2 | 29712 cells, reaches outer oval: True ; 1044 cells, reaches outer oval: True
+RES tau 1.0 a (3.0, 2.5, 2.0) liquid cells {lam>c} at the centre: 3 | 22186 cells, reaches outer oval: True ; 2545 cells, reaches outer oval: True ; 6055 cells, reaches outer oval: True

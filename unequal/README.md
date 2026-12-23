@@ -1,3 +1,5 @@
+**Contents.** PROOF.md: Theorems X, Y (one gas region). TWOGAS.md: the two-gas prediction and its tests. BRANCH.md: Theorem Z (branch point). THEOREM_AA.md: inverse Kasteleyn matrix and local statistics beyond the threshold (one continuous proof). KERNEL2.md: working log; its last part has the open work on the two-gas law (a conjecture). The rest of this file is the first registered prediction, unchanged.
+
 # Hexagons with unequal sides (one-angle class): registered prediction (written before any run)
 Hexagon -A_k <= n_k <= B_k, sum A = sum B; opposite sides equal: l_1 = A_2+A_3-B_1 = B_2+B_3-A_1, and cyclic. Same weights (tau,t), angles 1/6,1/2,5/6, p=(7/6,1/2,11/6), q=(1/6,3/2,5/6).
 Idea: if there is one gas region, the liquid region is an annulus and covers the half base curve (an annulus) twice; by Riemann-Hurwitz the cover is unramified, so it is the same double cover C/(2Z+i tau Z). Exponents: R = prod Eh(p_k,u)^{A_k} / Eh(q_k,u)^{B_k}.

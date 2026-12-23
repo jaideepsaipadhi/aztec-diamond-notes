@@ -1,3 +1,5 @@
+**Working log. For the finished part (inverse matrix, local statistics) read THEOREM_AA.md instead; steps 1-3 here contain superseded passages. The twisted matrix and the two-gas law are only here (step 4 to the end).**
+
 # The inverse Kasteleyn matrix beyond the threshold: a genus 2 approximate inverse (tested, not proved)
 Setting: TWOGAS.md, BRANCH.md. S = genus 2 double cover with branch point c_0, omega its odd differential (double zeros at c_0, conj c_0), R^N = exp(N int omega).
 nu_1, nu_2 = holomorphic differentials with int_{O_i} nu_j = delta_ij, D = int_zeta^eta (nu_1,nu_2); Th_S(v) = sum_k exp(-(1/2)(k+v)^T Q (k+v)); Th_odd = the same sum over k+(1/2,0) with sign (-1)^{k_1}; h^2 = sum_j d_j Th_odd(0) nu_j/du.
@@ -235,6 +237,7 @@ Correction first: the statement "next to the centre the cell b(j) is bad for O_j
  Only column sums (norm on l^1 with weight) are needed for the Neumann series.
 **Theorem AA (inverse Kasteleyn matrix with two gas regions).** Fix tau and a hexagon shape beyond the threshold (exactly one branch point, Theorem Z), N a_k integers. The approximate inverse Phat above (charts by the two partitions, explicit expression in the disc) satisfies K Phat = 1+E with weighted column sums O(N^{-1/3}); so K^{-1} = Phat(1+E)^{-1}.
  For t for which Th_S(z) is the positive theta series of real z, i.e. all real t. The constants depend on tau and the shape.
+(CORRECTED in THEOREM_AA.md: for gas points this proof overlooks a term; it needs the condition (J0) there. The weight (c+ + lambda)/2 also has to be replaced by c+.)
 **Corollary (local statistics).** In the interior of the hexagon away from the arctic curves the dimer statistics near N x converge to: the liquid measure with parameter c(x), also at the centre x=0; the gas measure in both gas regions; frozen outside.
  *Proof.* K^{-1}-Phat = -Phat E + Phat E^2 - ...: in sum_{w'} Phat(b,w')E(w',w), with w' on an interface the term is <= poly e^{N(c-(w')-c+(b)+c-(w)-lambda(w'))} <= e^{N(c-(w)-c+(b))} e^{-gN}; with w' in the disc O(N^{-1/3}). For b, w at bounded distance this is o(1) in the gauge, and Phat converges to the local kernel (end points c(x), or closed loop, or cone). QED
 **Checks.** polres.out, polres_c0.out, polres2.out: r^2 * (relative residual of T), maximum over 8 directions, tau=.4, sides (1,1,2): with the corrector 2.4-3.9 for r >= 8 (coarse step, N <= 640; fine step to N = 2560) at every position (|y| = 0, .03, .1, .3, .5) and N = 40 ... 2560; without it the number grows like r, i.e. residual 1/r, which would give no small column sum.

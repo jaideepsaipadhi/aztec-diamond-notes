@@ -2827,3 +2827,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Theorem AA: the (untwisted) inverse Kasteleyn matrix for every hexagon beyond the threshold, error O(N^{-1/3}); corollary: local statistics (liquid, also at the centre; two gas regions; frozen). All steps written; the repairs are not re-read yet.
 * Check: residual of the explicit kernel is 3/r^2, uniformly up to N=2560 and at the branch point.
 * The two-gas law is still a conjecture (needs the twisted matrix).
+
+## 12.100 Theorem AA rewritten as one proof (unequal/THEOREM_AA.md); second reading
+* The second reading found two problems and one false step. (1) The weight on the interfaces conflicted with the estimates in the central disc; the weight c+ alone works everywhere and is simpler. (2) Columns close to the centre must not use the level contour of w; an explicit amplitude replaces it, with two scales.
+* (3) The corollary overlooked a term for gas points. The inequality that would remove it is false (gaslip.out). It is absent if the interfaces avoid the gas regions (J0): true in 11 of 11 shapes, not proved. Liquid and frozen points and Theorem AA itself do not need this.
+* KERNEL2.md is now marked as a log.
