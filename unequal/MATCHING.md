@@ -17,7 +17,7 @@ Candidate proof, read only inside the project. a_1 = a_2, shape fixed beyond the
  Total mass: N nu* = (1/2 pi i) oint omega round the cut = 2H-l_2 by the definition of H (checked below).
 ## 3. Asymptotics
  W_j is a mean field model with Coulomb repulsion at beta = 2, analytic interaction and potential, strictly convex energy, one off-critical cut. The large-N expansion of Borot-Guionnet-Kozlowski (IMRN 2015, arXiv:1312.6664) applies: log W_j = N^2 A_0(nu)+A_1(nu)-(1/12)log N+O(1/N), A_i smooth near nu*, no oscillating terms in the one-cut case.
-  (To be checked against their hypotheses in detail: the variables live on a circle; outside a neighbourhood of the arc the integrand is exponentially small, so one may cut the circle.)
+  (The hypotheses are checked one by one in MATCHING_HYP.md, including the circle and the case j*/N -> 0.)
  A_0'(nu*) = 0, hence log W_{j*+k} = const+(1/2)A_0''(nu*)k^2+O((1+|k|^3)/N).
  *Curvature:* d omega/d nu is the odd holomorphic differential nu_- of S, normalised by (1/2 pi i) oint_{cut} nu_- = 1 (in units of N), and -A_0'' = |int_{O_1} nu_-| =: kappa. The odd part of the period matrix gives kappa = q/2, q = Q11-Q12. QED
 
@@ -31,5 +31,5 @@ Candidate proof, read only inside the project. a_1 = a_2, shape fixed beyond the
  A first version compared the second difference at the nearest integer with q/2 and found a constant discrepancy of .05. That was the test: for scaled shapes the nearest integer is off by a fixed fraction of N.
 
 ## 5. Not covered
- * F(th)/N -> 0 but -F(th) >> log N: there j -> infinity, j/N -> 0. The expansion is not uniform down to nu = 0 as quoted. For two equal sides the law itself is covered (Theorem DD with Theorem EE); only its simplification to a Gaussian form is not proved there.
+ * (Covered now, up to a uniformity statement: F(th)/N -> 0, -F(th) >> log N. See MATCHING_HYP.md.)
  * Unequal sides: G is not positive on gamma; one would need a Riemann-Hilbert or steepest descent argument on a curved arc.

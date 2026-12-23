@@ -2950,3 +2950,7 @@ Checked numerically on 5 marginal shapes.
 unequal/MATCHING.md. W_j is a Coulomb gas of j particles on the loop; its equilibrium measure is the curve of Theorem Z (cut from c0 to conj c0, zero chemical potential = vanishing integrals over the ovals). One-cut expansion (Borot-Guionnet-Kozlowski) gives a Gaussian in j with centre 2H-l2 and curvature q/2, i.e. the two-gas law.
 Checked with 600 digits: centre error halves, curvature error falls by 4 when the size doubles.
 So in the window -eps N <= F(th) <= -eps' N the two-gas law has a second derivation, independent of the genus 2 kernel.
+
+### 12.123 Hypotheses for the matching checked
+unequal/MATCHING_HYP.md. All hypotheses of Borot-Guionnet-Kozlowski hold for W_j (two equal sides); the pair interaction is the Dirichlet Green function of a strip, with Fourier coefficients (pi/tau)tanh(K/2)/K > 0. Predicted term -(1/12)log N confirmed to 1e-4. The regime j*/N -> 0 is included after rescaling (limit: unitary ensemble); error O(1/j*).
+Taken for granted: uniformity of the expansion in a compact family of interactions.

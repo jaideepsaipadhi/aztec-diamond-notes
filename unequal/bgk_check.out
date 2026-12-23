@@ -1,0 +1,6 @@
+tau 0.3 max of |-log| ratio-1 for k=0..4: 1.4e-03 (midpoint rule with a log singularity: O(1/n))
+tau 0.6 max of |-log| ratio-1 for k=0..4: 1.4e-03 (midpoint rule with a log singularity: O(1/n))
+tau 1.5 max of |-log| ratio-1 for k=0..4: 1.4e-03 (midpoint rule with a log singularity: O(1/n))
+tau 0.4 (12, 12, 8) scales [2, 3, 4, 6] | coefficient of log N: -0.08327 (expected -0.08333)
+tau 0.6 (20, 20, 14) scales [1, 2, 3, 4] | coefficient of log N: -0.08328 (expected -0.08333)
+tau 0.3 (12, 12, 7) scales [1, 2, 3, 4] | coefficient of log N: -0.08325 (expected -0.08333)
