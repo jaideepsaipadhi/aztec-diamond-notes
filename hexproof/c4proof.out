@@ -1,0 +1,5 @@
+RES threshold tau_0 = 0.864803 D>0 for all r in [1e-6,r(.868)]: False
+RES tau 0.3 max violation (should be <= grid error): V 0.0001 0.0011 P1 -0.1137 Q1 -0.0127
+RES tau 0.6 max violation (should be <= grid error): V 0.0001 0.0001 P1 0.0000 Q1 0.0000
+RES tau 0.85 max violation (should be <= grid error): V -0.0001 -0.0000 P1 0.0000 Q1 0.0000
+RES D(r)>0 for 1e-6<=r<=r(tau), interval arithmetic: tau=.86: True tau=.8645: True tau=.866 (should fail): False

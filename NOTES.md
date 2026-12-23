@@ -2721,3 +2721,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * The approximate inverse works in the liquid region: local statistics, height changes Delta_ij and the limiting t-surface (one per parity of N), under two level conditions (C4),(C5) checked on grids for tau = .3 ... .85, NOT proved. (C5) fails near mid-sides from tau about .9; coarse grid had missed it.
 * Edge probabilities checked against exact values (rms*sqrt N about .2). Limiting surface: conformal, space-like numerically.
 * van Horssen-Kuijlaars have the rough-phase kernel for all parameters; our part (1) overlaps with theirs. Formulas not yet compared.
+
+## 12.78 Conditions (C4),(C5) proved (hexproof/PROOF.md)
+* Theorem V (liquid region, t-surface of the hexagon) now holds for 0 < tau <= .8645, with one cited input: van Horssen-Kuijlaars Theorem 3.3 (four zeros on the bounded oval). Threshold tau_0 = .8648 from an explicit series; above it only our bound for the local terms fails.
+* Their differential is 3 dF_x with x=(xi1-xi2,-xi1,xi2): same critical point, so our local limit agrees with their Theorem 3.9 (same Gibbs measure).
