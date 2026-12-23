@@ -2772,3 +2772,7 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 ## 12.88 Theorem Z: the branch point exists and is unique (unequal/BRANCH.md)
 * For every tau>0 and every hexagon shape: either log|R| has six sign changes on the inner oval, or there is exactly one admissible branch point (or the shape is on the curve between). The branch points parametrise the shapes beyond the threshold one-to-one.
 * Proof by zero counting, a local deformation argument and a winding number. Not yet given a hostile read. The two-gas law itself is still a tested conjecture.
+
+## 12.89 The inverse Kasteleyn matrix with two gas regions (unequal/KERNEL2.md)
+* Explicit approximate inverse on the genus 2 cover: Szego kernel times sqrt(du)sqrt(du), no free constant. Against exact inverses (N=8...20): error 9e-6 in a gas region, 2e-5 between the two gas regions, .001-.01 in the liquid, order 1 only where the three charts meet (predicted).
+* Plan for the proof of the two-gas law; the new ingredient is a smooth parametrix at the centre. Nothing proved yet.
