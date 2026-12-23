@@ -11,7 +11,8 @@ def cond(tau,t,N):
     return o
 def job(a): return job2(a),cond(*a[:3])
 if __name__=='__main__':
-    P=((.3,.1),(.3,-.15),(.45,.1),(.45,-.15)); Ns=(4,6,8,10); J=[(tau,t,N,.8) for N in Ns[::-1] for tau,t in P]
+    # N=4 dropped: the two dents of configuration A coincide there
+    P=((.3,.1),(.3,-.15),(.45,.1),(.45,-.15)); Ns=(6,8,10); J=[(tau,t,N,.8) for N in Ns[::-1] for tau,t in P]
     with ProcessPoolExecutor(2) as ex: R=dict(zip(J,ex.map(job,J)))
     for tau,t in P:
         for c in "ABC": r=[(R[tau,t,N,.8][0][c],R[tau,t,N,.8][1][c]) for N in Ns]; print("tau",tau,"t",t,"config",c,"R",' '.join("%.4f"%x[0][0] for x in r),"| log misfit, formula",' '.join("%+.0e"%x[0][1] for x in r),"| no shift",' '.join("%+.0e"%x[0][2] for x in r),"| cond",' '.join("%.2f"%x[1] for x in r),flush=True)

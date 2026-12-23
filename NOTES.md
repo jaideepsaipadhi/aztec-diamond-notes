@@ -2654,3 +2654,8 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * PRE-REGISTERED RULE FAILED (b3c303d): regimes interchanged for adjacent sides. The formula P_l/P_0 passed in all 24 cases (N=9: worst 6e-4). Corrected rule tested after the fact only (regimes.out).
 * levels_dent2.out: white column wrong (included a ray without single integrals); corrected in levels_dent3.out.
 * Leading-order shift converges slowly (large 1/N constant), as in the Aztec case; level-wise saddles fix it (shiftlimit.out).
+
+## 12.65 Level inequalities proved; several crossing pairs (hexproof/PROOF.md)
+* (C1),(C2) proved for tau <= 1: Theorem H is unconditional there (|l| small). (C3) proved for tau <= 1/2 and dents at distance >= 4r/(1-r)^2 from the corners, r=exp(-2pi/(3tau)), and for tau <= 1 near mid-side. Partly interval arithmetic (ineq.py).
+* Theorem J: several pairs, all crossing: shift moves by sum(s_w-s_b)/2, by Fay's identity.
+* Two registered two-pair tests FAILED (pairs_blind, pairs_blind2; the first diagnosis, wrong lifts, was itself wrong). Cause: ill-conditioned 2x2 determinant for odd N at those t. Third registered test, well-conditioned N, passed (12/12, <= 4e-5 at N=10), but it hardly tests the shift itself.

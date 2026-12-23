@@ -5,11 +5,12 @@ R(u) = prod_k (Eh(al_k,u)/Eh(al_k+1,u))^{s_k}, s=(-,+,-), on the double cover C/
 F_x(u) = log|R(u)| + sum_k x_k log|E(al_k,u)|: level at the point x = n/N. M = value of log|R| at q_k+i tau/2.
 Th_l(v) = sum_k exp(l k - (2 pi/tau)(k+v)^2), z_N = -t+N/2.
 
-**Two explicit conditions on tau** (checked numerically, not proved, for tau = .1 ... 1; (C1) fails for the straight loops used here at tau = 1.6):
+**Two explicit conditions on tau** (PROVED for 0 < tau <= 1, see "Proof of the level conditions" at the end; (C1) fails for the straight loops used here at tau = 1.6):
+(C1) fails for the straight loops used here at tau = 1.6):
 (C1) on each ray s(-1,-1,2), 0<=s<=1/2 (and rotations): min F on Re u = q_i, q_j > max F on Re u = p_i, p_j, where i,j are the two equal coordinates. The difference is concave in s, so only s=0 (value 2M) and s=1/2 matter.
 (C2) min over Re u=1/3 of 2(l(1/2)-l(1/6)) > X, l(a)=log|E(0,a+iv)|, X = l(1/3)-l(0) at v = tau/2.
 
-**Theorem H.** Under (C1), (C2) there are l0, kappa > 0, an analytic C(l), not depending on N, and integers m_N with, for complex |l| <= l0,
+**Theorem H.** Let 0 < tau <= 1 (or any tau with (C1), (C2)). There are l0, kappa > 0, an analytic C(l), not depending on N, and integers m_N with, for complex |l| <= l0,
   E e^{l h(f0)} = C(l) e^{l m_N} Th_{l'}(z_N)/Th_0(z_N) (1+O(e^{-kappa N})),  l' = l or -l according to the orientation of h (in the code: -l).
 So for N of fixed parity h(f0)-m_N converges in law with exponentially small error, and between the two parities the shift moves by 1/2.
 
@@ -51,7 +52,7 @@ So d_l log E e^{l h} = c(l) + integer + d_l log Th_{+-l}(z_N) + O(e^{-kappa N}).
 Remove one black vertex b on a side n_i=N and one white vertex w on a side n_j=-N. For x_b=b/N fixed, F_b has one zero s_b on the outer oval between the two neighbouring zeros p of R (it is a maximum there); F_w has one zero s_w between two poles q (a minimum). A = F_b(s_b), B = F_w(s_w).
 **Two types.** All symmetries used: rotation; u->2/3-u with n->-n (exchanges colours); u->1/3-u (exchanges n_2,n_3). So take b on n_1=N. For w on the adjacent side n_2=-N: the pair is NEAR if s_w < s_b (both close to the common corner), CROSSING if s_b < s_w. Mirror image for n_3=-N. Pairs on opposite sides are always CROSSING.
 **Condition (C3)** for x_b and x_w (levels_dent3.py, "singles" and D0, D1): (a) on the vertical loop through s_b, suitably deformed, F_b >= A with equality only at s_b; (b) every other loop needed for the zeta circle has min F_b > A;
-(c) for b in chart i and w' on the rays of step 3, some loop in the two cells next to p_i has max(F_{w'}-F_b) < phi(s')-A. The same for w with signs reversed. Checked numerically for tau=.1 ... .8 for all sampled positions up to 2% from a corner, tau=1 up to 5%.
+(c) for b in chart i and w' on the rays of step 3, some loop in the two cells next to p_i has max(F_{w'}-F_b) < phi(s')-A. The same for w with signs reversed. PROVED for tau <= 1/2 and both dents at distance (in units of the side) >= d0 = 4r/(1-r)^2, r = e^{-2 pi/(3 tau)}, from the corners (d0 = .0037, .039, .063 at tau = .3, .45, .5), and for tau <= 1 for dents near the middle of the sides; numerically it holds in a larger range (levels_dent3.out, sanity_a.out).
 
 **Theorem I.** Assume (C1)-(C3), |l| <= l0. Then E' e^{l h'}/E e^{l h} = K_l^{-1}(b,w)/K^{-1}(b,w) (up to e^{l integer}) equals
  NEAR: 1+O(e^{-kappa N}): the law of the central height does not change, up to an integer.
@@ -65,3 +66,27 @@ Remove one black vertex b on a side n_i=N and one white vertex w on a side n_j=-
 **Checks.** dents_hex.out, dents_hex2.out, dents_blind.out: exact solves against P_l/P_0, 24 new pairs at N=9: worst 6e-4, error falls with N in every case.
 regimes.out: NEAR: misfit of "no shift" falls to 5e-10 (tau=.45) or below 1e-14 (tau=.3) at N=64 for pairs well inside the regime, slower near s_b=s_w. shiftlimit.out: CROSSING: leading order .0019 at N=256 in the worst case (it first rises, then falls), 6 to 100 times better when every level k gets its own saddle.
 **Failed prediction.** The rule pre-registered in b3c303d had the two regimes interchanged for adjacent sides (the single integral had been forgotten in step 1). The run refuted it: "no shift" missed by up to .2 where I had predicted it. The rule above was corrected afterwards; regimes.out is a test after the fact. The full formula P_l/P_0, registered in the same script, passed.
+
+# Proof of the level conditions (ineq.py)
+Put r = e^{-2 pi/(3 tau)}, L = log(1/r), y = v/tau, c = cos 2 pi y, l_k = log|1-r^k e^{2 pi i y}|, c_k = 2 if 3|k and -1 otherwise. By Jacobi's transformation, exactly,
+ Y := log|R| on Re u = q_i = L/4 - l_0 - 2 sum (-1)^k l_k = L/4 + sum_n cos(2 pi n y)/n a(r^n), a(x) = (1-x)/(1+x);
+ X_ := log|E(0,iv)/E(0,1/3+iv)| = -L/3 + l_0 + sum c_k l_k = -L/3 - sum_n cos(2 pi n y)/n b(r^n), b(x) = (1-x^2)/(1+x+x^2);
+ Z := log|E(0,1/2+iv)/E(0,1/6+iv)| = L/6 + sum_j (2 l_{3j+3/2} - l_{3j+1/2} - l_{3j+5/2}).
+M = Y(1/2), X = -X_(1/2). Y > 0 for every tau: log|R| vanishes on the two symmetry lines Re u = 0, 1/3 and has only a positive pole in between (maximum principle). So M > 0.
+Loop identities: on the ray s(-1,-1,2), F = Y - s X_ on Re u = q_1 and q_2, F = -Y - s X_ on Re u = p_1 and p_2.
+For b = (1,x,-1-x): F = Y-(1+x)X_ on Re u = q_3, F = Y + x X_ on Re u = q_2; for w' on the rays: F_{w'}-F_b = (w'_2-x) X_ on Re u = p_2 (R cancels).
+**(C1).** Let W = X_(1/2) - X_(y) >= 0 (X_ decreases in c). zeta level: Y - sX_ >= M + sX. eta level: -Y - sX_ = sX - (Y - sW) and Y - sW >= M: linear in s, true at s=0 (Y increases in c), and at s=1/2 because Y - W/2 increases in c. So the gap is exactly 2M.
+ The three monotonicities, after multiplying d/dc by the positive factor 2(1-c) or 4(1-c), are inequalities 1 + (1-c) sum e_k r^k/(1-2 r^k c + r^{2k}) > 0 with bounded e_k; proved for r <= e^{-2 pi/3}, -1 <= c <= 1 by interval arithmetic with an explicit tail bound.
+**(C2).** Z increases in c, because 2r(1+sqrt r)^2/(1-r^{3/2})^2 < 1; so the minimum is at y=1/2, where 2Z - X = log 2 + sum c_k log(1+r^k) - 2 sum(...) > 0 (interval arithmetic in sqrt r).
+**(C3a).** On the straight loop through s_b, dF/dc < 0 if in the alternating sum over the poles seen from s_b every negative term is smaller than the positive one before it. All pairs are clear for r <= .15 except p_2,q_3, which needs (1+x)/(2+x) > r(1+rho)^2/(1+rho r)^2, rho = e^{-2 pi(1/2-s_b)/tau} <= 1;
+ 1+x >= d0 suffices. At x=-1/2, rho = r and it holds for all tau <= 1 (also: F = Y + X_ there, decreasing in c).
+**(C3b).** Need A(x) < M + (1+x)X. A is convex in x (a maximum of linear functions), the right side linear: check x=-1/2, where A < -L/12+3r^2 < 0, and x -> -1, where A -> L/12 - sum(2(-1)^k - c_k) log(1-r^k) < M for tau <= 1/2 (interval arithmetic; margin .02 at tau=1/2; for r < 1e-6 it is L/6 > log 2 + O(r)).
+**(C3c).** By the last loop identity and w'_2 = -s on the two rays that matter, it is enough that A < |x| X; again convex against linear, same endpoints, tau <= 1/2. White dents: mirror u -> 2/3-u. x > -1/2: mirror u -> 1/3-u. QED
+The three interval-arithmetic steps (python-flint balls, bisection) are computer-assisted.
+
+# Several pairs, all crossing
+**Theorem J.** Under the conditions of Theorem I, k black and k white dents with distinct s_b's, distinct s_w's, every pair (b_i,w_j) CROSSING. Then E' e^{l h'}/E e^{l h} = det I_l(b_i,w_j)/det I_0(b_i,w_j) (1+O(e^{-kappa N})), with one fixed lift of every pole for all entries, and the shift of the discrete Gaussian moves by sum(s_w-s_b)/2.
+*Proof.* The ratio is a ratio of k x k minors of K_l^{-1} and K^{-1}. By Theorem I each entry is N^{-1} e^{N(B_j-A_i)} times a quantity with relative error e^{-kappa N}. Rows and columns are scaled out; Fay's determinant identity on the cover turns the limit of the scaled determinant into a nonzero product of prime forms times
+ Th_l(z+sum(s_w-s_b)/2)/Th_l(z), which is not 0. So the relative error of the determinant is still O(e^{-kappa N}). QED
+**Tests, including two failures.** pairs_blind.py (registered) FAILED: misfit up to .1 at N=9. I blamed the choice of lifts; pairs_blind2.py (registered) FAILED in the same way, so that was not the cause (a common lift is still needed in general). pairs_diag.py: the entries are right to 1e-5...1e-4, but for odd N and those t the determinant cancels
+ to 1e-5...5e-4 of its products, which magnifies the error; the constant in O(e^{-kappa N}) is large there. pairs_blind3.py (registered; even N, N=4 dropped because two dents coincide): passed, 12 cases, misfit at most 4e-5 at N=10 and falling. These layouts have an almost integer total shift, so they test the determinant formula and hardly the value of the shift.
