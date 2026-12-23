@@ -1,0 +1,14 @@
+Part 1: max error of the formulas for Y, X_, Z and of the loop identities
+  tau 0.3 series 2e-15 9e-16 4e-16 loop identities 2e-15
+  tau 0.6 series 8e-16 7e-16 6e-16 loop identities 1e-15
+  tau 1.0 series 1e-15 5e-16 6e-16 loop identities 1e-15
+coefficients 4f: [2, -6, 10, -12, 10, -6, 4, -6, 10, -12, 10, -6, 4, -6] h: [0, -1, 3, -4, 3, -1, 0, -1, 3, -4, 3, -1, 0, -1]
+Part 2, tau<=1, i.e. r<=0.12314
+  (N) Y - W/2 increasing in c (min at the inner oval): True
+  Y increasing in c: True
+  X_ decreasing in c: True
+  Y+X_ decreasing in c (mid-side dent: min of F_b on its loop is at s_b): True
+  (C2) 2 Z - X > 0 at the inner oval: True
+  Z increasing in c: 2r(1+sqrt r)^2/(1-r^1.5)^2 = 0.491 < 1
+  tau<=1/2: M-A(-1)>0: True   X-A(-1)>0: True   value at tau=1/2: 0.0200 0.3547
+  M+X/2-A(-1/2) and X/2-A(-1/2) at tau=1:  [0.0359, 0.1327, 0.1745]

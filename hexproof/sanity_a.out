@@ -1,0 +1,7 @@
+tau 0.20 d0 0.0001  min over positions of (a) 3.5e-11 (b) 1.054 (c) 1.926
+tau 0.30 d0 0.0037  min over positions of (a) 1.1e-09 (b) 0.504 (c) 1.073
+tau 0.45 d0 0.0388  min over positions of (a) 1.2e-08 (b) 0.284 (c) 0.596
+tau 0.50 d0 0.0625  min over positions of (a) 1.8e-08 (b) 0.283 (c) 0.528
+tau 0.60 d0 0.1297  min over positions of (a) 3.7e-08 (b) 0.323 (c) 0.457
+tau 0.80 d0 0.3395  min over positions of (a) 8.7e-08 (b) 0.416 (c) 0.405
+tau 1.00 d0 0.5000  min over positions of (a) 1.5e-07 (b) 0.369 (c) 0.333
