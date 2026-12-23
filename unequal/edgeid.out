@@ -1,0 +1,3 @@
+RES tau 0.4 | spread of K f - s(L_i-L_j) over u: 2.9e-08 | signs {-1} | constants along the cut: size 6.16, mean 1.2e-02, max partial sum 4.97
+RES tau 0.65 | spread of K f - s(L_i-L_j) over u: 2.1e-08 | signs {-1} | constants along the cut: size 2.44, mean 5.9e-03, max partial sum 2.38
+RES tau 1.0 | spread of K f - s(L_i-L_j) over u: 4.6e-09 | signs {-1} | constants along the cut: size 0.83, mean 2.1e-03, max partial sum 0.83

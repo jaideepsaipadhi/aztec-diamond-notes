@@ -2862,3 +2862,10 @@ Raise the ends by one unit at heights k_1, ..., k_m (repeats = deeper notch), m 
 * Master formula: double integral over two crossing cycles + J(p) at every crossing. It depends only on the classes of the cycles, K acts on it by the intersection number, and it is bounded by the levels. All homology counts disappear.
 * Columns in gas and frozen regions: the local kernel with a cutoff is enough, because phi=(c+ + c-)/2 is strictly Lipschitz for the exponent of the gas kernel (Lemma 3). So the conditions (J1), (T'), and the cusp condition are not needed. The gas statistics are unconditional, and the law of the two heights is claimed for all gas points.
 * Checked numerically: K J(p)=delta and |J|<=C|f(p)| (jkernel.out). Read only by me. Weakest point: constants in the trace step are taken over from the one-gas proof.
+
+## 12.106 Two-gas law: test at non-central points, trace constant, all l (unequal/THEOREM_BB.md)
+* Registered blind test at non-central gas points (blind3): passed for three shapes, total variation .001-.004, alternatives 8 to 495 times worse.
+* Trace constant recomputed from the edge identity and the motion of the saddle: exactly 1/(2 pi i). A mixed saddle term had been forgotten; it is o(1).
+* Extension to all l (convexity, normal families), so convergence in law; periodicity gives the shift exactly.
+* The points where the arctic curve touches a side, and columns near the centre, are treated.
+* All steps of the proof are now written. Not checked by anybody outside the project.

@@ -5,3 +5,5 @@ Faces (from 'blind3.py X points', no law computed yet):
  B tau=.5 (1,1,1.75):  N=24 (-26,26,0),(26,-25,-1); N=32 (-35,35,0),(35,-33,-2)
  C tau=.4 (1,2,3):     N=8 (-18,13,5),(18,-13,-5);  N=12 (-27,20,7),(27,-19,-8)
 t=.05,.2,.4,.7. PASS per shape: total variation (max over t) at the larger N below .02, and both alternatives (Q12=0; H=0) at least 3 times worse. The errors should be larger than in blind2, because the local gap is about half.
+
+Result (blind3.out): PASS for A, B, C. Total variation at the larger N: .0034, .0010, .0039; alternatives .028/.462, .144/.495, .101/.262. The remark that the errors should be larger than in blind2 holds for A and C (.0018 -> .0034, .0020 -> .0039); for B they are equal (.0010).
