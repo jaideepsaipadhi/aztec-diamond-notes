@@ -346,3 +346,8 @@ Not done: an explicit check that FF's construction (A2 weight, charts) tolerates
 
 ## Registered unequal-sides test (hexC_uneq.py, sides (1,.9,.9), tau .5)  (02:40) -- INCONCLUSIVE (test design)
 |exp(c_N - c_{3N/2}) - 1|: N 12: 8.7; 16: 8e-5; 20: 46; 24: 1e4. Not a decay pattern. Cause (as anticipated in the registration): the script compares against the regular-hexagon normalisation (height baseline z N/2, window at the face 0, label lattice Z - N/2). For unequal sides z_N = -t + (1/2)(A_0 - A_1 + A_2) is unchanged, but the gas region is not centred at face 0 and its limit-shape height is not N/2, so the baseline is off by an amount that grows with N; the rounding .9 N also changes parity irregularly (N = 16 happens to fit). A valid test needs FF's m_N and the window at N x_1. Not redone.
+
+## Unequal sides, redesigned test (hexC_uneq2.py, registered 02:45)  -- PASS (limited)
+Baseline-free quantity R_N = log|E e^{(l+2 pi i) S_F}| - log E e^{l S_F}, sides (1,.9,.9), tau .5, window m = 3 at face 0, l = 1:
+ N 12: diff 7.9e-5 | 16: 5.2e-5 | 20: 1.8e-6 | 24: 6.8e-8 | 28: 4.4e-8 ; limit R = -.0675733.
+Local and convergent (exponential decay with a slowdown at the last step, likely the .9 N rounding). Supports Lemma T at complex twist for unequal sides. Does NOT test the large twist l ~ lambda N (needs the gas centre N x_1 and FF's m_N); that remains the unchecked step.
