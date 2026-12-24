@@ -3052,3 +3052,9 @@ All requests compared with the wording of the emails: ANSWERS.md. Not done: hexa
 * Ingredients: F_x(u)-F_x(u+1)=2F(u) has six simple zeros (S); F_x(u)+F_x(u+1)=2<x,l(u)> has exactly one maximum and one minimum per period, since l runs once round the strictly convex boundary of K. The second fact was not used before.
 * Tested two natural candidates for the separating level (unequal/o_level.py): the mean of F_x over O, and the mean of F_x at the six zeros of F. Both fail at 30-90% of the gas points, so neither gives a proof. A separating level exists at every tested point, but it is not one of these.
 * Status unchanged: (O) is tested at about 3e6 points and not proved.
+
+### 12.150 Condition (O): reduction to one configuration (continuity argument)
+* (O) holds at x=0 and G is connected, so if it fails somewhere there is a first failure along a path from 0: a point x in G where a maximum a and the minimum b opposite to it have the same value kappa, while all other pairs are still strictly ordered.
+* At such x the order on O is a, c2, p, c3, b, c5, q, c6 (c2, c6 minima < kappa; c3, c5 maxima > kappa; p, q the transversal crossings of the level kappa). So {F_x <= kappa} is one arc J (through a, from q to p) of length L, and {F_x >= kappa} is its complement.
+* Case L < 1: for u in J, u+1 is not in J, so F(u) = (F_x(u)-F_x(u+1))/2 <= 0 on J, with equality only at level points. The zeros of F are simple (S), so F < 0 inside J and F > 0 inside J+1. All six zeros of F then lie in the two gaps between J and J+1, three in each, and on both gaps F_x >= kappa at u and at u+1. Case L > 1 is the mirror image (complement shorter than 1). L = 1: then b = a+1 or p = q+1, and a level set with four points would contain all zeros, impossible as before.
+* Missing: a contradiction in the case L < 1. This needs the second fact (F_x(u)+F_x(u+1) has one maximum and one minimum per period) on the gaps. Not found.
