@@ -119,3 +119,13 @@ Naive count, edge by edge: S_F has weight 1/N^2 per face, h(f0) weight 1 per cut
 Resolution: write h(f0) - h(f) as the telescoped path sum; then Cov(h(f0), S_F) = (1/|F|) sum_f Cov(h(f0), h(f)). The part of Cov(h(f0), h(f)) shared through the label is exactly the theta-side term (it is what the theta series carries). The remainder is the covariance of local gas fluctuations, which decays like e^{-c|f - f0|} by Lemma T at complex twist (decay of the tilted kernel holds there by the quasi-period check). Summing: O(1)/N^2. The edge-by-edge count over-counts because the cut increments in the gas cancel in pairs (heights in a gas have bounded fluctuation).
 So d a_N = O(1/N^2) along |Im z| <= eps N^2 holds, given Lemma T at complex twist. Weak point: OK, candidate.
 Caveat recorded: this uses a clean split "label part = theta side, rest = local". That split is the content of Theorem GF at the level of the second derivative; it should be written out in full in the paper version.
+
+## The split written out: facet rigidity  (23:14)
+By construction a_N(z) = E^{(z)}[S_F - h(f0)] + (local constant) + O(e^{-cN}), the second bracket from the telescoping. Write
+   E^{(z)}[S_F - h(f0)] = (1/|F|) sum_f E^{(z)}[h(f) - h(f0)],
+and h(f) - h(f0) as a sum of edge indicators along a path in F. By Lemma T each edge term equals the full-lattice quantity p_e(zeta), zeta = z/|F| the face field on F, up to O(e^{-cN}).
+Key fact (rigidity of the gaseous facet). In the full-lattice model with field zeta on F, the mean slope in the bulk of F is exactly 0 for |zeta| small, real or complex. Reason: the slope is the gradient of the free energy in the magnetic field; at a gaseous (slope 0) point the surface tension has a conical point, so its Legendre dual is affine with zero gradient on a neighbourhood of 0 in field space; the gas kernel is analytic in the field, so this persists for small complex fields.
+Hence the path sum of p_e has no term proportional to the path length: E[h(f) - h(f0)] = phi(f), with phi(f) and d phi/d zeta bounded uniformly (contributions only near the endpoints and near the crossings of the boundary of F, each local by kernel decay). Therefore
+   d a_N/dz = (1/|F|) sum_f O(1) * (1/|F|) = O(1/N^2),
+for |Re z| <= lambda_0 N, |Im z| <= eps N^2. This is the split "label = theta side, rest = local" made exact: the label carries all non-local response because the facet's slope is rigid.
+Status: Pointwise GF, candidate proof complete modulo Lemma T at complex twist (quasi-period check done).
