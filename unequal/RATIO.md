@@ -250,3 +250,19 @@ To prove: (a) the shapes, by the periodization argument of (C2) (zeta: combined 
 ## Endpoint inequality with FIXED shifts (.12, .25): fails for s < .5  (00:33)
 gap/e^{-pi tau} at s = .05, .1, .25, .5: tau 1: -17 -14 -5.1 +5.2; tau 2: -409 -347 -160 +5.4; tau 5: -5e6 -4e6 -2e6 +5.47.
 At s = .5 the fixed shifts work uniformly (constant -> 5.47). For s < .5 the eta value at v = 0 on a line shifted by .25 is far too high (it does not decay with tau). So the shifts must depend on s, going to 0 as s -> 0 (the c1shift optima: zeta .085-.14, eta .175-.30 for s = .125-.5; straight at s = 0). A uniform proof needs an explicit delta(s) and the shape statements along that family. Not done.
+
+## (C1) for every tau: the MIDPOINT lines  (00:45)
+Take the vertical lines half-way between singular points: zeta loops Re u = 1/3 (strip of q = 1/6) and Re u = 4/3 (strip of q = 3/2); eta loops Re u = 1 (strip of p = 7/6) and Re u = 2/3 (strip of p = 1/2). They pass through no singular point and lie in the right strips.
+Numerical facts (tau = 1, 2, 5): log|R| is CONSTANT on these four lines (range 2e-15), with the same constant on zeta and eta lines (gap 0 at s = 0). So on them F = const + s X(u), X(u) = 2 log|E(5/6,u)| - log|E(1/6,u)| - log|E(1/2,u)|.
+Exact reduction to (C2)'s function Z(v) = log|theta_1(1/2+iv)/theta_1(1/6+iv)|: with |theta_1(1-b+iv)| = |theta_1(b+iv)| (real nome),
+   on Re u = 1/3:  X = 2 log|theta_1(1/2+iv)| - 2 log|theta_1(1/6+iv)| = 2 Z(v);
+   on Re u = 1:    X = log|theta_1(1/6+iv)| - log|theta_1(1/2+iv)| = -Z(v);   (Re u = 4/3, 2/3 by symmetry).
+Z has its minimum at v = tau/2 (PROVED above, all tau >= 1; PROOF.md for tau <= 1). Hence min over the zeta lines = 2s Z(tau/2), max over the eta lines = -s Z(tau/2), and
+   gap(s) = 3 s Z(tau/2) = 3 s sum_n phi(q^{2n-1}),  phi(x) = log[(1+x)^2/(1-x+x^2)] > 0,  q = e^{-pi tau};
+ so gap(s) ~ 9 s e^{-pi tau} > 0 for every s > 0 and every tau. Numerics: gap/(s e^{-pi tau}) = 8.82 (tau 1), 8.99 (2), 9.00 (5), flat in s, as predicted.
+Near s = 0 use straight loops (gap 2M > 0, PROVED for all tau, continuous in s). So for each tau the best of (straight, midpoint) gives a positive gap on all of [0, 1/2].
+Still to check before claiming Theorem H for all tau:
+ (a) a proof that log|R| is constant on the midpoint lines (numerically exact; should be a reflection symmetry u -> 2/3 - conj(u) etc. swapping poles and zeros);
+ (b) Theorem H's E^dbl bound compares an eta level at the column point s' with a zeta level at the row point s; with loops switching between straight and midpoint families the mixed bound e(s') - zeta(s) must be redone as in PROOF.md;
+ (c) the other two rays by the 3-fold symmetry.
+If (a)-(c) hold, (C1) and (C2) hold for every tau > 0 and Theorem H (hence Lemma T, Theorem GF, the pointwise law) has no restriction on tau.
