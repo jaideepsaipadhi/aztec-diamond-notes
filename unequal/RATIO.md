@@ -386,3 +386,8 @@ Regular hexagon, tau .5, t = .4 (two visible bumps), tilt l = .37, window m = N/
  N 20: P = (.0529842, .9469433, 7.3e-5)
 The smaller bump agrees with Conjecture 7.1's discrete Gaussian to 1-2e-6 at every N; the deficit of the main bump equals the mass seen in the third window. That third-window mass (2.1e-4, 1.2e-4, 7.3e-5) is leakage of the main bump itself: with m = N/4 = 3 ... 5 the window average S_F has noise of width ~ 1/m, not small, and its tail reaches the next window; it falls as m grows. It is a finite-window effect of the test, not a correction to DG (DG has no mass there).
 So: the pointwise law P(k) = DG(k) is confirmed directly, with t = .4 where the shape is visible, to ~1e-6 on the second bump.
+
+## Pointwise test, unequal sides (pointwise_uneq.py, registered 09:05)  -- PASS (to 1e-5)
+Sides (1,.9,.9), tau .5, t .4, window at face 0 (m = N/4), tilt .37:
+ N 20: P = (.0529894, .9469685, 4.2e-5) | N 30: P = (.0529955, .9469972, 6.0e-6) | DG = (.0529866, .9470134, 0).
+Small bump within 3e-6 (N = 20) and 9e-6 (N = 30) of the SAME discrete Gaussian as the regular hexagon: the shift e_0 = -t and the scale 2 pi/tau do not depend on the side lengths, as Conjecture 7.1 says. The slight growth 3e-6 -> 9e-6 is not explained (candidates: rounding of .9 N changes parity, window at face 0 not at the gas centre); within the predicted 1e-5.
