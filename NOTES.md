@@ -3017,3 +3017,6 @@ Inputs left: decay of the inverse matrix in the gas region (Berggren-Borodin), l
 
 ### 12.142 Second hostile read of shuffling.tex
 (1) Theorem 1.2 of Berggren-Nicoletti fixes the law of the label only up to an integer: gap, closed by continuity in t and the rotation by 90 degrees at t=0 (check: unequal/integer_shift.out). (2) Disc estimate: local configurations of zero gas probability treated separately. (3) The decay of the kernel is now derived from published statements: Berggren-Nicoletti, Lemmas 5.1 and 5.3 (read), and Kenyon-Okounkov-Sheffield, section 4.5 (cited after Berggren-Nicoletti, not read).
+
+### 12.143 Second hostile read of gasfree.tex: an error in the window proof
+The strict inequality for curves in the closed gas region (WINDOW.md, Lemma 24) is false along the boundary; the compactness argument for chords was wrong. New proof without compactness of chords, see WINDOW.md (top) and paper2/gasfree.tex, section 4. Theorem KK unchanged. Checks: unequal/edge_equality.out.

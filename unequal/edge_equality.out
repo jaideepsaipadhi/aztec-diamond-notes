@@ -1,0 +1,4 @@
+b 0.3 | boundary arcs: relative difference between |increment of g| and H-length: median 3.8e-07, 99% 5.7e-07
+   gas points 5902 smallest (min of maxima - max of minima) 4.57e-07
+b 0.5 | boundary arcs: relative difference between |increment of g| and H-length: median 4.1e-07, 99% 4.5e-07
+   gas points 2586 smallest (min of maxima - max of minima) 1.10e-06
