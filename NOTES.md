@@ -3062,4 +3062,4 @@ All requests compared with the wording of the emails: ANSWERS.md. Not done: hexa
 
 ### 12.151 Condition (O) is no longer needed
 The hexagon window theorem now uses the McShane-type extension E0(z) = min over boundary points y of (E(y) + d_eta(y,z)), with d_eta the path metric of the support function of K, lowered by eta on a compact set C. E0 = E on the boundary needs the chord inequality (Lemma hexchord, the old Lemma hexlemma, proved without (O)); strictness inside C needs a gain (Lemma hexgain, the old gain argument). So Theorem 1.3 is now stated without (O). (O) itself is still open, but nothing depends on it.
-Delicate point for a referee: in Lemma hexgain, the case V_a = V_b' at some points of the limit path (the alternative L<1 / L>1 must be continued through such points).
+Delicate point closed (same day): take kappa(p) = midpoint of V_a, V_b' and L(p) = length of {F_p < kappa(p)}; L is continuous (level sets have measure zero), never 1 (six zeros of F), so L-1 has constant sign along the path; ends give the contradiction.
