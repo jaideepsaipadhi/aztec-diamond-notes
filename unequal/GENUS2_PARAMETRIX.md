@@ -76,3 +76,12 @@ Professor Nicoletti asked only for the first variation in delta' of the second t
  - Theorem BB (small twists) gives the joint law of (h_1, h_2): a 2D discrete Gaussian with scale matrix from the genus-2 period matrix S and shift z_N = (-t + NH, -t - NH): N-dependent part N H (1,-1), constant part e_0 = -t (1,1). TWOGAS.md's numerics agree (z1 + z2 = 0 mod 1 at t = 0, z = z_N + t(1,1), z1 - z2 linear in N).
  - Turning this into F_1'(0) needs the link "shift of the discrete Gaussian <-> first variation of F_1", which for one region is Theorem GF. For two regions that link is the conjectural part of BN Conjecture 4.16; we cannot prove it by the ratio method (sections 7-9).
 So for two regions: conjecture e_0 = -t(1,1), with the shift itself proved (BB, o(1) error) and F_2 proved; the identification with F_1'(0) open.
+
+## 11. F_1'(0) for two regions from Theorem BB alone, conditionally  (01:55)
+Nicoletti's question needs only the FIRST variation of F_1 at delta = 0. Heights k in Z^2 near the mean correspond to delta = k/N, and N^2 F_2(k/N) + N F_1(k/N) = const + (1/2) k^T (Hess F_2) k + grad F_1(0).k + (N-linear terms) + o(1). So
+Conditional statement. If the expansion (100) holds with an o(1) remainder uniformly for |delta| <= C/N (this is the content of BN Conjecture 4.16 at the microscopic scale), then Theorem BB's law exp(-(1/2)(k+z)^T Q (k+z)) forces Hess F_2(0) = Q and
+   grad F_1(0) = Q z_const = -t Q (1,1)^T = -(2 pi/tau) t (1,1)^T,
+using the sum rule Q (1,1)^T = (2 pi/tau)(1,1)^T. (The N-dependent part N H(1,-1) of the shift is absorbed by the linear term of N^2 F_2 about its minimum.) Only the sum rule is needed, not the second number a - b.
+The sum rule is a property of the cover, not a fit: pi*(dz on E) = omega_1 + omega_2 in the normalised basis of X (the two lifts of the inner oval are the A-cycles), so the symmetric direction (1,1) of S is the period of E, which gives Q(1,1)^T proportional to (1,1)^T with the genus-1 constant 2 pi/tau. (Numerics: 9.635 vs 9.666, 12.559 vs 12.566, TWOGAS.md.)
+Consistency: if the two regions merge (k_1 = k_2 = k) the components add to -(4 pi/tau) t, the one-region value F_1'(0) = -(4 pi/tau) t of Conjecture 7.1. 
+Status: conditional on (100) at scale 1/N; the condition is exactly what the ratio method proved for one region and cannot prove here.
