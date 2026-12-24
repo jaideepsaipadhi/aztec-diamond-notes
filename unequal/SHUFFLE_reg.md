@@ -10,3 +10,6 @@ The prediction holds in the output (shuffle_law.out), but the height of ONE face
 D_n(delta) = log E_{n+4} e^{l h} - log E_n e^{l h} (heights from the limit shape value), h = average over the same box |x|,|y| <= R = floor(n/5) for both sizes, l = (2 pi/b) delta n. Here the whole box is lifted, the dominating label is about delta n; the gas noise is the same for both sizes.
 Prediction: |D_n(delta)| <= C e^{-c n} for delta = .01, .02, .03 (b=.3, .4), below the bound for lifting the box. If only |k| << sqrt n were covered, or if there were corrections of relative order 1/n in F_2, D would be of order (pi/b) delta^2 n ~ .01-.3 and grow.
 Pass: |D| at n=52 below 1e-3 for all delta, and smaller than at n=28 by a factor > 5 unless below 1e-6.
+
+## Result of the second test (shuffle_law2.out): FAILED as registered
+b=.3: |D|<1e-3 everywhere; the factor 5 is missed once (delta=.03, t=.3: 4.4). b=.4: delta=.03 gives 1.8e-3 and 3.1e-3 at n=52, no clear decrease. See SHUFFLE.md.

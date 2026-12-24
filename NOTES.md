@@ -2992,3 +2992,6 @@ unequal/WINDOW.md. F_2 is exactly quadratic also if the gas heights are prescrib
 
 ### 12.134 Theorem KK for the hexagon
 unequal/WINDOW.md, sections 5, 6: hexagons with one gas region, all shapes under (S), windows and averages. Uses Lemma 14 and A1. Check: windowH.py.
+
+### 12.135 Shuffling argument for all orders of (100)
+unequal/SHUFFLE.md. Theorem LL (conditional): the label of the gas heights is conserved by a shuffling step up to e^{-cn}, hence its law is the discrete Gaussian with exponentially small error, for k = O(sqrt n) under hypothesis (G), for k = O(n) under (H). Tests: first unsuitable, second failed as registered (good at b=.3, undecided at b=.4).
