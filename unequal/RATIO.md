@@ -216,3 +216,12 @@ psi is even, and psi'(t) = -rho(t) with the closed form rho(s) = 3 y (1-y)/(1+y^
 So Z is the P-periodization of an even function, and "min at v = tau/2" is equivalent to S'(t) <= 0 on (0, P/2), i.e.
    D(t) := rho(t) - sum_{n>=1} [rho(nP - t) - rho(nP + t)] >= 0   for 0 < t < P/2.
 D vanishes at both ends (to first order at 0, by symmetry at P/2). Numerically, D(t)/(t(P/2 - t)) >= 2.1e-9 > 0 on a 20001-point grid for 51 values of tau in [1, 6] (29 terms of the sum). Not yet proved: crude bounds (|rho'| <= 9 e^{-s}) handle small t but not the balance near t = P/2, where D is second order with a coefficient ~ e^{-P/2}. A proof needs the second-order expansion at P/2 plus a bound in between.
+
+## (C2) PROVED for every tau >= 1 (with PROOF.md: every tau > 0)  (00:32)
+Need D(t) = rho(t) - sum_{n>=1}[rho(nP-t) - rho(nP+t)] > 0 on (0, P/2), P = 2 pi tau >= 2 pi, rho(s) = 3 r(y), r(y) = y(1-y)/(1+y^3), y = e^{-s}.
+Facts about rho (elementary). r'(y) = p(y)/(1+y^3)^2, p(y) = 1 - 2y - 2y^3 + y^4. p' = 4y^3 - 6y^2 - 2 < 0 on [0,1], p(0) = 1, p(1) = -2: one root y0, s0 = -log y0 = .8314 < 1. Hence rho is decreasing on [s0, inf), and |rho'(s)| = 3 y |p(y)|/(1+y^3)^2 <= 6 e^{-s}.
+Case 1, 1 <= t < P/2. D = sum_{j>=0} [rho(t + jP) - rho((j+1)P - t)] (regrouping, absolutely convergent). Both arguments are >= min(t, P/2) >= 1 > s0 and the first is smaller since t < P/2; rho decreasing there, so every term is > 0.
+Case 2, 0 < t <= 1. Each bracket rho(nP-t) - rho(nP+t) <= 2t * 6 e^{t - nP}; summing, <= 12 e t e^{-P}/(1 - e^{-P}) <= .062 t (P >= 2 pi). And rho(t) >= (3/2) y(1-y) >= (3/(2e))(1 - e^{-t}) >= (3/(2e^2)) t = .203 t. So D >= .14 t > 0.
+Hence Z(v) is minimal at v = tau/2, and with the value computed before (positive for tau > .173), (C2) holds for every tau >= 1. Together with PROOF.md: (C2) for every tau > 0.
+Checks: the identity D = 3 sum_k a_k sinh(ku)/sinh(kP/2) (a_k from the y-expansion of rho) agrees with the direct sum to 1e-15 at three points; s0 and the bound |rho'| e^s <= 3.0002 (< 6) checked on a grid.
+Remaining for tau > 1: bent-loop (C1) for 0 < s <= 1/2 (numerical only).
