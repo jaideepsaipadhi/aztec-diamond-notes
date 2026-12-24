@@ -18,3 +18,8 @@ for lam in (.25,.5):
     P={N:probs(N,lam) for N in range(12,33,4)}
     d=[max(abs(P[N+4][e]-P[N][e]) for e in P[N]) for N in range(12,29,4)]
     print("lam",lam,"max change of central edge probabilities N->N+4, N=12..28:",' '.join('%.2e'%x for x in d),"| factor 12->28: %.1f"%(d[0]/d[-1]),flush=True)
+# --- Result of test 1: FAILED (factor 4.8). Reason found after the run: with m = N/4 and l = lam N the field itself depends on N
+# (curvature about lam/N per face), so the comparison N -> N+4 measures the O(1/N) response of the gas to a changing field, not the
+# error of the parametrix. The claim is K_l^{-1} = Q_N + O(e^{-cN}) with the N-dependent full-lattice kernel Q_N.
+# --- Test 2, REGISTERED before its run: same field at all N (window half side m=6 fixed, l = 6 and 12 fixed), N = 16..36.
+# Pass: max change N -> N+4 falls by a factor >= 100 from N=16 to N=32.

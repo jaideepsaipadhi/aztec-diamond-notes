@@ -1,0 +1,2 @@
+lam 0.25 max change of central edge probabilities N->N+4, N=12..28: 5.35e-03 2.30e-03 2.24e-03 1.86e-03 1.12e-03 | factor 12->28: 4.8
+lam 0.5 max change of central edge probabilities N->N+4, N=12..28: 1.09e-02 4.73e-03 4.56e-03 3.79e-03 2.28e-03 | factor 12->28: 4.8
