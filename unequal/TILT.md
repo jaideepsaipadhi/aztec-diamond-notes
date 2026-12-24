@@ -21,6 +21,7 @@ The tilt e^{lS} differs from the twist at f_0 by a neutral pull, so in W the pot
  **Lemma 29.** For |lam| <= lam_0, in the smooth gauge |K_l^{-1}(b,w)| <= C e^{-c|b-w|/2} + C e^{-c_1 n} in W. The same for complex l with |Im l| <= const.
  Test (tilt_decay.out; n=32, box of half side 8, exact arithmetic): decay rate per unit at delta = 0, .02, .04, .07: b=.3: 1.31, 1.32, 1.30, 1.25; b=.4: .91, .95, .93, .92.
 ## 3. The generating function
+**CORRECTION: the telescoping claimed here for the Aztec diamond is not written anywhere (it is for the hexagon, Theorem H). Replaced: E e^{l label} is conserved by shuffling up to a relative error e^{-cm+2|l|}, and its limit is T_l/T_0 by Theorem 1.2 and uniform integrability.**
  d/dl log E e^{lS} = E^{(l)} S is computed as in Theorem G/H, steps 6-7: exact telescoping along the cut from a face in the annulus to the side gives d_l log T_l(z) + c up to e^{-c_1 n}; between the annulus and W the mean height differs from c_f by the response to the curvature, O(l/n^2) per face. Integration:
    E e^{lS} = e^{O(1)} T_l(z)/T_0(z) for |l| <= lam_0 n.                                                          (2)
  *Upper bound for labels.* With label = nearest integer to S (Prop. 27) and |S-label| <= eta: P(label = k) <= C e^{eta|l|} e^{-lk} T_l(z)/T_0(z); this is weak by e^{eta |l|}, eta fixed and small.

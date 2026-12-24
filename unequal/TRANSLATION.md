@@ -5,3 +5,6 @@ Fock weights on a minimal graph, curve R, angles alpha_T of the train tracks T, 
  In Berggren-Nicoletti (18)-(20) the shift is t (Riemann constant minus the image of the divisor D) plus terms that depend only on the angles and on N. So e' - e = t' - t. QED
  If v does not preserve the assignment of angles to tracks, the labels in (18) move as well, and their terms have to be changed accordingly.
 Numbers: error 6e-4 for five translations of the genus 2 model (NOTES 10.1). Genus 1, angles 0..3/4: t moves by multiples of 1/4: Remark 4.18.
+
+# Torsion of the chain (used in SHUFFLE.md, TILT.md)
+A step of urban renewal keeps t at the inactive faces and changes t_f by alpha+gamma-beta-delta at the active ones (Fay). For the angles 0, 1/4, 1/2, 3/4 this is 1/2. So two steps are t -> t+1/2 and four steps the identity; k+t is conserved. Check: torsion_check.out, 1e-15.

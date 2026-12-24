@@ -3010,3 +3010,7 @@ TILT.md: signs of the action along the axis and torsion checked (tilt_check.out)
 
 ### 12.140 Two manuscripts written (paper2/, untracked)
 paper2/gasfree.tex (9 pages): Theorems JJ, KK and the hexagon version, with the numerics. paper2/shuffling.tex (7 pages): Theorem LL/MM for the two-periodic weights, inputs (D), (L) and Theorem G quoted. Numbers in both checked against the output files; four overstatements corrected (delta_c against 2b/sinh, the negative slack, the odd part, the genus 2 factor). NOT to be sent out while the AI statement's last sentence is untrue.
+
+### 12.141 Gaps in the two manuscripts
+shuffling.tex: tree bound for cumulants removed (simpler proof with discs, see LABEL.md); torsion proved; a hole in the tilted part (generating function) found and closed by conservation of E e^{l label}; wrong reference corrected. gasfree.tex: the passage from the functional to partition functions proved from the local variational principle by compactness; Lemma 14 and its strict form for the hexagon included, no reference to unpublished files. Numbers corrected (16 tilts, not 24; factors in the shuffling test).
+Inputs left: decay of the inverse matrix in the gas region (Berggren-Borodin), local variational principle for periodic weights, section 8 of dents.tex.

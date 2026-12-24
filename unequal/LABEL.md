@@ -1,4 +1,6 @@
 # The label of a gas region: hypothesis (G) of SHUFFLE.md, without contours
+**SUPERSEDED IN PART (same day).** Lemmas 26 and 28 (cells, polymer expansion, tree bound for cumulants) are no longer needed. Simpler proof of Prop. 27: put discs of fixed radius R in m = rho n cells. If S is not near an integer, then for half of the cells either the disc average differs from S (variance bound and Markov, factor 4^m against e^{-c R eta m}), or the disc average is not near an integer (local events in distant discs; exact determinant with block diagonal part, so nearly independent, probability <= (2 eps(R))^{m/2}).
+ Input left: decay of the kernel (D). The variance bound Var(h(f)-h(g)) = v_f+v_g+O(e^{-c|f-g|}) is now proved, including v_f = O(1).
 Candidate proof, second version after one hostile read (two gaps closed, one error corrected, see the end); read only inside the project. Aztec diamond, any genus; one gas region written, several are treated in the same way.
 **Input (D).** W = box of side eps n inside the gas region, at positive distance (times n) from its edge. In a suitable gauge |K^{-1}(b,w)| <= C e^{-c|b-w|} for b, w in W, C, c independent of n (Berggren-Borodin: K^{-1} there = inverse of the full plane gas + O(e^{-cn})). Full plane gas: mean height of the face f = k + c_f, c_f as in aztec_macro.md.
 ## 1. Neutral pulls

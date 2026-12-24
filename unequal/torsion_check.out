@@ -1,0 +1,4 @@
+b 0.3 t 0.07 | p_38(t)=p_38 of size 38 with t+1/2: 1.1e-16 | without the shift: 9.3e-01 | p_36: 1.1e-16
+b 0.3 t 0.31 | p_38(t)=p_38 of size 38 with t+1/2: 4.4e-16 | without the shift: 5.5e-01 | p_36: 6.7e-16
+b 0.6 t 0.07 | p_38(t)=p_38 of size 38 with t+1/2: 1.1e-16 | without the shift: 5.1e-01 | p_36: 3.3e-16
+b 0.6 t 0.31 | p_38(t)=p_38 of size 38 with t+1/2: 2.8e-16 | without the shift: 2.2e-01 | p_36: 3.3e-16
