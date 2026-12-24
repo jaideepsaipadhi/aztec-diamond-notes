@@ -280,3 +280,9 @@ CONCLUSION (candidate): Theorem H holds for every tau > 0 (its statement already
 3. Where else tau <= 1 is used: Theorem L ("all twists") and Theorem M state tau <= 1 but use tau only through steps 5-8 of Theorem H, i.e. through (C1), (C2). PROOF.md line 51 already says "Large tau (small gap) needs better loops than straight ones": the midpoint lines are those loops.
 4. Large twists in Lemma T (|l| <= lambda_0 N): the level estimate loses e^{C_0 |l|}, so lambda_0 < kappa(tau)/C_0 with kappa(tau) ~ e^{-pi tau}. tau-dependent constants only.
 No flaw found. Candidate: Theorems H, L, M, Lemma T, Theorem GF and the pointwise law for every tau > 0 under (S).
+
+## (S) for the regular hexagon, every tau, without van Horssen-Kuijlaars  (01:00)
+F = log|R| on the double cover C/(2Z + i tau Z). The reflections u -> 2k/3 - conj(u) swap the poles and zeros of R (shown above for k = 1/2... i.e. the lines Re u = j/3, j = 0..5), so F = 0 on the six lines Re u = j/3 (PROOF.md, step 8, uses two of them).
+Between two consecutive lines there is exactly one singular point: a pole of R (F -> +inf) in (0,1/3), (2/3,1), (4/3,5/3), a zero (F -> -inf) in the other three strips. F is harmonic in each open strip minus its point, periodic in v, and 0 on the boundary lines; by the maximum principle F > 0 in the three "pole" strips and F < 0 in the three "zero" strips.
+Hence on the compact oval O (a closed horizontal curve of length 2 crossing all six strips) F changes sign exactly six times, at Re u = j/3. So (S) holds for the regular hexagon for every tau > 0, by a self-contained argument.
+Consequence: for the regular hexagon, Theorem 1.3 of the free energy manuscript, Theorem GF and the pointwise law hold for every tau > 0 with no remaining hypothesis (candidate; checked only by me). For unequal sides (S) is a genuine phase condition (it fails beyond a range, e.g. tau = 1, sides (1, .887, .887) is close to its end).
