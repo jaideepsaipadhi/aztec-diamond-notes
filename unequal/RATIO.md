@@ -136,3 +136,10 @@ Status: Pointwise GF, candidate proof complete modulo Lemma T at complex twist (
 3. Field supported on F only: inside F at distance >> 1 from its boundary the model is the uniform-field model up to e^{-c dist}; a path from f0 to f in F crosses no boundary; terms near the boundary of F only enter through f within O(1) of it, total weight O(N)/N^2 * (1/N^2) after the d/dz, negligible. OK.
 4. Possible improvement noted, not claimed: the complex range allows truncation at M = eps N^2, which with Gevrey g would give e^{-c N}; but then B_N(l+2 pi i m) - B_N(l) = O(m^2/N^2) is no longer small and the inversion needs its exact form. Keep the claimed error e^{-c sqrt N}.
 Result: no flaw found. Pointwise GF stands as a candidate.
+
+## Attempt: improve e^{-c sqrt N} to e^{-cN}  (23:18) -- FAILED, recorded
+Idea: Chernoff on the noise with a real extra tilt s = lambda_0 N, using B(l+s) - B(l) - s a(l) = O(s^2/N^2) = O(1); this would give between-bump mass e^{-lambda_0 N/4 + O(1)}.
+Failure: this reads E e^{z S_F} = Theta(z) e^{B(z)} as the Laplace transform of a convolution DG * nu with nu independent of k. That independence is window-size (B) again. Without it, a real tilt moves the discrete Gaussian and the noise together and the Chernoff bound does not separate them.
+Third derivative route also fails: d^2 a_N = O(1/N^4) gives a cumulant remainder O(m^3/N^4), not small for m ~ eps N^2.
+Conclusion: e^{-c sqrt N} is what the Fourier route gives; e^{-cN} is equivalent to window-size (B), which stays open. The pointwise law itself does not need it.
+Numerical check at complex twist (prediction registered at 23:06) not run: the determinant code /tmp/mdet is real-only.
