@@ -169,3 +169,12 @@ tau .5: lam_r .46 | tau 1.2: lam_r .048 | tau 1.5: lam_r .019 (t does not change
 ## tau = 1.2 at large N (hexC_tau12.py, registered 23:23, real twist, m = 3, l = .3)  -- PASS
 N:  16 2.8e-3 | 24 2.4e-3 | 32 1.9e-3 | 40 1.6e-3 | 56 9.8e-4 | 72 6.1e-4 | 88 3.7e-4
 log of the difference is linear in N from N = 40 on (ratio .61-.62 per 16 steps): exponential decay with rate ~ .03 per step, correlation length ~ 33, of the order 1/lam_r ~ 21 predicted by the weak gas. So the local term IS local at tau = 1.2: evidence that tau <= 1 is a technical restriction of the proof (straight loops), not of the result. Complex twist not tested at tau > 1 (the window would need |F| >> 2 pi / rigidity radius).
+
+## Removing tau <= 1: bent loops for (C1)  (23:50, hexproof/c1bent.py)
+Where tau <= 1 enters: Theorem H needs (C1) (zeta loops above eta loops) and (C2); PROOF.md proves both for tau <= 1 with STRAIGHT loops V_a, and (C1) fails for straight loops at tau = 1.6.
+Idea: step 3 of Theorem H only uses a zeta loop homotopic to V_q and an eta loop homotopic to V_p in the torus minus the singular points. A loop inside the strip |Re u - a| < 1/3 around its own point a qualifies (the own point is a zero of the integrand, so which side the loop passes does not matter; the neighbouring singular points are outside the strip; crossings zeta = eta give the same N-independent residues as before). Best levels by a bottleneck (union-find with winding) on a grid.
+Straight check (c1straight.py, reproduces PROOF.md): gap tau .8: .185; tau 1.6: +.004, +.004, -.006 at s = 0, .25, .5 (fails at s = .5, as stated).
+Bent loops (60x60 and 120x120 grids agree to ~.05): gap > 0 at all s in {0,.125,...,.5}: tau .8: 3.3; 1.6: 2.6; 2.5: 2.2; 4.0: 1.6.
+(C2) with its straight loop: +.12 (tau 1), +.036 (1.4), +.020 (1.6), +.006 (2), +.001 (2.5), ~0 (4).
+Candidate conclusion: Theorem H, hence Lemma T, GF and the pointwise law, extend to tau <= 2 at least (where (C2) still has a visible margin), consistent with the tau = 1.2 test (hexC_tau12, passed).
+SUSPICIOUS, must be checked before use: the bent gap (2.6) is an order of magnitude above the straight gap (.18) already at tau = .8. Either straight loops are simply far from optimal, or the strip condition is too permissive (e.g. the loops must also avoid a constraint I have not identified, such as the chart boundary between columns, or the relative position of zeta and eta loops). Not claimed until this is understood.
