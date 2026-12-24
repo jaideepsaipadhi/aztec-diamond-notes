@@ -225,3 +225,12 @@ Case 2, 0 < t <= 1. Each bracket rho(nP-t) - rho(nP+t) <= 2t * 6 e^{t - nP}; sum
 Hence Z(v) is minimal at v = tau/2, and with the value computed before (positive for tau > .173), (C2) holds for every tau >= 1. Together with PROOF.md: (C2) for every tau > 0.
 Checks: the identity D = 3 sum_k a_k sinh(ku)/sinh(kP/2) (a_k from the y-expansion of rho) agrees with the direct sum to 1e-15 at three points; s0 and the bound |rho'| e^s <= 3.0002 (< 6) checked on a grid.
 Remaining for tau > 1: bent-loop (C1) for 0 < s <= 1/2 (numerical only).
+
+## Bent (C1): shifted straight loops suffice  (00:45, hexproof/c1shift.py)
+Vertical loops Re u = a + delta, one delta per loop (|delta| < 1/3), reproduce the bent-loop gaps: tau 1.6: +.0043 .0083 .0161 .0260 .0372 (s = 0 ... .5), tau 2: +.00065 .0022 .0046 .0076 .0108. Optimal shifts: zeta loops delta = +-(.09 ... .16), eta loops +-(.18 ... .30) (the eta optimum reaches the edge of the strip at s = .5).
+So (C1) for tau > 1 reduces to one-variable inequalities in v on fixed vertical lines, of the same type as (C2) (sums of log|theta_1|, i.e. periodizations), with explicit shifts.
+Scale (straight loops, gap / e^{-pi tau}, s = 0, .05, ..., .5):
+ tau 1.2: 1.215 ... 1.213 1.171 (all positive);  tau 1.6: positive up to s = .4;  tau 2: up to s = .2;  tau 2.5: up to s = .1;  tau 3: only s = 0.
+At s = 0 the gap is 2M ~ 8 e^{-3 pi tau/2}, smaller than the e^{-pi tau} scale of s > 0. So a uniform proof must (a) use straight loops and concavity in s near s = 0 and (b) shifted loops beyond, with the switch point s1(tau) -> 0 as tau grows.
+Plan for a proof on a finite range (say 1 <= tau <= 2): interval arithmetic as in ineq.py, with the explicit shifts; uniform in tau needs the asymptotic expansion in q = e^{-pi tau}. Not done.
+Status of tau > 1: (C2) proved for all tau; (C1) proved at s = 0 for all tau; (C1) for s > 0: numerical (bent and shifted loops), proof plan above.
