@@ -13,3 +13,4 @@ Random bits: Philox4x32-10, addressed by (face, level, call, word, seed): result
 * Gas facet, a=.7, spatial average: n=96, 65536 samples: neighbour ratios .13348 +- .00152 and .00217 +- .00019; predicted .13097 and .00225. n=192, 8192 samples: .1306 +- .0043, .0015 +- .0005.
 **Not checked: any run on a GPU.** The kernels compile for CUDA (sm75, sm86 binaries were built here), but there was no GPU. Speed on a GPU is therefore unknown.
 **Speed on one CPU core:** .79 ms per sample at n=96, 5.3 ms at n=192, 41 ms at n=400 (earlier sampler: 4.9 ms and 39 ms at 96 and 192).
+**To finish:** on a machine with an NVIDIA GPU: `bash code/gpu_run.sh` (checks, speed for n = 200 ... 2000, law of the gas facet at n = 192 and 1000; result in code/gpu_results.txt). The script was tested on CPU in its quick mode only.
