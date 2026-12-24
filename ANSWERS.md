@@ -33,8 +33,10 @@ For the Aztec diamond with any doubly periodic weights, genus g: F_2(d') = F_2(0
  Only the leading order; the statement on F_1 for macroscopic d' is numerical.
  The method (dual field, count of zeros) is that of Bobenko-Bobenko, arXiv:2407.19462; the step with non-zero a-periods and the exact quadratic were not found in a short search. Tested numerically for macroscopic heights in genus 1 only; genus 2 only for heights of order 1 (unequal/genus2_macro.md).
 The same holds for hexagons with one gas region and one angle per family, three different sides allowed: F_2(d') = F_2(0) - (2 pi/tau) d'^2 near 0 (unequal/WINDOW.md, section 5, candidate proof).
-## Why there should be no further terms at all (unequal/SHUFFLE.md, conditional)
-One step of domino shuffling leaves the heights of half of the faces unchanged, so the law of the gas height label hardly depends on n. Together with Theorem 1.2 this gives log Z_{n,k} = A_n - pi (k-e).(Im B)^{-1}(k-e) + O(e^{-cn}): for k up to order sqrt(n) if a gas region is torn with probability at most e^{-cn}, and for k proportional to n if this also holds given an atypical label. Neither hypothesis is proved; a registered numerical test was passed at b=.3 except for one criterion, and is undecided at b=.4.
+## No further terms at all, for d up to order sqrt(n) (unequal/SHUFFLE.md, unequal/LABEL.md, candidate proof)
+One step of domino shuffling leaves the heights of half of the faces unchanged, so the law of the gas height label changes only by e^{-cn} per step. Together with Theorem 1.2:
+ **P_n(k)/P_n(0) = discrete Gaussian ratio * (1+O(e^{-cn})) for |k| <= c sqrt(n),** for the weights of section 4.6 and all weights that are periodic under urban renewal. For other weights Theorem 1.2 would have to hold locally uniformly in the divisor (not checked).
+For k proportional to n the same argument needs exponential decay of the inverse Kasteleyn matrix in the gas regions under a tilt of order n (not proved; the numerical test was good at b=.3, undecided at b=.4).
 ## Not done
 * A proof that F_1 is exactly linear for heights proportional to N (numerical only).
 * The constant e_0 for hexagons with several angles per family. Scale and step laws are known there numerically (NOTES 12.44), the constant is not.

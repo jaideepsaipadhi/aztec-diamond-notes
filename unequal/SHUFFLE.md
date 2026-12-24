@@ -4,6 +4,7 @@ Read only inside the project. The aim: all orders of (100) at once, including F_
  **Fact.** One step changes the heights only at the active faces (half of all faces, those on which the renewal is done); at the others the height is unchanged, with the convention that the boundary heights are extended. At an active face the height is then drawn from the local conditional law.
 **Label.** Fix disjoint windows W_i of size eps n in the gas regions. Outside a bad event B_m the heights in W_i at level m have one label k_i: a cluster of the gas pattern with intercept k_i that contains all but clusters of diameter < eps m/4. On the complement of B_{m-1} and B_m the label at level m is the label at level m-1, because the unchanged faces see it.
  P_m(k) = probability of the label k in Z^g at level m; r_m(k) = P_m(k)/P_m(0).
+**(G) and part (a) are now treated in LABEL.md (candidate proof; torsion weights, or with local uniformity of Theorem 1.2 for all weights).**
 **Hypothesis (G).** P_m(B_m) <= e^{-c m}, uniformly over the weights in the chain.
 **Hypothesis (H).** For |k| <= delta_0 m: P_m(B_m, label nearly k) <= e^{-c m} P_m(k), i.e. a tear through the window is exponentially unlikely also when the label is atypical.
 

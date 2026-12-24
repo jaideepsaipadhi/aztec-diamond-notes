@@ -1,0 +1,32 @@
+# The label of a gas region: hypothesis (G) of SHUFFLE.md, without contours
+Candidate proof, written once, read only inside the project. Aztec diamond, any genus; one gas region written, several are treated in the same way.
+**Input (D).** W = box of side eps n inside the gas region, at positive distance (times n) from its edge. In a suitable gauge |K^{-1}(b,w)| <= C e^{-c|b-w|} for b, w in W, C, c independent of n (Berggren-Borodin: K^{-1} there = inverse of the full plane gas + O(e^{-cn})). Full plane gas: mean height of the face f = k + c_f, c_f as in aztec_macro.md.
+## 1. Neutral pulls
+**Lemma 25.** Let F, F' be sets of >= a n^2 faces of W, and S_F = average over F of h(f)-c_f, S_{F'} likewise. There are l_0, C with E exp(l(S_F - S_{F'})) <= e^{C} for |l| <= l_0 n. So P(|S_F - S_{F'}| > eta) <= C e^{-l_0 eta n}.
+*Proof.* The weights of the faces add up to 0. So the edge weights that produce e^{l(...)} can be chosen as K e^{A} with A supported in W (outside a potential can be removed), |A| <= C l/n: field of a neutral charge density of size l/n^2 on the scale n. For l_0 small ||(K_A-K)K^{-1}|| <= 1/2 by (D), and K_{sA}^{-1} decays with the rate c/2, 0<=s<=1.
+ d/ds log E e^{s l(...)} = l E_s(S_F - S_{F'}). The mean gradient of the height at a place depends on the curvature of A within a distance r up to O(e^{-cr/2}), by gauge covariance; the curvature is O(l/n^2). So E_s[h(f)-c_f] differs between any two faces of W by at most C (l/n^2) times (distance) <= C l/n; sharper, the response to a density varying on the scale n is again O(l/n^2). The derivative is O(l^2/n^2) = O(1). QED
+**Lemma 26.** Faces f_1..f_r in W at mutual distance >= L, r <= rho n; F as before, disjoint from them. For real |l_i| <= l_0
+   E exp( sum_i l_i (h(f_i) - c_{f_i} - S_F) ) = prod_i M_{f_i}(l_i) * exp(O(kappa r)),   M_f(l) = centred moment generating function of the gas noise at f, kappa -> 0 as L -> infinity, rho -> 0, n -> infinity.
+*Proof.* Again neutral. The field of a charge l_i is O(l_0/distance), so |A| <= C l_0 everywhere if rho is small and the f_i are taken from a grid. As before: d/ds log E = sum_i l_i E_s[h(f_i)-c_{f_i}-S_F]; the height at f_i relative to the undisturbed gas depends on the curvature within distance L/2 (the charge l_i itself) up to e^{-cL/4}, the background density is O(r/n^2). Compare with the same expression for one charge. QED
+ Test (neutral.out): log E e^{l(h(f)-h(f'))} for |f-f'|=4, 8, 12 against 16: b=.3: 7e-7, 2e-11, 0; b=.4: 2e-5, 1e-8, 2e-9; b=.5: 1e-4, 3e-6, 2e-6 (l=.5). Four alternating charges: twice the pair, minus three interactions of neighbours.
+## 2. S_F is close to an integer
+**Proposition 27.** For every eta>0 there is c(eta)>0 with P( dist(S_F, Z) > eta ) <= e^{-c(eta) n}.
+*Proof.* Take faces f_1..f_N, N = rho_1 n^2, of one class (c_f = c_0, M_f = M) on a grid of mesh L, and X_i = h(f_i)-c_0-S_F. For q(x) = a positive polynomial in e^{lam x} with exponents <= l_0/2 the elementary symmetric function e_r(q(X_1),...,q(X_N))/binom(N,r), r = rho n, has expectation <= (E_M q)^r e^{O(kappa r)} by Lemma 26 (expand; every term is neutral and has different faces).
+  If the average of q(X_i) is >= E_M q + theta, then e_r/binom >= (E_M q + theta/2)^r, because r = o(N) (the terms with coinciding indices are controlled by the average of q^2, for which the same bound holds). Markov: P(average of q(X_i) > E_M q + theta) <= e^{-c(theta) n}.
+  Lower bounds: q(x) = (1 - theta e^{lam x}/2)^2 = 1 - theta e^{lam x} + theta^2 e^{2 lam x}/4 is positive, and its upper bound gives average of e^{lam X_i} >= M(lam) - O(theta) - (error)/theta.
+  So outside an event of probability e^{-cn} the empirical distribution of the X_i has moment generating function within theta of M on a finite set of lam in [-l_0/4, l_0/4]. By compactness it is then weakly close to the law of the centred gas noise, which lives on Z - c_0. But all X_i lie in Z - c_0 - S_F. Hence S_F is close to an integer. QED
+## 3. The label under shuffling
+Let F_m be the faces of W (one class suffices, or all) that are *not* changed in the step from level m-1 to m. S_{F_m} has **the same value** before and after the step (c_f is the same: the gas mean at an unchanged face is unchanged). Label at level m seen by F: nearest integer to S_F.
+ At one and the same level the labels seen by F_m and by F_{m+1} agree outside an event of probability e^{-cm}: Lemma 25 with eta=1/8 and Proposition 27 with eta=1/8. So the law of the label changes per step by at most e^{-cm} in total variation: this is what SHUFFLE.md uses (G) for.
+**Theorem LL(a), now without (G).** For the two-periodic weights of Berggren-Nicoletti 4.6, and for all periodic weights whose chain under urban renewal is periodic (torsion): there are c', C with
+   | P_n(k)/P_n(0) : exp(-(pi (k-e).Q(k-e) - pi e.Qe)) - 1 | <= C e^{-c' n} for all |k| <= c' sqrt n.
+ In the torsion case the weights at size N = n + (multiple of the period) are the same, so Theorem 1.2 is needed only for fixed weights. For other weights one needs in addition that its convergence is locally uniform in the divisor; not checked.
+**So in (100), for |delta| = O(sqrt N), there are no corrections at all beyond e^{-cN}: F_2 quadratic, F_1 linear, nothing else.**
+## 4. Towards (H): heights proportional to n
+Let E^{(l)} be the measure tilted by e^{l S_F}, |l| <= lam_0 n. If (D) holds for the tilted inverse K_l^{-1} in W, uniformly in |l| <= lam_0 n, then sections 1-3 apply to E^{(l)} and give P^{(l)}(labels disagree) <= e^{-cn}. With l chosen so that k is the typical label, P(disagree, label k) <= e^{-cn} E e^{l S} e^{-lk+...}, which is (H) if E e^{lS} is not much larger than e^{lk}P(k); the masses of the neighbouring labels are comparable, so this follows by induction in k.
+ So (H) reduces to **one statement: exponential decay of the inverse Kasteleyn matrix in the gas region, uniformly under tilts l <= lam_0 n.** Theorems JJ, KK say that this is the right picture (the gas regions persist). Not proved.
+## Points for a referee
+ 1. Lemma 25: the response of the mean height to curvature (locality in the presence of A of size l_0/distance near charges; the constant l_0 must be small against c).
+ 2. (D) in the form used, in particular for faces at distance o(n) from the edge of W: not needed if A is supported well inside.
+ 3. Proposition 27: boundedness of the average of q^2.
+ 4. The heights at unchanged faces under the shuffling step, with the correct extension of the boundary height.

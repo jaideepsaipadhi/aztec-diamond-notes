@@ -2995,3 +2995,6 @@ unequal/WINDOW.md, sections 5, 6: hexagons with one gas region, all shapes under
 
 ### 12.135 Shuffling argument for all orders of (100)
 unequal/SHUFFLE.md. Theorem LL (conditional): the label of the gas heights is conserved by a shuffling step up to e^{-cn}, hence its law is the discrete Gaussian with exponentially small error, for k = O(sqrt n) under hypothesis (G), for k = O(n) under (H). Tests: first unsuitable, second failed as registered (good at b=.3, undecided at b=.4).
+
+### 12.136 Hypothesis (G) removed
+unequal/LABEL.md. The label is defined by averages over faces that the shuffling step does not change; neutral pulls are local (Lemmas 25, 26), the average is near an integer (Prop. 27). Result: the law of the gas height label is the discrete Gaussian up to a relative error e^{-cn} for |k| <= c sqrt n (torsion weights). Candidate proof. (H) is reduced to decay of the tilted inverse matrix.
