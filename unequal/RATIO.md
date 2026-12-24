@@ -234,3 +234,8 @@ Scale (straight loops, gap / e^{-pi tau}, s = 0, .05, ..., .5):
 At s = 0 the gap is 2M ~ 8 e^{-3 pi tau/2}, smaller than the e^{-pi tau} scale of s > 0. So a uniform proof must (a) use straight loops and concavity in s near s = 0 and (b) shifted loops beyond, with the switch point s1(tau) -> 0 as tau grows.
 Plan for a proof on a finite range (say 1 <= tau <= 2): interval arithmetic as in ineq.py, with the explicit shifts; uniform in tau needs the asymptotic expansion in q = e^{-pi tau}. Not done.
 Status of tau > 1: (C2) proved for all tau; (C1) proved at s = 0 for all tau; (C1) for s > 0: numerical (bent and shifted loops), proof plan above.
+
+## (C1) on shifted lines: extrema only at v = 0 or v = tau/2  (00:20)
+On the optimal shifted lines (zeta: a +- .12, eta: a -+ .25), tau = 1.6, 2, 3, s = .25, .5: the zeta minimum is always at v = tau/2; the eta maximum is at v = tau/2 (s = .5) or v = 0 (s = .25) (2000-point grid).
+Consequence: once the location is proved, (C1) for s > 0 is a finite list of closed-form inequalities between values of log theta_1 at REAL points (v = 0) and log theta_4 at real points (v = tau/2), i.e. Jacobi-product inequalities of exactly the type proved for (C2). The location itself is a periodization statement of the (C2) kind: F on a vertical line is a finite combination of log|theta_1(b + iv)|, each the periodization in t = 2 pi v of an even function.
+Difference from (C2): the combination is no longer a single ratio phi with a clean derivative; the sign pattern of the combined rho must be checked per line (two lines per loop type, explicit shifts). Not done.
