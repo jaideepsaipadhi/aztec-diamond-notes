@@ -165,3 +165,7 @@ Conclusion: these sizes cannot test tau > 1. Nothing is learned about whether ta
 
 ## Gas strength against tau (macro2 limits, eps = .1)  (23:30)
 tau .5: lam_r .46 | tau 1.2: lam_r .048 | tau 1.5: lam_r .019 (t does not change these). The rigidity range, and with it the inverse correlation length of the gas, falls by about 10 between tau = .5 and 1.2. For tau > 1 the gas is intrinsically weak in this class: a valid test needs N >> 1/lam_r ~ 20 (tau 1.2) to 50 (tau 1.5), i.e. hexagon sizes 3N/2 of several hundred. Not attempted (run time). So the boundary tau <= 1 of the method sits where the gas starts to become weak; whether it is genuine stays open.
+
+## tau = 1.2 at large N (hexC_tau12.py, registered 23:23, real twist, m = 3, l = .3)  -- PASS
+N:  16 2.8e-3 | 24 2.4e-3 | 32 1.9e-3 | 40 1.6e-3 | 56 9.8e-4 | 72 6.1e-4 | 88 3.7e-4
+log of the difference is linear in N from N = 40 on (ratio .61-.62 per 16 steps): exponential decay with rate ~ .03 per step, correlation length ~ 33, of the order 1/lam_r ~ 21 predicted by the weak gas. So the local term IS local at tau = 1.2: evidence that tau <= 1 is a technical restriction of the proof (straight loops), not of the result. Complex twist not tested at tau > 1 (the window would need |F| >> 2 pi / rigidity radius).
