@@ -178,3 +178,12 @@ Bent loops (60x60 and 120x120 grids agree to ~.05): gap > 0 at all s in {0,.125,
 (C2) with its straight loop: +.12 (tau 1), +.036 (1.4), +.020 (1.6), +.006 (2), +.001 (2.5), ~0 (4).
 Candidate conclusion: Theorem H, hence Lemma T, GF and the pointwise law, extend to tau <= 2 at least (where (C2) still has a visible margin), consistent with the tau = 1.2 test (hexC_tau12, passed).
 SUSPICIOUS, must be checked before use: the bent gap (2.6) is an order of magnitude above the straight gap (.18) already at tau = .8. Either straight loops are simply far from optimal, or the strip condition is too permissive (e.g. the loops must also avoid a constraint I have not identified, such as the chart boundary between columns, or the relative position of zeta and eta loops). Not claimed until this is understood.
+
+## CORRECTION (23:58): the bent gaps above were a BUG
+The union-find winding test in c1bent.py gave false "wraps" (sign of the offsets), so the bottleneck levels were wrong. Found by checking F on the line v = tau/2 across the zeta strip at tau = .8: its maximum is .09, at x = q, so no zeta loop can have level above .09 and the gap cannot exceed ~.18. Replaced by a BFS with lifted v-index. Corrected bent gaps (100x100 grid), s = 0, .125, .25, .375, .5:
+ tau .8:  .184 .196 .235 .320 .434
+ tau 1.6: .0042 .0086 .0180 .0277 .0375   (straight: .0043 at s = 0, -.0057 at s = .5)
+ tau 2.0: .0006 .0026 .0053 .0081 .0109
+ tau 2.5: .0001 .0006 .0011 .0017 .0023
+So: at s = 0 bent = straight = 2M (straight loops are optimal there); for s > 0 bent loops are strictly better and repair the straight failure at s = 1/2 for tau = 1.6. The gap stays positive at every tested s up to tau = 2.5 (minimum at s = 0, i.e. 2M), but becomes very small: margin 6e-4 at tau = 2.
+Status: (C1) with bent loops holds numerically on this grid for tau <= 2.5; (C2) has margin .006 at tau = 2. Candidate: Theorem H (and Lemma T, GF, pointwise law) for tau <= 2, conditional on a proof of bent-loop (C1) for 0 < s <= 1/2 (only s = 0, = 2M, is covered by PROOF.md for all tau, if its proof of M > 0 is tau-free -- to check). Grid resolution must be pushed before anything is claimed at the small margins.

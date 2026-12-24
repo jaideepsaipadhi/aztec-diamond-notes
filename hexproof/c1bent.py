@@ -9,21 +9,21 @@ def Fgrid(h,x,a,nx,nv):
     X=a+np.linspace(-1/3,1/3,nx+2)[1:-1]; V=np.arange(nv)*h.tau/nv; U=X[:,None]+1j*V[None,:]
     return sum(s_[k]*np.log(np.abs(h.Eh(AL[k],U)/h.Eh(AL[k]+1,U)))+x[k]*np.log(np.abs(h.E(AL[k],U))) for k in range(3))
 def wraps(mask):
-    nx,nv=mask.shape; par=np.arange(nx*nv); off=np.zeros(nx*nv,int)
-    def find(i):
-        o=0; r=i
-        while par[r]!=r: o+=off[r]; r=par[r]
-        return r,o
-    for i in range(nx):
-        for j in range(nv):
-            if not mask[i,j]: continue
-            for di,dj,w in ((1,0,0),(0,1,1 if j==nv-1 else 0)):
-                ii,jj=i+di,(j+dj)%nv
-                if ii>=nx or not mask[ii,jj]: continue
-                a,b=i*nv+j,ii*nv+jj; ra,oa=find(a); rb,ob=find(b)
-                if ra==rb:
-                    if oa-ob+w!=0: return True
-                else: par[ra]=rb; off[ra]=ob-oa+w
+    from collections import deque
+    nx,nv=mask.shape; lift=-np.ones((nx,nv),dtype=np.int64)*10**9
+    for i0 in range(nx):
+        for j0 in range(nv):
+            if not mask[i0,j0] or lift[i0,j0]!=-10**9: continue
+            lift[i0,j0]=j0; dq=deque([(i0,j0)])
+            while dq:
+                i,j=dq.popleft(); L=lift[i,j]
+                for di,dj in ((1,0),(-1,0),(0,1),(0,-1)):
+                    ii=i+di
+                    if ii<0 or ii>=nx: continue
+                    LL=L+dj; jj=LL%nv
+                    if not mask[ii,jj]: continue
+                    if lift[ii,jj]==-10**9: lift[ii,jj]=LL; dq.append((ii,jj))
+                    elif lift[ii,jj]!=LL: return True
     return False
 def best(G,zeta):
     lo,hi=np.percentile(G,1),np.percentile(G,99)
