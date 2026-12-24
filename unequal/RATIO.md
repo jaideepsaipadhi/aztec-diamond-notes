@@ -356,3 +356,9 @@ Local and convergent (exponential decay with a slowdown at the last step, likely
 Sides (1,.9,.9), tau .5, l = .1 N, window m = N//6 at face 0, baseline-free R_N as before:
  N 12 (l 1.2): diff 3.0e-5 | 18 (1.8): 9.0e-6 | 24 (2.4): 1.3e-7 | 30 (3.0): 3.5e-8.
 Exponential decay with the twist growing proportionally to N: FF's machinery tolerates l ~ lambda N here. R_N itself falls like the inverse window area (-.127, -.068, -.040, -.028 ~ 1/m^2): the bump width shrinking, as predicted (Re Delta B = O(1/|F|)). The unchecked step for unequal sides now has numerical support (one shape, one tau). Not a proof.
+
+## FF with a twist of size lambda N: the loss is e^{C_0|l|}  (03:00, candidate)
+In FF (as in Theorem H) the twist enters the parametrix only through (a) the cut weights e^{+-l}, a gauge costing e^{|l|} per crossing of the cut, and (b) the kernel ratio Th_l(z + w)/Th_l(z) with |w| bounded (w = (eta - zeta)/2 on the loops). By Th_l(v) = e^{b l^2/4pi} e^{-lv} Th_0(v - b l/2pi),
+   Th_l(z+w)/Th_l(z) = e^{-lw} Th_0(z + w - b l/2pi) / Th_0(z - b l/2pi),
+so |ratio| <= e^{|l||w|} max|Th_0| / |Th_0(z - b l/2pi)|. The denominator is bounded below by delta > 0 as long as z - b l/2pi stays off the zeros of Th_0, i.e. for l off a discrete set (the same "good l" condition as repair (iii)). Hence every entry of the twisted parametrix, and of its error E, is at most C delta^{-1} e^{C_0 |l|} times the untwisted bound. FF's error is O(e^{-kappa N}) in the weighted norm (A2 weight), so the twisted error is O(e^{-(kappa - C_0 lambda) N}) for |l| <= lambda N, lambda < kappa/C_0. Nothing in FF's weight or charts depends on l.
+So the ratio chain (Lemma T, GF, complex twists, the e^{-cN} pointwise law) holds for every hexagon of the class under (S), every tau, with l restricted to good values (enough for the inversion). Candidate; numerical support hexC_uneq2/3.
