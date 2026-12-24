@@ -40,6 +40,7 @@ Let F_m be the faces of W (one class suffices, or all) that are *not* changed in
  In the torsion case the weights at size N = n + (multiple of the period) are the same, so Theorem 1.2 is needed only for fixed weights. For other weights one needs in addition that its convergence is locally uniform in the divisor; not checked.
 **So in (100), for |delta| = O(sqrt N), there are no corrections at all beyond e^{-cN}: F_2 quadratic, F_1 linear, nothing else.**
 ## 4. Towards (H): heights proportional to n
+**Done for the two-periodic weights in TILT.md.**
 Let E^{(l)} be the measure tilted by e^{l S_F}, |l| <= lam_0 n. If (D) holds for the tilted inverse K_l^{-1} in W, uniformly in |l| <= lam_0 n, then sections 1-3 apply to E^{(l)} and give P^{(l)}(labels disagree) <= e^{-cn}. With l chosen so that k is the typical label, P(disagree, label k) <= e^{-cn} E e^{l S} e^{-lk+...}, which is (H) if E e^{lS} is not much larger than e^{lk}P(k); the masses of the neighbouring labels are comparable, so this follows by induction in k.
  So (H) reduces to **one statement: exponential decay of the inverse Kasteleyn matrix in the gas region, uniformly under tilts l <= lam_0 n.** Theorems JJ, KK say that this is the right picture (the gas regions persist). Not proved.
 ## Hostile read (23 December 2026)

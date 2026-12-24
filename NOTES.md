@@ -3001,3 +3001,6 @@ unequal/LABEL.md. The label is defined by averages over faces that the shuffling
 
 ### 12.137 Hostile read of LABEL.md
 Exact check of the shuffling step (1e-14). Lemma 25: gap closed (variances). Lemma 26 / Prop. 27: wrong for clustered charges, repaired with cells; Lemma 28 (polymer expansion) for test functions with signs. Remaining quoted inputs: decay of K^{-1} in the gas region, tree bound for cumulants.
+
+### 12.138 Theorem MM: heights proportional to n, two-periodic weights
+unequal/TILT.md. On the loops of Theorem G the real part is constant, so a pull l = lam n only shifts the levels; the end of the cut is spread over a window. Tilted decay (Lemma 29), tilted LABEL.md, one-step estimate relative to the Gaussian weight. Result: P_n(k) = discrete Gaussian * (1+O(e^{-cn})) for |k| <= delta_0 n. Candidate proof, first version.

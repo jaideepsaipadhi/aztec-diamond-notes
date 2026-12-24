@@ -6,6 +6,7 @@ Read only inside the project. The aim: all orders of (100) at once, including F_
  P_m(k) = probability of the label k in Z^g at level m; r_m(k) = P_m(k)/P_m(0).
 **(G) and part (a) are now treated in LABEL.md (candidate proof; torsion weights, or with local uniformity of Theorem 1.2 for all weights).**
 **Hypothesis (G).** P_m(B_m) <= e^{-c m}, uniformly over the weights in the chain.
+**(H) for the two-periodic weights: TILT.md (candidate proof).**
 **Hypothesis (H).** For |k| <= delta_0 m: P_m(B_m, label nearly k) <= e^{-c m} P_m(k), i.e. a tear through the window is exponentially unlikely also when the label is atypical.
 
 **Theorem LL.** Let e(n,w) be the shift of Berggren-Nicoletti, Q=(Im B)^{-1}.

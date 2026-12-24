@@ -37,9 +37,10 @@ The same holds for hexagons with one gas region and one angle per family, three 
 One step of domino shuffling leaves the heights of half of the faces unchanged, so the law of the gas height label changes only by e^{-cn} per step. Together with Theorem 1.2:
  **P_n(k)/P_n(0) = discrete Gaussian ratio * (1+O(e^{-cn})) for |k| <= c sqrt(n),** for the weights of section 4.6 and all weights that are periodic under urban renewal. For other weights Theorem 1.2 would have to hold locally uniformly in the divisor (not checked).
 (Second version after a hostile read; standard estimates for the inverse matrix in the gas region and for cumulants are quoted.)
-For k proportional to n the same argument needs exponential decay of the inverse Kasteleyn matrix in the gas regions under a tilt of order n (not proved; the numerical test was good at b=.3, undecided at b=.4).
+**For the weights of section 4.6 the same for |k| <= delta_0 n** (unequal/TILT.md, Theorem MM, candidate proof, first version): F_2 exactly quadratic, F_1 exactly linear, no further terms. Point: with a pull proportional to n the inverse Kasteleyn matrix still decays in the gas region (checked exactly at n=32). For other weights open.
+
 ## Not done
-* A proof that F_1 is exactly linear for heights proportional to N (numerical only).
+* A proof that F_1 is exactly linear for heights proportional to N, for weights other than those of section 4.6 (numerical only).
 * The constant e_0 for hexagons with several angles per family. Scale and step laws are known there numerically (NOTES 12.44), the constant is not.
 * Polygons whose corners are macroscopic: no conjecture with a checked constant.
 * A run of the GPU sampler on an actual GPU.
