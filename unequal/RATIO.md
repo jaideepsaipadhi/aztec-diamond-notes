@@ -299,3 +299,11 @@ Note: the (100) statement (Theorem GF) is unaffected.
 CORRECTION to the line above (01:20): the O(1/N) was my error. h_k = 1 on k + c + [-1/8, 1/8] and nu_l has width O(1/N), so (nu_l * h_k)(k + c) = nu_l^(0) + (tails) = 1 + O(e^{-c sqrt N}) exactly (nu_l^(0) = e^{B(l) - B(l)} = 1); no width effect. So
    P_l(bump k) = DG_l(k) + O(e^{-c sqrt N})   (additive), for every real l with |l| <= lambda_0 N,
 and choosing l with tau l/(4 pi) near k makes DG_l(k) of order 1: relative error e^{-c sqrt N} for |k| <= c N. For |k| >> N both sides are below e^{-cN^2}-type Gaussian tails anyway. The pointwise law stands in this form; only the relative claim "for all k" is narrowed to |k| <= c N.
+
+## Midpoint lines for a general direction x (toward unequal sides)  (01:30)
+For any x with x_0 + x_1 + x_2 = 0, on the zeta line Re u = 1/3 the arguments u - alpha_k are 1/6, -1/6, -1/2 (+iv), so sum_k x_k log|E(alpha_k,u)| = (x_0 + x_1) L_6 + x_2 L_2 = x_2 Z(v) (L_b = log|theta_1(b+iv)|). On the eta line Re u = 1 the arguments are 5/6, 1/2, 1/6: the sum is x_1 Z(v). Hence for EVERY x
+   F_x = c + x_2 Z(v) on Re u = 1/3,   F_x = c + x_1 Z(v) on Re u = 1,
+with Z minimal at v = tau/2 (Z_h := Z(tau/2) > 0) and maximal at v = 0 (Z(0) = log 2 + O(q)). So with a = x_2, b = x_1:
+   min_zeta = c + a Z_h if a >= 0, c + a Z(0) if a < 0;   max_eta = c + b Z(0) if b > 0, c + b Z_h if b <= 0.
+Gap > 0 iff a > b in the regime a >= 0 >= b (gap (a - b) Z_h), and fails or needs Z(0) - Z_h in the other regimes.
+For the regular hexagon the rays have a = 2s, b = -s (and rotations): first regime. For unequal sides the centre sits at x = x0 != 0 and (a, b) = (x0_2 + x_2, x0_1 + x_1); the midpoint trick gives all tau exactly when the shifted point stays in the regime a >= 0 >= b with a > b on each ray of the chart structure. This is an explicit condition on the side lengths, not checked. Note: (S) for unequal sides is a separate phase condition.
