@@ -296,3 +296,6 @@ with mu_l the tilted law of S_F. Insert Theta(i xi) = sum_j DG(j) e^{i xi (j+c)}
 and the O(1/N) is the internal width effect, which cancels in ratios P(k+1)/P(k) only to O(1/N) as well.
 Corrected statement: P(k) = DG(k) (1 + O(1/N)) + O(e^{-c sqrt N}) (additive, relative to total mass); with a tilt l, the same for k in the window |k - tau l/(4 pi)| = O(1) around any point up to |k| <= c N. The earlier relative e^{-c sqrt N} claim is WITHDRAWN: the O(1/N) is the honest leading error of this argument. Getting rid of it needs the exact width structure of the bumps, i.e. window-size (B) again.
 Note: the (100) statement (Theorem GF) is unaffected.
+CORRECTION to the line above (01:20): the O(1/N) was my error. h_k = 1 on k + c + [-1/8, 1/8] and nu_l has width O(1/N), so (nu_l * h_k)(k + c) = nu_l^(0) + (tails) = 1 + O(e^{-c sqrt N}) exactly (nu_l^(0) = e^{B(l) - B(l)} = 1); no width effect. So
+   P_l(bump k) = DG_l(k) + O(e^{-c sqrt N})   (additive), for every real l with |l| <= lambda_0 N,
+and choosing l with tau l/(4 pi) near k makes DG_l(k) of order 1: relative error e^{-c sqrt N} for |k| <= c N. For |k| >> N both sides are below e^{-cN^2}-type Gaussian tails anyway. The pointwise law stands in this form; only the relative claim "for all k" is narrowed to |k| <= c N.
