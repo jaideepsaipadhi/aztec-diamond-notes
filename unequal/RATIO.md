@@ -66,3 +66,14 @@ Points to check: step 6 needs (B) for the configuration near f0 (fixed finite se
 
 ## Remark: the window-size step of (B) is not needed
 The ratio identity can be run with the label read from the window but the TILT of step 6 done by h(f0) only: in the ratio P(k+1)/P(k) = e^{-l} P^{(l)}(k+1)/P^{(l)}(k) M_{k+1}/M_k, the factors M_j = E^{(l)}[e^{-l noise_F} | label = j] involve the window noise. Alternative: tilt the base measure by e^{l S_F} as before, but compute P^{(l)}(label=k) only through the label (step 6), and get P(k) from P^{(l)}(label = k) = e^{lk} E[e^{l noise_F}; label = k]/Z_l. The window noise still enters. So the window-size case of (B) IS needed, unless the noise factor is shown to be label-free directly: E[e^{l noise_F} | label = j] independent of j. Status: open (route in the proof of (B*)).
+
+## Way out: the generating-function form needs no window-size (B)  (23 Dec, 23:00)
+Statement (Theorem GF, candidate). For |l| <= lambda_0 N,
+   log E e^{l (S_F - off)} = log [T_l(z)/T_0(z)] + A_N(l) + O(N e^{-cN}),
+where A_N(l) = integral_0^l a_N, and a_N(l) is computed from the FULL-LATTICE model with the smooth field (Q_N of Lemma T) and the gas data near the window only. A_N is label-free by construction and A_N(l) = O(1) uniformly (the noise of S_F has size 1/N: a_N(l) = O(|l|/N^2) * O(N) = O(1/N)... integrated up to lambda N it is O(lambda) = O(1)).
+Proof: d/dl log E e^{l S_F} = E^{(l)} S_F = E^{(l)} h(f0) + E^{(l)}[S_F - h(f0)].
+ - E^{(l)}[S_F - h(f0)]: a linear combination of edge probabilities near the window; by Lemma T equal to the same quantity for Q_N, up to e^{-cN}: local, label-free.
+ - E^{(l)} h(f0): steps 1-5 of the proof of (A) with l' -> 0 (trace along the cut, near part local from Q_N, far part telescoped): d_l log T_l(z) + local + integer + O(e^{-cN}).
+ Integrate in l from 0. The earlier "obstacle" (12.156) treated the integral of the local term as an error; it is not an error but the local factor A_N, which we do not need to compute.
+Consequence for (100): the Legendre transform of log E e^{l S_F} at l = lambda N has N^2 F_2 + N F_1 coming ONLY from log T_l(z) (A_N = O(1)), so with heights measured by the window average, F_2 is exactly quadratic, F_1 exactly linear with constant given by t (e_0 = -t), and the remaining terms are O(1) and explicit-local. This is Conjecture 7.1 at the level of (100), which is what Professor Nicoletti asked for; the pointwise statement P(k) = DG(k)(1+O(e^{-cN})) additionally needs window-size (B).
+Numerical support: hexfix/hexfix2 (R_N = A_N converges exponentially in N for fixed l), hexA (local term agrees between N and 3N/2).
