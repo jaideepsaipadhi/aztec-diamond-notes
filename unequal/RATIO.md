@@ -208,3 +208,11 @@ So the s = 0 end of (C1) (gap exactly 2M) holds for all tau, with gap ~ 8 e^{-3 
  Numerical check: closed form equals the direct minimum to all digits at tau = 1, 1.6, 2, 3 (1.2147e-1, 1.949e-2, 5.587e-3, 2.421e-4).
 (i) The minimum over v is at v = tau/2: true numerically at tau = 1, 1.6, 2, 3 (argmin v/tau = .500). PROOF.md proves it only for tau <= 1 (series in r = e^{-2pi/(3tau)}). For tau > 1 the natural series is in q: the leading term 1/2 log[(cosh 2 pi v + 1)/(cosh 2 pi v - 1/2)] is decreasing in v on [0, tau/2], but the q-corrections are of the same order as the margin near v = tau/2. OPEN.
 So for tau > 1: (C1) at s = 0 proved (2M), (C2) value proved; open: (C2) argmin, bent (C1) for 0 < s <= 1/2.
+
+## (C2) argmin: reduction to one explicit inequality  (00:20)
+Product formula: |theta_1(a + iv)|^2 is a product of factors 1 - 2y cos 2 pi a + y^2 over y in {e^{-2pi v} Q^n, n >= 0} and {e^{2 pi v} Q^n, n >= 1}, Q = e^{-2 pi tau}. With phi(y) = log[(1+y)^2/(1-y+y^2)] (the a = 1/2 over a = 1/6 factor ratio) one has phi(1/y) = phi(y), so the two families merge into one full geometric lattice:
+   Z(v) = 1/2 sum_{n in Z} psi(t + n P),  psi(t) = phi(e^{-t}),  t = 2 pi v,  P = 2 pi tau.
+psi is even, and psi'(t) = -rho(t) with the closed form rho(s) = 3 y (1-y)/(1+y^3), y = e^{-s} (from phi'(y) = 3(1-y)/(1+y^3)).
+So Z is the P-periodization of an even function, and "min at v = tau/2" is equivalent to S'(t) <= 0 on (0, P/2), i.e.
+   D(t) := rho(t) - sum_{n>=1} [rho(nP - t) - rho(nP + t)] >= 0   for 0 < t < P/2.
+D vanishes at both ends (to first order at 0, by symmetry at P/2). Numerically, D(t)/(t(P/2 - t)) >= 2.1e-9 > 0 on a 20001-point grid for 51 values of tau in [1, 6] (29 terms of the sum). Not yet proved: crude bounds (|rho'| <= 9 e^{-s}) handle small t but not the balance near t = P/2, where D is second order with a coefficient ~ e^{-P/2}. A proof needs the second-order expansion at P/2 plus a bound in between.
