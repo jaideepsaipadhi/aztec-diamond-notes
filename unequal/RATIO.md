@@ -85,3 +85,12 @@ Theorem GF does not need the theta-cut at all: it uses Lemma T with theta = 0 (o
 The window tilt e^{l S_F} is a face field; write it as a gauge phi on faces. phi varies across F by at most l, and is Lipschitz with constant |l|/N = lambda per lattice step (F has side of order N). Hence a kernel entry K^{-1}(b,w) at distance d changes by a factor at most e^{lambda d}. Lemma T's errors decay like e^{-c d} (gap, Lemma Gdecay), so they survive with rate c - C lambda > 0 provided lambda_0 < c/C. This is the origin of the restriction |l| <= lambda_0 N, not an extra loss. Entries at distance O(1) (the near part of the trace) change only by e^{O(lambda)}, which is exactly the field dependence already in Q_N. Point (i): OK.
 Point (iii): tau <= 1 is a hypothesis inherited from Theorem H; GF is stated under it.
 Status: Theorem GF has a candidate proof with all three referee points addressed, resting on Lemma T (theta = 0) and the telescoping of (A).
+
+## New route to the pointwise law without window-size (B)  (23:06)
+Idea: never pass from S_F to the label. S_F = label + c(t) + noise, noise of size 1/N, so the law of S_F is a sum of narrow bumps at k + c(t), one per k. P(k) is the mass of bump k. Take g smooth, 1-periodic, g = 1 near 0 and 0 near 1/2. Then
+   P(k) e^{l(k+c)} = E[e^{l S_F} g(S_F - c) ; bump k] up to noise tails,
+and with the tilt l = lambda N the tilted law sits on O(1) bumps. Expand g = sum_m g_m e^{2 pi i m x}: only |m| <= M are needed for error N^{-K} (g smooth). So we need GF at COMPLEX twist z = l + 2 pi i m, |m| <= M.
+Key point: e^{(l + 2 pi i m) S_F} is the same window functional with a complex coefficient. It is ONE cut with a complex twist, not a second theta-cut. Gauge cost: the imaginary part has |e^{i phi}| = 1, free. Telescoping: Theorem H steps 6-7 are analytic in the twist; T_z is entire in z by the identity T_l(v) = e^{b l^2/4pi} e^{-lv} T_0(v - b l/2pi). Use the ratio form (not log) to avoid zeros.
+Claimed consequence (candidate): P(k) = DG(k) (1 + O(N^{-K})) for every K, with DG the discrete Gaussian of Conjecture 7.1. Weaker error than e^{-cN}, but the full pointwise law, and no window-size (B).
+Needed: (a) Lemma T and (A) at complex twist (same proofs, check analyticity); (b) noise tails: P(|noise| > 1/4) small, from GF at real l of size N (Chebyshev/Chernoff on S_F - label, which GF controls through A_N local).
+PREDICTION before any test: hexA-type check at z = l + 2 pi i, local term agrees between N and 3N/2 to ~1e-8 at N = 40.
