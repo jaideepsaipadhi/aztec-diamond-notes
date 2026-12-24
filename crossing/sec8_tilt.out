@@ -1,0 +1,25 @@
+2M=.1733 (T=.5)
+lam  0.02 n  4 | rows off the axis 4e-15 | same side 2.90e-04  rate -log/n 2.0365 | /|e^l-1|: rate 1.4151 | cross by distance 2,4,..: 5.0e-03 1.5e-03 2.3e-03
+lam  0.02 n  6 | rows off the axis 3e-14 | same side 1.10e-03  rate -log/n 1.1351 | /|e^l-1|: rate 0.7918 | cross by distance 2,4,..: 8.5e-03 2.9e-03 3.1e-03 2.8e-04 4.4e-05
+lam  0.02 n  8 | rows off the axis 2e-13 | same side 2.45e-04  rate -log/n 1.0390 | /|e^l-1|: rate 0.8201 | cross by distance 2,4,..: 1.1e-02 3.8e-03 5.6e-03 4.8e-04 7.2e-04
+lam  0.02 n 10 | rows off the axis 9e-13 | same side 6.54e-04  rate -log/n 0.7333 | /|e^l-1|: rate 0.5825 | cross by distance 2,4,..: 1.5e-02 5.2e-03 6.9e-03 6.7e-04 8.7e-04
+lam  0.02 n 12 | rows off the axis 9e-12 | same side 1.58e-04  rate -log/n 0.7294 | /|e^l-1|: rate 0.6207 | cross by distance 2,4,..: 1.8e-02 6.2e-03 9.2e-03 7.9e-04 1.2e-03
+lam  0.02 n 14 | rows off the axis 8e-11 | same side 3.53e-04  rate -log/n 0.5677 | /|e^l-1|: rate 0.4870 | cross by distance 2,4,..: 2.2e-02 7.6e-03 1.1e-02 9.8e-04 1.4e-03
+lam  0.05 n  4 | rows off the axis 4e-15 | same side 7.75e-04  rate -log/n 1.7907 | /|e^l-1|: rate 1.4138 | cross by distance 2,4,..: 1.3e-02 4.1e-03 6.1e-03
+lam  0.05 n  6 | rows off the axis 3e-14 | same side 2.61e-03  rate -log/n 0.9912 | /|e^l-1|: rate 0.8161 | cross by distance 2,4,..: 2.4e-02 8.3e-03 8.6e-03 8.3e-04 1.3e-04
+lam  0.05 n  8 | rows off the axis 2e-13 | same side 6.26e-04  rate -log/n 0.9220 | /|e^l-1|: rate 0.8333 | cross by distance 2,4,..: 3.2e-02 1.1e-02 1.6e-02 1.4e-03 2.0e-03
+lam  0.05 n 10 | rows off the axis 9e-13 | same side 1.50e-03  rate -log/n 0.6505 | /|e^l-1|: rate 0.6072 | cross by distance 2,4,..: 4.4e-02 1.5e-02 2.0e-02 2.0e-03 2.6e-03
+lam  0.05 n 12 | rows off the axis 1e-11 | same side 4.20e-04  rate -log/n 0.6479 | /|e^l-1|: rate 0.6315 | cross by distance 2,4,..: 5.5e-02 1.9e-02 2.8e-02 2.4e-03 3.6e-03
+lam  0.05 n 14 | rows off the axis 4e-11 | same side 7.80e-04  rate -log/n 0.5112 | /|e^l-1|: rate 0.5121 | cross by distance 2,4,..: 6.9e-02 2.4e-02 3.4e-02 3.1e-03 4.3e-03
+lam  0.10 n  4 | rows off the axis 5e-15 | same side 1.73e-03  rate -log/n 1.5895 | /|e^l-1|: rate 1.4120 | cross by distance 2,4,..: 3.0e-02 9.1e-03 1.4e-02
+lam  0.10 n  6 | rows off the axis 3e-14 | same side 4.77e-03  rate -log/n 0.8909 | /|e^l-1|: rate 0.8583 | cross by distance 2,4,..: 5.6e-02 2.0e-02 2.0e-02 2.2e-03 3.2e-04
+lam  0.10 n  8 | rows off the axis 2e-13 | same side 1.59e-03  rate -log/n 0.8053 | /|e^l-1|: rate 0.8308 | cross by distance 2,4,..: 8.1e-02 2.7e-02 4.0e-02 3.4e-03 5.0e-03
+lam  0.10 n 10 | rows off the axis 1e-12 | same side 2.57e-03  rate -log/n 0.5965 | /|e^l-1|: rate 0.6506 | cross by distance 2,4,..: 1.2e-01 4.1e-02 5.4e-02 5.4e-03 6.8e-03
+lam  0.10 n 12 | rows off the axis 2e-11 | same side 1.27e-03  rate -log/n 0.5559 | /|e^l-1|: rate 0.6260 | cross by distance 2,4,..: 1.6e-01 5.3e-02 7.9e-02 6.8e-03 1.0e-02
+lam  0.10 n 14 | rows off the axis 1e-10 | same side 1.27e-03  rate -log/n 0.4764 | /|e^l-1|: rate 0.5562 | cross by distance 2,4,..: 2.1e-01 7.3e-02 1.0e-01 9.7e-03 1.3e-02
+lam -0.05 n  4 | rows off the axis 4e-15 | same side 6.95e-04  rate -log/n 1.8179 | /|e^l-1|: rate 1.3909 | cross by distance 2,4,..: 1.1e-02 4.1e-03 6.1e-03
+lam -0.05 n  6 | rows off the axis 3e-14 | same side 3.08e-03  rate -log/n 0.9636 | /|e^l-1|: rate 0.7385 | cross by distance 2,4,..: 1.7e-02 7.5e-03 8.6e-03 7.1e-04 1.0e-04
+lam -0.05 n  8 | rows off the axis 2e-13 | same side 6.29e-04  rate -log/n 0.9213 | /|e^l-1|: rate 0.7826 | cross by distance 2,4,..: 2.2e-02 1.1e-02 1.6e-02 1.4e-03 2.0e-03
+lam -0.05 n 10 | rows off the axis 9e-13 | same side 1.96e-03  rate -log/n 0.6235 | /|e^l-1|: rate 0.5302 | cross by distance 2,4,..: 2.6e-02 1.4e-02 2.0e-02 1.9e-03 2.6e-03
+lam -0.05 n 12 | rows off the axis 1e-11 | same side 4.17e-04  rate -log/n 0.6486 | /|e^l-1|: rate 0.5822 | cross by distance 2,4,..: 3.0e-02 1.9e-02 2.8e-02 2.4e-03 3.6e-03
+lam -0.05 n 14 | rows off the axis 8e-11 | same side 1.13e-03  rate -log/n 0.4847 | /|e^l-1|: rate 0.4357 | cross by distance 2,4,..: 3.4e-02 2.3e-02 3.4e-02 3.0e-03 4.3e-03
