@@ -17,9 +17,14 @@ Reduction: on Gd, label_F = label_{F*}. So up to e^{-cN} (relative, since P^{(l)
 Proof route for (B*): characteristic function in j = twist e^{i theta h(f*)} along a cut from f* to the boundary that avoids F. Twisted parametrix = untwisted + cut terms; near F the cut-end terms are (e^{i theta}-1) G(., f*-neighbourhood) = O(e^{-c dist(F,f*)}); cross entries between F and F* decay like e^{-c eps N}. Determinant factorization as in the disc argument of Prop. integer. Numerical check: condB.out (window edge probabilities change by 2.8e-5 at distance 6, factor 8.5 per unit of distance).
 Missing: the twisted parametrix for the hexagon with the smooth field (exists for the Aztec diamond: shuffling manuscript Lemma parametrix + Prop. tiltdecay; for the hexagon: hexproof/PROOF.md Theorem H construction).
 
-## (A) P^{(l)}(label=k+1)/P^{(l)}(label=k) = DG ratio with shift z - bl/2pi, for k within O(1) of the centre
-Key identity: T_l(v) = e^{b l^2/4pi} e^{-lv} T_0(v - bl/2pi). Apply Theorem H (hexagon) / Lemma int + Theorem G (Aztec) to P^{(l)}: an additional SMALL cut tilt l' gives E^{(l)} e^{l'(h(f0)-m)} = C_l(l') T_{l+l'}(z)/T_l(z) (1+O(e^{-cN})); C_l(l') is the local noise of h(f0), removed by (B) exactly as in Theorem H; what remains is the discrete Gaussian with the moved shift.
-Missing: Theorem H's error bounds uniformly in the base tilt |l| <= lambda_0 N (cross terms are (e^{l'}-1)G with l' small: same as Theorem H).
+## (A) Local law of the tilted model
+What exists: Theorem H (small cut twists, exponential error), Theorem L (all twists in a COMPACT set, by analytic Fredholm + convexity + three circles), Theorem M (field near the centre = independent discrete Gaussian L + gas field Y, limit law). None of these allows twists of order N: in Theorem H the cross terms at the end of the cut are (e^l-1) G, not small for large l.
+Route: "Theorem H with a smeared big twist". The base tilt e^{l S_F} is, outside the window, gauge equivalent to Theorem H's cut twist with weight e^{l}; inside the window its curvature is spread over F (smooth field). So
+ 1. columns near the window: Q (full lattice, smooth field), decaying (shuffling manuscript, Prop. tiltdecay, hexagon version);
+ 2. columns away from the window: Theorem H's chart parametrix P_{l+l'} with total twist l+l' (l' small extra cut twist from f0 in F to the boundary); levels of step 3 lose e^{C_0 |l|}, harmless for |l| <= lambda_0 N with C_0 lambda_0 < gap;
+ 3. Steps 6-8 of Theorem H on the part of the cut outside the window: telescoping gives d_{l'} log T_{l+l'}(z) + const + integer + O(e^{-kappa N}), the constant coming from the window (local, depends on l only through the smooth field).
+ 4. With (B) the local constant is the independent noise, as in Theorem M. Hence the label law of P^{(l)} near its centre has ratios T-ratio with shift moved by bl/2pi, up to e^{-cN}.
+Missing: a written proof of 1-3 for the hexagon, and a check that the relative errors are relative to T_{l+l'}(z), which is of size e^{b l^2/4pi} (Theorem H's errors are relative, so this should be fine).
 
 ## Conclusion
 (A) x e^{-l} x (B): completing the square removes l exactly, giving the untilted ratio for every k with |k| <= delta_0 N (choose l = l(k)). Product over k, normalisation from |k| <= C (Theorems H/FF).
