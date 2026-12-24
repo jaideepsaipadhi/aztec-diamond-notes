@@ -3027,3 +3027,9 @@ The strict inequality for curves in the closed gas region (WINDOW.md, Lemma 24) 
 * **Gap found:** TILT.md section 4 used decay between the window and the boundary under the tilt, which was not proved. Replaced: means of height differences are computed with the full plane kernel Q only.
 * Lemma "tiltdecay" sharpened: K_l^{-1} = Q + O(e^{-c n}) in the window. Registered test unequal/tilt_local.out: 6 of 6 passed; decay rates .66 (b=.3) and .21 (b=.5) per unit against 2M = .63, .17.
 * The paper now relies on: the double contour formula (Boutillier-de Tiliere), Fay's identity for urban renewal, Theorem 1.2 of Berggren-Nicoletti. No longer on the dents manuscript, BN Lemmas 5.1 and 5.3 or KOS.
+
+### 12.145 Third read of the shuffling paper: Theorem 1.2 was quoted beyond its statement
+* **Gap:** Theorem 1.2 of Berggren-Nicoletti is for sizes k*l*N, here n = 0 mod 4. The paper used it for all n. Repair: exact one-step rule for the weights, w(m,t) -> w(m-1,t) for m even, w(m-1,t+1/2) for m odd (t = value at the central face), k+t conserved; so every class is joined to n = 0 mod 4 by at most three steps. Check: unequal/one_step.out (< 2e-14; other shifts of order 1). The first version of this check could not separate t from t+1/2 (it allowed inverse invariants); corrected before use.
+* **Convention:** t at the central face refers to theta_4. With theta_3 it is t+1/2. Not said in the paper; now defined. Kernel: z = -t (n = 1,2 mod 4), 1/2-t (n = 0,3). unequal/z_check.out.
+* Hypotheses of Theorem 1.2 checked in the source: only the genus of the curve; coinciding angles allowed. Its height (mesoscopic average) and S_F differ by o(1) in L^2 by the variance bound.
+* gasfree.tex does not use Theorem 1.2 in its proofs.
