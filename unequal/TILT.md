@@ -1,4 +1,5 @@
 # Heights proportional to n: hypothesis (H) for the two-periodic weights (Theorem MM)
+**23 December, later: sections 1, 2 and the step on means in section 4 contained an error and a gap; corrected in NOTES 12.144 and in the paper (sections 2 and 5 of the shuffling manuscript). The theorem is unchanged.**
 Candidate proof, second version after one hostile read (see the end), read only inside the project. Class: Aztec diamond, angles 0, 1/4, 1/2, 3/4, curve C/(Z+i b Z), any t (t = 0, 1/4, 1/2, 3/4: the weights of Berggren-Nicoletti 4.6).
 **Theorem MM.** There are delta_0, c, C > 0 (depending on b) such that for all n and all labels |k| <= delta_0 n
    P_n(k) = Z^{-1} exp(-(pi/b)(k+t)^2) (1+O(e^{-cn})),   k in Z (n = 1, 2 mod 4) or Z+1/2 (n = 0, 3 mod 4).

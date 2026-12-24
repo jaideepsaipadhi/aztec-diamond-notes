@@ -3020,3 +3020,10 @@ Inputs left: decay of the inverse matrix in the gas region (Berggren-Borodin), l
 
 ### 12.143 Second hostile read of gasfree.tex: an error in the window proof
 The strict inequality for curves in the closed gas region (WINDOW.md, Lemma 24) is false along the boundary; the compactness argument for chords was wrong. New proof without compactness of chords, see WINDOW.md (top) and paper2/gasfree.tex, section 4. Theorem KK unchanged. Checks: unequal/edge_equality.out.
+
+### 12.144 Shuffling paper made self-contained; an error in the twisted formula found
+* Closed form of the twisted parametrix: P_l = (1 or e^l) G + double loop integral, for all pairs of vertices; exact error on the axis. crossing/sec8_split.out: deviations below 1e-12.
+* **Error found:** for u right, w lower the indicator term must carry e^l and the column must be divided by e^l when w is strictly right of the axis. Without this P_l is still an inverse off the axis but contains a growing term, so the decay argument (TILT.md, section 2) fails for those columns. The old test (K_l P - 1) cannot see it. crossing/sec8.py has the old normalization. In the axis columns, which Theorem G uses, nothing changes.
+* **Gap found:** TILT.md section 4 used decay between the window and the boundary under the tilt, which was not proved. Replaced: means of height differences are computed with the full plane kernel Q only.
+* Lemma "tiltdecay" sharpened: K_l^{-1} = Q + O(e^{-c n}) in the window. Registered test unequal/tilt_local.out: 6 of 6 passed; decay rates .66 (b=.3) and .21 (b=.5) per unit against 2M = .63, .17.
+* The paper now relies on: the double contour formula (Boutillier-de Tiliere), Fay's identity for urban renewal, Theorem 1.2 of Berggren-Nicoletti. No longer on the dents manuscript, BN Lemmas 5.1 and 5.3 or KOS.
