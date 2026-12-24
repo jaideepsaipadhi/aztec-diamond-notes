@@ -197,3 +197,14 @@ Modular transformation (q = e^{i pi T}, T = 2i/(3 tau)): theta_3/theta_2 at q eq
    M = log( theta_3(q~) / theta_4(q~) ) > 0 for every tau > 0,  since theta_3 - theta_4 = 4 sum_k q~^{(2k+1)^2} > 0;  M = 4 q~ + O(q~^2).
 Numerical check (mpmath): M(.5) = .3837, M(1) = .03594, M(2) = 3.228e-4, M(16) = 7.19e-33; log M / tau -> -3 pi/2. Agrees.
 So the s = 0 end of (C1) (gap exactly 2M) holds for all tau, with gap ~ 8 e^{-3 pi tau/2}. This explains the tiny bent margins at tau = 2-2.5 (they are 2M). Remaining for tau > 1: bent-loop (C1) for 0 < s <= 1/2, and (C2) (straight margin also exponentially small).
+
+## (C2) for every tau, up to one monotonicity step  (00:12)
+(C2) reads min_v [2 Z(v) - X] > 0, Z(v) = log|E(0,1/2+iv)/E(0,1/6+iv)|, X = log|E(0,1/3+i tau/2)/E(0,i tau/2)|.
+(ii) Value at v = tau/2. E(0,u) is theta_1(u) with nome q = e^{-pi tau} (Hx.E); the half-period shift gives |theta_1(a + i tau/2)| = const * theta_4(a). So
+   2Z(tau/2) - X = log[ theta_4(1/2)^2 theta_4(0) / (theta_4(1/6)^2 theta_4(1/3)) ].
+ Jacobi product theta_4(a) = prod(1-q^{2n})(1 - 2 x cos 2 pi a + x^2), x = q^{2n-1}. Factor by factor, using (1+x)(1-x+x^2) = 1+x^3 and (1-x)(1+x+x^2) = 1-x^3:
+   g(x) = 6 log(1+x) + 3 log(1-x) - 2 log(1+x^3) - log(1-x^3),  g(x) = 3x + O(x^2).
+ g > 0 on (0, x*), x* = .58069 (single root; checked). All x = q^{2n-1} <= q < x* iff tau > .1730. So the value at v = tau/2 is positive for tau > .173 (and PROOF.md covers tau <= 1): positive for every tau, ~ 3 e^{-pi tau}.
+ Numerical check: closed form equals the direct minimum to all digits at tau = 1, 1.6, 2, 3 (1.2147e-1, 1.949e-2, 5.587e-3, 2.421e-4).
+(i) The minimum over v is at v = tau/2: true numerically at tau = 1, 1.6, 2, 3 (argmin v/tau = .500). PROOF.md proves it only for tau <= 1 (series in r = e^{-2pi/(3tau)}). For tau > 1 the natural series is in q: the leading term 1/2 log[(cosh 2 pi v + 1)/(cosh 2 pi v - 1/2)] is decreasing in v on [0, tau/2], but the q-corrections are of the same order as the margin near v = tau/2. OPEN.
+So for tau > 1: (C1) at s = 0 proved (2M), (C2) value proved; open: (C2) argmin, bent (C1) for 0 < s <= 1/2.
