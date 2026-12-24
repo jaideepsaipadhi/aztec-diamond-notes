@@ -187,3 +187,13 @@ The union-find winding test in c1bent.py gave false "wraps" (sign of the offsets
  tau 2.5: .0001 .0006 .0011 .0017 .0023
 So: at s = 0 bent = straight = 2M (straight loops are optimal there); for s > 0 bent loops are strictly better and repair the straight failure at s = 1/2 for tau = 1.6. The gap stays positive at every tested s up to tau = 2.5 (minimum at s = 0, i.e. 2M), but becomes very small: margin 6e-4 at tau = 2.
 Status: (C1) with bent loops holds numerically on this grid for tau <= 2.5; (C2) has margin .006 at tau = 2. Candidate: Theorem H (and Lemma T, GF, pointwise law) for tau <= 2, conditional on a proof of bent-loop (C1) for 0 < s <= 1/2 (only s = 0, = 2M, is covered by PROOF.md for all tau, if its proof of M > 0 is tau-free -- to check). Grid resolution must be pushed before anything is claimed at the small margins.
+
+## M > 0 for every tau (closed form)  (00:05)
+From ineq.py, M = Y at v = tau/2: M = pi/(6 tau) - log 2 - 2 sum_{k>=1} (-1)^k log(1 + r^k), r = e^{-2 pi/(3 tau)}.
+Jacobi products with nome q = r: theta_2 = 2 q^{1/4} prod(1-q^{2n})(1+q^{2n})^2, theta_3 = prod(1-q^{2n})(1+q^{2n-1})^2. So
+   prod_k (1+r^k)^{2(-1)^k} = theta_2 / (2 q^{1/4} theta_3),   and since -(1/4) log q = pi/(6 tau):
+   M = log( theta_3(r) / theta_2(r) ).
+Modular transformation (q = e^{i pi T}, T = 2i/(3 tau)): theta_3/theta_2 at q equals theta_3/theta_4 at q~ = e^{-3 pi tau/2}. Hence
+   M = log( theta_3(q~) / theta_4(q~) ) > 0 for every tau > 0,  since theta_3 - theta_4 = 4 sum_k q~^{(2k+1)^2} > 0;  M = 4 q~ + O(q~^2).
+Numerical check (mpmath): M(.5) = .3837, M(1) = .03594, M(2) = 3.228e-4, M(16) = 7.19e-33; log M / tau -> -3 pi/2. Agrees.
+So the s = 0 end of (C1) (gap exactly 2M) holds for all tau, with gap ~ 8 e^{-3 pi tau/2}. This explains the tiny bent margins at tau = 2-2.5 (they are 2M). Remaining for tau > 1: bent-loop (C1) for 0 < s <= 1/2, and (C2) (straight margin also exponentially small).
