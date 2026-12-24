@@ -94,3 +94,11 @@ Key point: e^{(l + 2 pi i m) S_F} is the same window functional with a complex c
 Claimed consequence (candidate): P(k) = DG(k) (1 + O(N^{-K})) for every K, with DG the discrete Gaussian of Conjecture 7.1. Weaker error than e^{-cN}, but the full pointwise law, and no window-size (B).
 Needed: (a) Lemma T and (A) at complex twist (same proofs, check analyticity); (b) noise tails: P(|noise| > 1/4) small, from GF at real l of size N (Chebyshev/Chernoff on S_F - label, which GF controls through A_N local).
 PREDICTION before any test: hexA-type check at z = l + 2 pi i, local term agrees between N and 3N/2 to ~1e-8 at N = 40.
+
+## Check of the complex twist z = l + 2 pi i m  (23:08)
+1. Theta side. T_0(v + i b) = e^{pi b - 2 pi i v} T_0(v) (shift k-sum; e^{-2 pi i k} = 1). So v -> v - b(l + 2 pi i m)/2pi = (v - bl/2pi) - i b m is a quasi-period shift and
+   T_{l+2 pi i m}(v) = (explicit nonvanishing factor) * T_l(v).
+   The zeros do not move: the parametrix of Theorem H at complex twist has the same charts and the same non-degeneracy as at real twist l. Step (a) for (A): OK.
+2. Nonvanishing of det K_z (needed for Lemma T at complex twist; not a probability measure any more). E e^{z S_F} = sum_k P(k) e^{z(k+c)} E[e^{z noise} | k]. Since k is an integer, e^{2 pi i m (k+c)} = e^{2 pi i m c} is the same for all k, and E[e^{2 pi i m noise}|k] = 1 + O(m^2/N^2)·(tilt factor). So |E e^{z S_F}| = E e^{l S_F} (1 + O(M^2/N^2)) > 0. Lemma T's proof (parametrix + level estimates + gap) never uses positivity, only invertibility and the decay of the parametrix, which by 1. is that of real twist l. Lemma T at complex twist: OK, candidate.
+3. Remark: point 1 is the exact counterpart of the integrality of the label: frequency 2 pi m only sees the phase e^{2 pi i m c}. This is a consistency check of c(t).
+Remaining for the pointwise law: (b) noise tails. Candidate: Chernoff with GF at real l of order N gives P(|S_F - label - c| > 1/4) <= e^{-c' N}? Needs A_N(l) local bound for |l| ~ lambda_0 N applied to S_F - label - c, which is not one window functional. Open.
