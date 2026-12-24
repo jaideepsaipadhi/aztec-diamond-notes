@@ -3046,3 +3046,9 @@ The strict inequality for curves in the closed gas region (WINDOW.md, Lemma 24) 
 
 ### 12.148 Final check against the emails
 All requests compared with the wording of the emails: ANSWERS.md. Not done: hexagons with several angles per family (constant), general macroscopic polygons, a run on a GPU. New end-to-end check of the theorem in all four classes of n mod 4 (unequal/final_check.out): mean of the averaged height right to 2e-8 for n = 28..31, t = .1, .25. The formula for the shift of the hexagon is now stated as a conjecture in the free energy manuscript. Notation cleaned (omega for the one form, no double use of G, N, E).
+
+### 12.149 Condition (O): another attempt, not successful
+* Reformulation: (O) at x holds iff some level set of F_x on O has six points (then all maxima lie above and all minima below that level). It can only fail for a maximum and the minimum opposite to it.
+* Ingredients: F_x(u)-F_x(u+1)=2F(u) has six simple zeros (S); F_x(u)+F_x(u+1)=2<x,l(u)> has exactly one maximum and one minimum per period, since l runs once round the strictly convex boundary of K. The second fact was not used before.
+* Tested two natural candidates for the separating level (unequal/o_level.py): the mean of F_x over O, and the mean of F_x at the six zeros of F. Both fail at 30-90% of the gas points, so neither gives a proof. A separating level exists at every tested point, but it is not one of these.
+* Status unchanged: (O) is tested at about 3e6 points and not proved.
