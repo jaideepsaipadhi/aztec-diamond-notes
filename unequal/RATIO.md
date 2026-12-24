@@ -129,3 +129,10 @@ Hence the path sum of p_e has no term proportional to the path length: E[h(f) - 
    d a_N/dz = (1/|F|) sum_f O(1) * (1/|F|) = O(1/N^2),
 for |Re z| <= lambda_0 N, |Im z| <= eps N^2. This is the split "label = theta side, rest = local" made exact: the label carries all non-local response because the facet's slope is rigid.
 Status: Pointwise GF, candidate proof complete modulo Lemma T at complex twist (quasi-period check done).
+
+## Hostile read of rigidity  (23:16)
+1. Is the zero-slope set open in field space? Yes: slope (0,0) gaseous corresponds to a bounded complementary component of the amoeba (the compact oval), and the fields giving that slope form that open component. So the free energy is affine with zero gradient on an open set of real fields. OK.
+2. Complex fields: the edge probabilities of the full-lattice model are analytic in the field (gas kernel, gap). Constant on a real open set implies constant on its complex neighbourhood. Need |zeta| = |z|/|F| inside that neighbourhood: |Im z| <= eps N^2 with eps below the distance to the amoeba boundary / 2 pi. OK, this fixes eps.
+3. Field supported on F only: inside F at distance >> 1 from its boundary the model is the uniform-field model up to e^{-c dist}; a path from f0 to f in F crosses no boundary; terms near the boundary of F only enter through f within O(1) of it, total weight O(N)/N^2 * (1/N^2) after the d/dz, negligible. OK.
+4. Possible improvement noted, not claimed: the complex range allows truncation at M = eps N^2, which with Gevrey g would give e^{-c N}; but then B_N(l+2 pi i m) - B_N(l) = O(m^2/N^2) is no longer small and the inversion needs its exact form. Keep the claimed error e^{-c sqrt N}.
+Result: no flaw found. Pointwise GF stands as a candidate.
