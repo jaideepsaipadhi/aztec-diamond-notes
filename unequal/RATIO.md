@@ -273,3 +273,10 @@ If (a)-(c) hold, (C1) and (C2) hold for every tau > 0 and Theorem H (hence Lemma
 So the SAME weight phi = X s works on the midpoint family; near s = 0 the straight loops give margins -> M > 0 at s = 0 (PROVED for all tau), positive on some [0, s1(tau)] by continuity. Hence for each tau the weighted E^dbl bound holds with some kappa(tau) > 0, and E^loc is unchanged (same weight, (C2)).
 (c) The other two rays: by the same 3-fold rotation symmetry used in PROOF.md ("and rotations"); nothing tau-specific.
 CONCLUSION (candidate): Theorem H holds for every tau > 0 (its statement already says "or any tau with (C1), (C2)"; both are now proved for all tau). Hence Lemma T, Theorem GF and the pointwise law P(k) = DG(k)(1 + O(e^{-c sqrt N})) hold for every tau > 0 under (S). kappa(tau) ~ e^{-pi tau} degenerates as tau -> infinity, matching the weak-gas numerics (hexC_tau12: correlation length ~33 at tau = 1.2). Checked only by me.
+
+## Hostile read of the all-tau extension  (00:52)
+1. Loop moves: zeta 1/6 -> 1/3 and 3/2 -> 4/3, eta 1/2 -> 2/3 and 7/6 -> 1. No loop crosses a singular point, and the left-right order of zeta and eta loops is unchanged (1/3 < 2/3, 1 < 4/3), so no new residues at zeta = eta at all. OK.
+2. X on the lines, redone by hand: on Re u = 1/3 the arguments u - alpha are -1/2+iv, 1/6+iv, -1/6+iv; with |theta_1(-b+iv)| = |theta_1(b+iv)| (conjugation, real nome) X = 2Z. On Re u = 1: 1/6+iv, 5/6+iv, 1/2+iv, |theta_1(5/6+iv)| = |theta_1(-1/6+iv)| (period 1): X = -Z. OK.
+3. Where else tau <= 1 is used: Theorem L ("all twists") and Theorem M state tau <= 1 but use tau only through steps 5-8 of Theorem H, i.e. through (C1), (C2). PROOF.md line 51 already says "Large tau (small gap) needs better loops than straight ones": the midpoint lines are those loops.
+4. Large twists in Lemma T (|l| <= lambda_0 N): the level estimate loses e^{C_0 |l|}, so lambda_0 < kappa(tau)/C_0 with kappa(tau) ~ e^{-pi tau}. tau-dependent constants only.
+No flaw found. Candidate: Theorems H, L, M, Lemma T, Theorem GF and the pointwise law for every tau > 0 under (S).
