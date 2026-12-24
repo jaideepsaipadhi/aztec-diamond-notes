@@ -1,0 +1,8 @@
+n 28 t 0.1 signs ok True | mean error 2.0e-08 (a shift by .001 would give -2.0e-03) | l=8,16 (heights 0.4,0.8): odd part -2.6e-05 -2.0e-04, even part 0.0139 0.0557
+n 28 t 0.25 signs ok True | mean error 7.5e-09 (a shift by .001 would give -1.1e-04) | l=8,16 (heights 0.4,0.8): odd part 6.2e-05 5.1e-04, even part 0.0285 0.1141
+n 29 t 0.1 signs ok True | mean error -4.0e-09 (a shift by .001 would give -4.9e-06) | l=8,16 (heights 0.4,0.8): odd part -2.5e-05 -2.1e-04, even part 0.0139 0.0557
+n 29 t 0.25 signs ok True | mean error -8.8e-09 (a shift by .001 would give -1.1e-04) | l=8,16 (heights 0.4,0.8): odd part 6.4e-05 5.1e-04, even part 0.0285 0.1141
+n 30 t 0.1 signs ok True | mean error -4.1e-09 (a shift by .001 would give -4.9e-06) | l=8,16 (heights 0.4,0.8): odd part -2.6e-05 -2.1e-04, even part 0.0139 0.0557
+n 30 t 0.25 signs ok True | mean error -9.7e-09 (a shift by .001 would give -1.1e-04) | l=8,16 (heights 0.4,0.8): odd part 6.3e-05 5.1e-04, even part 0.0285 0.1141
+n 31 t 0.1 signs ok True | mean error 1.9e-08 (a shift by .001 would give -2.0e-03) | l=8,16 (heights 0.4,0.8): odd part -2.6e-05 -2.0e-04, even part 0.0139 0.0557
+n 31 t 0.25 signs ok True | mean error 5.4e-09 (a shift by .001 would give -1.1e-04) | l=8,16 (heights 0.4,0.8): odd part 6.3e-05 5.1e-04, even part 0.0285 0.1141
