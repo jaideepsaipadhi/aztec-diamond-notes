@@ -28,3 +28,16 @@ Missing: a written proof of 1-3 for the hexagon, and a check that the relative e
 
 ## Conclusion
 (A) x e^{-l} x (B): completing the square removes l exactly, giving the untilted ratio for every k with |k| <= delta_0 N (choose l = l(k)). Product over k, normalisation from |k| <= C (Theorems H/FF).
+
+## Proof of (B*) from Lemma T (written 23 Dec, late; candidate)
+**Lemma T (hexagon tilted kernel; to be proved as in the shuffling manuscript, Prop. tiltdecay, with Theorem H's charts).** Let A be the smooth window field of P^{(l)}, |l| <= lambda_0 N, and add a cut twist e^{i theta} from a face f* in the facet to the boundary. In the smooth gauge, for u, w within distance eps N of the centre,
+  K^{-1}_{l,theta}(u,w) = Q(u,w) + (e^{i theta}-1) R_{f*}(u,w) + O(e^{-cN}),   |R_{f*}(u,w)| <= C e^{-c(|u-f*|+|w-f*|)}.
+Here Q is the full-lattice kernel with the field A (no theta), and R_{f*} comes from the end of the cut (the axis rows next to f*, as in the error formula of Lemma parametrix).
+Numerical support: hextilt2/3 (Q part), condB (R part decays with the distance, factor 8.5 per unit).
+
+**Proof of (B*).** Let omega, omega* be edge configurations of F and F*, dist(F, F*) >= eps N, f* in F*. By inclusion-exclusion, as in Prop. integer,
+  E^{(l)}[1_omega 1_omega* e^{i theta h(f*)}] / E^{(l)} e^{i theta h(f*)} = det(D + T_{l,theta}) on the edges of F u F*,
+with T_{l,theta} = K K^{-1}_{l,theta} restricted to these edges. By Lemma T the F x F block is the theta-independent block of Q up to O(e^{-c dist(F,f*)}) + O(e^{-cN}); the F x F* and F* x F blocks are O(e^{-c eps N}). Since F has a bounded number of edges (fixed window) or, for the windows of size eps N, after the same block argument as in Prop. integer (finitely many local patterns per disc), the determinant factorizes:
+  det(D+T) = det(D+T)_{F} det(D+T)_{F*} (1+O(e^{-c eps N})),  det(D+T)_F = P^{(l)}(omega)(1+O(e^{-cN})) independent of theta.
+Fourier inversion in theta (h(f*) takes values in a translate of Z; the characteristic function is 2pi-periodic, and its denominator E^{(l)} e^{i theta h(f*)} cancels) gives (B*) with error O(e^{-c eps N}) relative to P^{(l)}(omega_{F*}, h(f*)=j) for j within O(1) of the tilted centre, where that probability is of order one. QED (given Lemma T).
+Gap to watch: F is a window of size eps N in (B); the factorization must then be done for the joint law of the noise S_F - label, which is a function of all edges of F, not of a fixed finite set. Route: noise_F = sum of local terms; use the generating function E e^{s noise_F + i theta h(f*)} and the block argument for the weights K e^{s A'} (s A' is a tame field, shuffling manuscript Section 3), instead of single configurations.
