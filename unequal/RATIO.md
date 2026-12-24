@@ -162,3 +162,6 @@ macro2 limits at tau = 1.5, t = .1: lam_c = .025, lam_r = .019 (eps = .1), lam_c
  - hexC_tau15b (m = 2, l = 1): tilt beyond lam_r N ~ .2. Invalid.
  - hexC_tau15c (m = 2, l = .1, registered): real column flat at 6e-4 (no decay), complex ~1.4/N. The complex twist puts 2 pi/|F| ~ .3 per face on a 19-face window, far outside the tiny rigidity neighbourhood, so the complex column is not a test. The flat real column is not explained: window may still touch the gas boundary at N <= 24, or the correlation length is long.
 Conclusion: these sizes cannot test tau > 1. Nothing is learned about whether tau <= 1 is genuine. A real test needs tau > 1 parameters with a large, strong gas region, or much larger N.
+
+## Gas strength against tau (macro2 limits, eps = .1)  (23:30)
+tau .5: lam_r .46 | tau 1.2: lam_r .048 | tau 1.5: lam_r .019 (t does not change these). The rigidity range, and with it the inverse correlation length of the gas, falls by about 10 between tau = .5 and 1.2. For tau > 1 the gas is intrinsically weak in this class: a valid test needs N >> 1/lam_r ~ 20 (tau 1.2) to 50 (tau 1.5), i.e. hexagon sizes 3N/2 of several hundred. Not attempted (run time). So the boundary tau <= 1 of the method sits where the gas starts to become weak; whether it is genuine stays open.
