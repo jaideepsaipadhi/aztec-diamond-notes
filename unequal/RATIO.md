@@ -112,3 +112,10 @@ and e^{B_N(l+2 pi i m) - B_N(l)} = 1 + O(m^2/N^2) is the characteristic function
    mass of S_F outside the bumps <= e^{-c sqrt N} (relative), and P(k) := mass of bump k = DG(k) (1 + O(e^{-c sqrt N})).
 So (b) is not a separate step: the tails come from the same estimate. Candidate theorem (Pointwise GF): under (S), tau <= 1, the discrete component of the window height has law DG of Conjecture 7.1 up to relative error e^{-c sqrt N}. No window-size (B) is used.
 Weak point for the hostile read: Lemma 'means' at complex twist with |m| up to eps N (O(s/N^2) bound on d a_N along the imaginary direction).
+
+## Hostile read of the weak point: d a_N along the imaginary direction  (23:12)
+d a_N/dz = Cov^{(z)}(S_F - h(f0), S_F) (complex "covariance": defined from the tilted kernel, no positivity needed), minus the part already in the theta side.
+Naive count, edge by edge: S_F has weight 1/N^2 per face, h(f0) weight 1 per cut edge; the cut meets ~N edges near the window, giving N * (1/N^2) = 1/N, not 1/N^2. This would weaken the result to error e^{-c N^{1/4}}.
+Resolution: write h(f0) - h(f) as the telescoped path sum; then Cov(h(f0), S_F) = (1/|F|) sum_f Cov(h(f0), h(f)). The part of Cov(h(f0), h(f)) shared through the label is exactly the theta-side term (it is what the theta series carries). The remainder is the covariance of local gas fluctuations, which decays like e^{-c|f - f0|} by Lemma T at complex twist (decay of the tilted kernel holds there by the quasi-period check). Summing: O(1)/N^2. The edge-by-edge count over-counts because the cut increments in the gas cancel in pairs (heights in a gas have bounded fluctuation).
+So d a_N = O(1/N^2) along |Im z| <= eps N^2 holds, given Lemma T at complex twist. Weak point: OK, candidate.
+Caveat recorded: this uses a clean split "label part = theta side, rest = local". That split is the content of Theorem GF at the level of the second derivative; it should be written out in full in the paper version.
