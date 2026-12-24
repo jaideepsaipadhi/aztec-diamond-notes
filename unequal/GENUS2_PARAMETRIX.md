@@ -1,0 +1,46 @@
+# A global Fay-type parametrix for two gas regions (construction on paper, nothing verified)
+
+Goal: replace the patched approximate inverse of THEOREM_AA.md (error O(N^{-1/3}), from local kernels decaying like 1/r at liquid points, steps 5-6) by a global double-contour parametrix as in Theorem H / FF, whose error is controlled by level separation and is e^{-kappa N}. Then the ratio method (RATIO.md: Lemma T, Theorem GF, complex twists, pointwise law) extends to two gas regions.
+
+## 1. The curve
+E = C/(Z + i tau Z), the base curve of the Fock weights (genus 1, angles 1/6, 1/2, 5/6, one per family).
+One gas region: the integrand lives on the UNBRANCHED double cover E~ = C/(2Z + i tau Z) (this is where Eh and R are single valued; PROOF.md, "Model").
+Beyond the threshold (TWOGAS.md, THEOREM_BB.md): the relevant cover is a double cover X -> E BRANCHED at two points b_1, b_2 (Riemann-Hurwitz: genus 2). b_1, b_2 depend on the shape only, not on N. The real structure (complex conjugation on E lifts to X) has three real ovals on X over the real ovals of E: one outer, TWO compact ones O_1, O_2, one per gas region (this is the genus-2 analogue of the compact oval O; for one region the two merge into the length-2 oval of E~).
+Abel map A: X -> Jac(X) = C^2/(Z^2 + S Z^2), S the period matrix of THEOREM_BB.md, holomorphic differentials omega_1, omega_2 normalised on A-cycles round O_1, O_2.
+
+## 2. The ingredients
+(a) Kernel functions. Fock's discrete Abel map gives, for each black b and white w, meromorphic functions g_b, g_w on E (products of prime forms E(alpha, .) with exponents the coordinates n(b), n(w)) with
+      sum_b K(w,b) g_b(zeta) = 0 for every zeta and every interior white w   (Fock; PROOF.md step 1, "Fay").
+    This is an identity of functions on E, so it holds for the pull-backs to X. No new input.
+(b) The N-dependence. R^N, where R is the action-type function of PROOF.md, is not single valued on X: going round a cycle gamma multiplies it by e^{N <gamma, D>} for a fixed divisor class D (the position of the poles/zeros p_k, q_k and of the branch points). Its multivalued part is absorbed by a Szego kernel with characteristic
+      e_N = N A(D) + (t, t) (mod lattice),    which is z_N = (-t + N H, -t - N H) of THEOREM_BB.md (sign conventions as there).
+(c) The Szego kernel of X with characteristic e (Fay 1973, Ch. II):
+      S_e(P, Q) = theta_S[e](A(P) - A(Q)) / ( theta_S[e](0) E_X(P, Q) ),
+    E_X the prime form of X. Properties used: meromorphic in P and Q, simple pole on the diagonal with residue 1, quasi-periodic with the multipliers of e (cancelling those of R^N), and Fay's trisecant identity.
+(d) Twist l (a vector, one per region): replace e by e + (l_1, l_2)·(period matrix data), i.e. theta_S[e] -> Th_{S,l}, exactly as Th -> Th_l in genus 1.
+
+## 3. The parametrix
+For b in zeta-chart i and w in eta-chart j (charts chosen as in PROOF.md step 1, now one chart per singular point on X):
+   P(b, w) = (2 pi i)^{-2} oint_{Gamma_zeta} oint_{Gamma_eta} g_b(zeta)^{-1} g_w(eta) (R(eta)/R(zeta))^N S_{e_N}(zeta, eta) d zeta d eta,
+plus the single integral when b lies beyond w in the two tied directions (PROOF.md step 1).
+Then, exactly as in steps 1-3 of Theorem H:
+ - rows w with all neighbours in one chart: (K P)(w, .) = delta, by (a) and the residue of S_e on the diagonal;
+ - rows on the rays between charts: (K P - 1)(w, w') = E^dbl + E^loc, with
+     |E^dbl| <= C exp( N ( max_{Gamma_eta} F_{x'} - min_{Gamma_zeta} F_x ) ),
+   F_x = log|R| + <x, log|g|> lifted to X;
+ - no liquid point enters: the formula is exact off the rays, so the 1/r decay of local kernels never appears.
+
+## 4. The condition that makes the error exponentially small
+(C1_X) For every ray point x there are loops Gamma_zeta, Gamma_eta on X in the homology classes forced by the charts with
+      min_{Gamma_zeta} F_x > max_{Gamma_eta} F_x + gap,
+and a weight phi (as in FF, A2) strictly between the two levels, Lipschitz below the decay rate of E^loc ((C2)-type).
+Genus-1 analogue: (C1) of PROOF.md; FF proves it for one region from the six sign changes of F on O, by a stream-function weight. Expected genus-2 analogue: six sign changes of F on O_1 and on O_2 (the two-region version of (S)), with the weight built separately on G_1 and G_2 and glued across the liquid. If (C1_X) holds:
+   ||E|| = O(e^{-kappa N}),  the twist loss e^{C_0 |l|} is absorbed for |l| <= lambda_0 N, and the trace telescopes by Fay's trisecant identity on X to d_l log Th_{S,l}(z_N) (as steps 6-7 of Theorem H).
+That gives Lemma T, Theorem GF (F_2 = quadratic form read off S, F_1 linear with the shift z_N) and the pointwise 2D discrete-Gaussian law for two gas regions.
+
+## 5. What is not done
+1. The branch points b_1, b_2 and the cover X have not been computed explicitly for any shape (they should be where the two gas ovals pinch together at the threshold, THRESHOLD.md).
+2. (C1_X) is not checked, numerically or otherwise. This is the crux.
+3. The chart/homology bookkeeping on X (which loops each chart needs) is not written.
+4. No numerical implementation: it needs genus-2 theta functions with period matrix S, the Abel map of X and its prime form. Numerically feasible (Riemann theta in 2 variables), not started.
+5. Consistency check available once 4 exists: at l = 0 the parametrix must reproduce K^{-1} on the gas regions to e^{-kappa N}, and Theorem BB's law with error e^{-kappa N} instead of o(1).
