@@ -1,0 +1,4 @@
+b 0.3 rho 0.05 perimeter bound for delta 0.0237  smallest slack (two orientations), delta=0,.005,.01,.02,.03,.04: 1.0e-06/1.0e-06 7.3e-07/1.7e-06 9.4e-06/3.1e-06 2.9e-05/5.8e-06 3.2e-05/4.5e-07 5.1e-05/1.4e-06 | nearest boundary point 0.376
+b 0.3 rho 0.1 perimeter bound for delta 0.0473  smallest slack (two orientations), delta=0,.005,.01,.02,.03,.04: 1.8e-05/1.8e-05 2.5e-05/2.2e-05 1.2e-05/3.1e-06 2.9e-05/5.8e-06 3.2e-05/4.5e-07 5.1e-05/1.4e-06 | nearest boundary point 0.376
+b 0.5 rho 0.05 perimeter bound for delta 0.0193  smallest slack (two orientations), delta=0,.005,.01,.02,.03,.04: 1.4e-05/1.4e-05 4.2e-05/2.9e-06 5.3e-06/5.7e-06 8.1e-05/1.9e-06 -3.8e-01/4.6e-07 -5.0e-01/9.5e-08 | nearest boundary point 0.208
+b 0.5 rho 0.1 perimeter bound for delta 0.0386  smallest slack (two orientations), delta=0,.005,.01,.02,.03,.04: 1.6e-05/1.6e-05 6.0e-05/3.9e-05 6.7e-05/3.7e-05 8.1e-05/1.9e-06 3.8e-04/4.6e-07 3.2e-05/9.5e-08 | nearest boundary point 0.208

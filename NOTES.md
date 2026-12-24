@@ -2986,3 +2986,6 @@ unequal/QUADRATIC.md. Aztec diamond, any genus: F_2(d') = F_2(0)-pi d'.(Im B)^{-
 
 ### 12.132 Theorem JJ: hostile read, literature, genus 2
 QUADRATIC.md: error corrected (quasi-frozen regions: middle zero); method credited to Bobenko-Bobenko 2407.19462, related term in Kuchumov 2603.21255. genus2_macro.md: first test failed (box lifted off the gas), second met two of three requirements: off-diagonal entry of Im B .1956 against .1968 at n=132.
+
+### 12.133 Theorem KK: windows
+unequal/WINDOW.md. F_2 is exactly quadratic also if the gas heights are prescribed only on windows W_i in the gas regions (small delta). Key: the smaller of the two maxima of the action on the oval is a strict H-Lipschitz extension of the dual potential. Candidate proof, Aztec diamond, any genus.
