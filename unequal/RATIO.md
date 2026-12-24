@@ -331,3 +331,10 @@ Repair.
 (iii) The identity mu^ = Theta e^{B} (1 + err) is used only on the integration line Re z = l. Choose l off the (discrete, N-independent mod the real period) set of real parts of the zeros of Theta: then |Theta(l+iy)| >= delta Theta(l) for all real y (periodic in y), Lemma T holds on that line with a margin, and the identity holds there. For a given k pick such an l with tau l/(4 pi) within O(1) of k.
 (iv) The contour shift for j != k is applied to e^{B - B(l)} h_0^, which is analytic by (i) and bounded by (ii); Theta is not shifted (it was already expanded into the exact exponentials e^{z(j+c)}). No residues.
 With (i)-(iv) both the e^{-c sqrt N} and the e^{-cN} versions go through. Status: candidate, P_l(bump k) = DG_l(k) + O(e^{-cN}). The remaining weak point is still the O(1/N^2) bound on a_N' over the full complex rectangle.
+
+## The weak point: a_N' = O(1/N^2) on the full rectangle  (02:20)
+Write z = l + iy, |y| <= eps N^2. The window field z/|F| on faces is gauge equivalent to (far part) a cut twist e^{z} plus (near part) the local face field zeta = z/|F|, |zeta| <= lambda_0/N + eps.
+- The far part sees z only through e^{+-z} on cut edges, i.e. through l + i (y mod 2 pi): a COMPACT range of imaginary twists. So the parametrix of Theorems H/L is needed only for twists l + i y', |y'| <= pi, which is the range already used (with l chosen off the zeros of Theta, repair (iii)). Large |y| costs nothing far away.
+- The near part is the full-lattice gas model at a complex face field zeta with |zeta| <= eps + o(1), analytic for |zeta| < r0 (gas kernel, gap). By facet rigidity E_zeta[h(f) - h(f0)] = phi_f(zeta) is bounded uniformly in f (no term growing with |f - f0|), and by Cauchy's estimate on the disc of radius r0, |d phi_f/d zeta| <= C/r0 uniformly.
+Hence a_N'(z) = (1/|F|) sum_f (1/|F|) phi_f'(zeta) = O(1/N^2) on the whole rectangle, provided eps < r0/2. No new estimate is needed beyond Lemma T (far part, compact twist range) and analyticity + rigidity of the gas (near part).
+Status: the e^{-cN} pointwise law is a candidate with no known gap. Checked only by me.
