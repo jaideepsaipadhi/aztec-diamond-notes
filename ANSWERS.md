@@ -47,3 +47,8 @@ One step of domino shuffling leaves the heights of half of the faces unchanged, 
 * Polygons whose corners are macroscopic: no conjecture with a checked constant.
 * A run of the GPU sampler on an actual GPU.
 * The transition from one to two gas regions was not asked for. It is announced as future work by van Horssen-Kuijlaars, see unequal/LITERATURE.md.
+
+## Update Dec 24 (ratio method)
+* One gas region, one angle per family: Theorem GF ((100) form: F_2 quadratic, F_1 linear, e_0 = -t) and the pointwise discrete-Gaussian law with error e^{-cN}, candidate proofs (unequal/RATIO.md). Regular hexagon: every tau > 0, no hypothesis ((S) proved by reflection + maximum principle; (C1), (C2) proved for all tau via midpoint lines and theta products). Other sides: under (S), via Theorem FF.
+* Two gas regions: shift e_0 = -t(1,1) from Theorem BB (o(1)); the ratio method does not extend (unequal/GENUS2_PARAMETRIX.md: levels pinned at the branch point). Link to F_1'(0) open.
+* None of this has been checked outside the project.
