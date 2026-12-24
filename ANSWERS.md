@@ -36,6 +36,7 @@ The same holds for hexagons with one gas region and one angle per family, three 
 ## No further terms at all, for d up to order sqrt(n) (unequal/SHUFFLE.md, unequal/LABEL.md, candidate proof)
 One step of domino shuffling leaves the heights of half of the faces unchanged, so the law of the gas height label changes only by e^{-cn} per step. Together with Theorem 1.2:
  **P_n(k)/P_n(0) = discrete Gaussian ratio * (1+O(e^{-cn})) for |k| <= c sqrt(n),** for the weights of section 4.6 and all weights that are periodic under urban renewal. For other weights Theorem 1.2 would have to hold locally uniformly in the divisor (not checked).
+(Second version after a hostile read; standard estimates for the inverse matrix in the gas region and for cumulants are quoted.)
 For k proportional to n the same argument needs exponential decay of the inverse Kasteleyn matrix in the gas regions under a tilt of order n (not proved; the numerical test was good at b=.3, undecided at b=.4).
 ## Not done
 * A proof that F_1 is exactly linear for heights proportional to N (numerical only).

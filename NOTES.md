@@ -2998,3 +2998,6 @@ unequal/SHUFFLE.md. Theorem LL (conditional): the label of the gas heights is co
 
 ### 12.136 Hypothesis (G) removed
 unequal/LABEL.md. The label is defined by averages over faces that the shuffling step does not change; neutral pulls are local (Lemmas 25, 26), the average is near an integer (Prop. 27). Result: the law of the gas height label is the discrete Gaussian up to a relative error e^{-cn} for |k| <= c sqrt n (torsion weights). Candidate proof. (H) is reduced to decay of the tilted inverse matrix.
+
+### 12.137 Hostile read of LABEL.md
+Exact check of the shuffling step (1e-14). Lemma 25: gap closed (variances). Lemma 26 / Prop. 27: wrong for clustered charges, repaired with cells; Lemma 28 (polymer expansion) for test functions with signs. Remaining quoted inputs: decay of K^{-1} in the gas region, tree bound for cumulants.
