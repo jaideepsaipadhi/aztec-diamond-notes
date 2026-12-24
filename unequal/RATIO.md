@@ -155,3 +155,10 @@ PASS: decays exponentially (factor ~400 from N=12 to 24 in the real column, ~700
 ## Registered test beyond tau <= 1 (hexC_tau15.py, tau = 1.5)  (23:20) -- FAILED
 Prediction (registered in the script before running): the local term stays local at tau = 1.5. Result: it does not, even at REAL twist. lam = .25: differences 7.6e-2 -> 2.7e-1 (growing) for N = 12..24; lam = .05: 5.6e-3 -> 1.5e-2 (growing, real), ~1e-1 (complex).
 Cause not established. Since the real column also fails, the likely reason is not the complex twist but the geometry at tau = 1.5 with these parameters: either the window m = N/4 is not inside the gas region, or lam exceeds lambda_0 (the critical tilt shrinks with tau), or the tau <= 1 restriction of Theorem H is genuine. Not resolved; the theorems stay stated for tau <= 1.
+
+## Diagnosis of the tau = 1.5 failure  (23:28) -- INCONCLUSIVE, test design
+macro2 limits at tau = 1.5, t = .1: lam_c = .025, lam_r = .019 (eps = .1), lam_c -> 0 already at eps = .2. Compare tau = .5: lam_c = 6.0, lam_r = .46. So at tau = 1.5 the gas region is small (radius below N/5) and weak (tiny rigidity range).
+ - First test (m = N/4, lam = .25): window outside the gas region, tilt far beyond lam_r. Invalid design.
+ - hexC_tau15b (m = 2, l = 1): tilt beyond lam_r N ~ .2. Invalid.
+ - hexC_tau15c (m = 2, l = .1, registered): real column flat at 6e-4 (no decay), complex ~1.4/N. The complex twist puts 2 pi/|F| ~ .3 per face on a 19-face window, far outside the tiny rigidity neighbourhood, so the complex column is not a test. The flat real column is not explained: window may still touch the gas boundary at N <= 24, or the correlation length is long.
+Conclusion: these sizes cannot test tau > 1. Nothing is learned about whether tau <= 1 is genuine. A real test needs tau > 1 parameters with a large, strong gas region, or much larger N.
