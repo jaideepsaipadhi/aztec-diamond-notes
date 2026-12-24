@@ -266,3 +266,4 @@ Still to check before claiming Theorem H for all tau:
  (b) Theorem H's E^dbl bound compares an eta level at the column point s' with a zeta level at the row point s; with loops switching between straight and midpoint families the mixed bound e(s') - zeta(s) must be redone as in PROOF.md;
  (c) the other two rays by the 3-fold symmetry.
 If (a)-(c) hold, (C1) and (C2) hold for every tau > 0 and Theorem H (hence Lemma T, Theorem GF, the pointwise law) has no restriction on tau.
+(a) DONE: the reflection sigma(u) = 2/3 - conj(u) fixes Re u = 1/3 and maps the poles q = (1/6, 3/2, 5/6) of R to the zeros (1/2, 7/6, 11/6) (mod 2) and back. Real nome, so Eh(conj) = conj(Eh); hence |R(sigma u)| = c/|R(u)| with a constant c, and on the fixed line |R|^2 = c. Same for Re u = 1 (sigma(u) = 2 - conj(u)) and the other two lines. Remaining: (b), (c).
