@@ -5,11 +5,11 @@
 |---|---|---|
 | 1 | Compute the discrete component numerically with theta functions / Schottky uniformization, compare with samples | Done, genus 1, 2, 3 |
 | 2 | Use the spatial average for the height | Done; Theorem 1.2 and Remark 4.18 confirmed |
-| 3 | Translation of the weights, via (3.3), (3.4) of arXiv:2306.07482 | Done numerically: the shift moves by the discrete Abel map, error 6e-4 (NOTES 10.1) |
-| 4 | Aztec diamond: relation between the shift and the expansion (100) | Done numerically, genus 2 (NOTES 10, 10.9); genus 1 also for heights proportional to n (below) |
+| 3 | Translation of the weights, via (3.3), (3.4) of arXiv:2306.07482 | Done: the shift moves by the discrete Abel map; derivation unequal/TRANSLATION.md, numbers to 6e-4 (NOTES 10.1) |
+| 4 | Aztec diamond: relation between the shift and the expansion (100) | Done. F_2 exactly quadratic (any genus, candidate proof); all terms for the weights of section 4.6 (candidate proof, below); numbers in genus 1 and 2 |
 | 5 | The same check for hexagons with periodic weights | Done for one angle per family (below) |
 | 6 | "Going backwards" from the free energy to spectral data | Done for the same class: formula below, candidate proof |
-| 7 | General polygons: precise conjecture for the shift, checked numerically | **Partly.** All hexagons of the class, one gas region; two gas regions; boundary dents of bounded size (NOTES 12.43-12.49). **Open: polygons with macroscopic corners** |
+| 7 | General polygons: precise conjecture for the shift, checked numerically | **Not completed.** Hexagons of the class (one and two gas regions), boundary dents of bounded size (NOTES 12.43-12.49). Open: polygons with macroscopic corners; the constant for general hexagon weights |
 | 8 | GPU domino shuffling | Written and checked on CPU, compiles for CUDA; **never run on a GPU** (code/GPU.md) |
 
 ## 5 and 6: equation (100) for the hexagon
@@ -37,7 +37,7 @@ The same holds for hexagons with one gas region and one angle per family, three 
 One step of domino shuffling leaves the heights of half of the faces unchanged, so the law of the gas height label changes only by e^{-cn} per step. Together with Theorem 1.2:
  **P_n(k)/P_n(0) = discrete Gaussian ratio * (1+O(e^{-cn})) for |k| <= c sqrt(n),** for the weights of section 4.6 and all weights that are periodic under urban renewal. For other weights Theorem 1.2 would have to hold locally uniformly in the divisor (not checked).
 (Second version after a hostile read; standard estimates for the inverse matrix in the gas region and for cumulants are quoted.)
-**For the weights of section 4.6 the same for |k| <= delta_0 n** (unequal/TILT.md, Theorem MM, candidate proof, first version): F_2 exactly quadratic, F_1 exactly linear, no further terms. Point: with a pull proportional to n the inverse Kasteleyn matrix still decays in the gas region (checked exactly at n=32). For other weights open.
+**For the weights of section 4.6 the same for |k| <= delta_0 n** (unequal/TILT.md, Theorem MM, candidate proof, second version): F_2 exactly quadratic, F_1 exactly linear, no further terms. Point: with a pull proportional to n the inverse Kasteleyn matrix still decays in the gas region (checked exactly at n=32). For other weights open.
 
 ## Not done
 * A proof that F_1 is exactly linear for heights proportional to N, for weights other than those of section 4.6 (numerical only).

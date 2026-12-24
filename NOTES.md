@@ -3004,3 +3004,6 @@ Exact check of the shuffling step (1e-14). Lemma 25: gap closed (variances). Lem
 
 ### 12.138 Theorem MM: heights proportional to n, two-periodic weights
 unequal/TILT.md. On the loops of Theorem G the real part is constant, so a pull l = lam n only shifts the levels; the end of the cut is spread over a window. Tilted decay (Lemma 29), tilted LABEL.md, one-step estimate relative to the Gaussian weight. Result: P_n(k) = discrete Gaussian * (1+O(e^{-cn})) for |k| <= delta_0 n. Candidate proof, first version.
+
+### 12.139 Hostile read of TILT.md; translation of the weights derived
+TILT.md: signs of the action along the axis and torsion checked (tilt_check.out), two imprecise places corrected, statement unchanged. TRANSLATION.md: the shift moves by the discrete Abel map, short derivation.

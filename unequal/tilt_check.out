@@ -1,0 +1,7 @@
+(1) b 0.3: min over the axis on Re=0,1/2: 0.3132; max on the loop used (3/4 above, 1/4 below): -0.3132; [the loop NOT used: 0.656]; 1/sinh(2 pi b)=0.3108
+(1) b 0.4: min over the axis on Re=0,1/2: 0.1634; max on the loop used (3/4 above, 1/4 below): -0.1634; [the loop NOT used: 0.506]; 1/sinh(2 pi b)=0.1631
+(1) b 0.5: min over the axis on Re=0,1/2: 0.0866; max on the loop used (3/4 above, 1/4 below): -0.0866; [the loop NOT used: 0.429]; 1/sinh(2 pi b)=0.0866
+(1) b 0.8: min over the axis on Re=0,1/2: 0.0131; max on the loop used (3/4 above, 1/4 below): -0.0131; [the loop NOT used: 0.356]; 1/sinh(2 pi b)=0.0131
+(2) t 0.00: |p_m - p_(m-j)| for m=20..40: j=1..6: 9.3e-01 8.5e-01 9.3e-01 9.4e-16 9.3e-01 8.5e-01
+(2) t 0.10: |p_m - p_(m-j)| for m=20..40: j=1..6: 8.8e-01 7.6e-01 8.8e-01 1.2e-15 8.8e-01 7.6e-01
+(2) t 0.23: |p_m - p_(m-j)| for m=20..40: j=1..6: 9.3e-01 8.5e-01 9.3e-01 1.8e-15 9.3e-01 8.5e-01

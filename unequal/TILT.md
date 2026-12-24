@@ -1,5 +1,5 @@
 # Heights proportional to n: hypothesis (H) for the two-periodic weights (Theorem MM)
-Candidate proof, first version, read only inside the project. Class: Aztec diamond, angles 0, 1/4, 1/2, 3/4, curve C/(Z+i b Z), any t (t = 0, 1/4, 1/2, 3/4: the weights of Berggren-Nicoletti 4.6).
+Candidate proof, second version after one hostile read (see the end), read only inside the project. Class: Aztec diamond, angles 0, 1/4, 1/2, 3/4, curve C/(Z+i b Z), any t (t = 0, 1/4, 1/2, 3/4: the weights of Berggren-Nicoletti 4.6).
 **Theorem MM.** There are delta_0, c, C > 0 (depending on b) such that for all n and all labels |k| <= delta_0 n
    P_n(k) = Z^{-1} exp(-(pi/b)(k+t)^2) (1+O(e^{-cn})),   k in Z (n = 1, 2 mod 4) or Z+1/2 (n = 0, 3 mod 4).
 So for these weights (100) has F_2 exactly quadratic, F_1 exactly linear and no further terms, for heights proportional to n.
@@ -9,13 +9,15 @@ W = box |x|,|y| <= eps n round the central face f_0, S = average over W of h(f)-
 T_l(v) = sum_k exp(lk-(pi/b)(k+v)^2). For l = (2 pi/b) k_0 completing the square gives T_l(v) = e^{(pi/b)k_0^2} e^{-lv} T_0(v); in general the same with l' = l-(2 pi/b)k_0 bounded. So
   T_l(z+eta-zeta)/T_l(z) = e^{-l(eta-zeta)} * (bounded factor, as in Theorem G).                                   (1)
 Theorem G (crossing/PROOF.md, section "Theorem G", and Section 8 of the draft): P_l = exact double contour formula with this factor; K_l P_l = 1 except next to the cut (axis from f_0 to the side). The mismatch there comes from loops Re zeta = +-1/4 and Re eta = 0, 1/2 on which, for every point of the axis, F <= -M (eta) and >= M (zeta), M>0.
-**On these loops Re is constant, so (1) changes the size of the integrals only by e^{|l| * (difference of the real parts)} <= e^{|lam| n}.** Same-side errors are <= C e^{-(2M-|lam|)n}, small for |lam| <= M. The only term that is not small is the one at the end f_0 of the cut, of size e^{l}-1 there and decaying with the distance.
+**On these loops Re is constant, so (1) changes the size of the integrals only by e^{|l| * (difference of the real parts)} <= e^{C_0 |lam| n}, C_0 <= 2** (the real parts are 0, 1/2, +-1/4 and their lifts; the factor e^l of the cut is included). Same-side errors are <= C e^{-(2M-C_0|lam|)n}, small for |lam| <= M/C_0.
+ Checked on the whole axis x=y (tilt_check.out): on Re = 0, 1/2 the action is >= M, on the loop used (Re = 3/4 above f_0, 1/4 below) <= -M (signs as in tilt_check.py), M = .313, .163, .087, .013 for b = .3, .4, .5, .8, i.e. M = 1/sinh(2 pi b) up to 1%. On the other of the two loops this is false (values up to .66): the choice of the side matters.
+The only term that is not small is the one at the end f_0 of the cut, of size e^{l}-1 there and decaying with the distance.
 ## 2. Removing the end of the cut
 The tilt e^{lS} differs from the twist at f_0 by a neutral pull, so in W the potential can be chosen as a *smooth* field A without a cut, |A| <= C lam/eps, uniform curvature l/|W|. Let W subset W_1 subset W_2 subset W_3 subset W_4 be boxes with distances >= eps n, all well inside the gas region.
  * Q = inverse in the full plane gas with the field A (cut off outside W_4): Neumann series, decay rate c/2, if C lam_0/eps <= a_0.
- * Outside W the field is flat with holonomy e^l; P_l in the corresponding gauge has the form (gas kernel, one integral) + (double integrals of size e^{-(2M-C eps-|lam|)n}); its first part agrees with Q up to e^{-c eps n}.
- * R(.,w) = chi_4 Q(.,w) for w in W_3 (chi_4 = 1 on W_3 and cut off inside W_4), R(.,w) = (1-chi_1) P_l(.,w) for the other w (chi_1 = 1 on W_1, 0 outside W_2).
- The errors K_l R - 1 sit in the rows of the annuli and of the axis. For columns in the same set: single integrals connect points at distance >= eps n: e^{-c eps n/2}; double integrals: e^{-(2M-C eps-|lam|)n}. Passing from the smooth gauge to the one with a cut costs at most e^{C|lam| n}: choose |lam_0| small against c eps. So the error matrix E has, on this set of rows, a block of norm <= e^{-c_1 n}, and E vanishes on the other rows. Then K_l^{-1} = R(1+E)^{-1} exists and equals R up to R E (1+..).
+ * Outside W the field is flat with holonomy e^l; P_l in the corresponding gauge has the form (gas kernel, one integral) + (double integrals of size e^{-(2M-C eps-C_0|lam|)n}); its first part agrees with Q up to e^{-c eps n}.
+ * R(.,w) = chi_4 Q(.,w) for w in W_3 (chi_4 = 1 up to distance eps n/2 from W_3, 0 near the edge of W_4, so that its gradient is at distance >= eps n/2 from every w in W_3), R(.,w) = (1-chi_1) P_l(.,w) for the other w (chi_1 = 1 on W_1, 0 outside W_2).
+ The errors K_l R - 1 sit in the rows of the annuli and of the axis. For columns in the same set: single integrals connect points at distance >= eps n: e^{-c eps n/2}; double integrals: e^{-(2M-C eps-C_0|lam|)n}. Passing from the smooth gauge to the one with a cut costs at most e^{C|lam| n}: choose |lam_0| small against c eps. So the error matrix E has, on this set of rows, a block of norm <= e^{-c_1 n}, and E vanishes on the other rows. Then K_l^{-1} = R(1+E)^{-1} exists and equals R up to R E (1+..).
  **Lemma 29.** For |lam| <= lam_0, in the smooth gauge |K_l^{-1}(b,w)| <= C e^{-c|b-w|/2} + C e^{-c_1 n} in W. The same for complex l with |Im l| <= const.
  Test (tilt_decay.out; n=32, box of half side 8, exact arithmetic): decay rate per unit at delta = 0, .02, .04, .07: b=.3: 1.31, 1.32, 1.30, 1.25; b=.4: .91, .95, .93, .92.
 ## 3. The generating function
@@ -30,6 +32,13 @@ The tilt e^{lS} differs from the twist at f_0 by a neutral pull, so in W the pot
 ## 5. Conclusion
  One shuffling step: |P_m(k)-P_{m-1}(k)| <= C e^{-c_2 m} G(k) for |k| <= delta_0 m. For n fixed, N = n + 4j: the weights at size n in the chain from N are again w (torsion). Summation: P_n(k) = P_N(k) + O(e^{-c_2 n}) G(k) uniformly in N. For N -> infinity P_N(k) -> G(k)/sum G by Theorem 1.2 of Berggren-Nicoletti. So P_n(k) = G(k)(1/sum G + O(e^{-c_2 n})). QED
  No lower bound for P_m(k) and no induction in k is needed.
+## Hostile read (23 December 2026)
+ * Sign of the action on the loops along the whole axis: checked, see section 1. The first version did not say which loop is used on which side.
+ * Loss from the pull: C_0|lam| instead of |lam|. Harmless.
+ * Cutoff chi_4: its gradient has to stay away from W_3. Corrected.
+ * Where E must be small: only the block of E with rows *and* columns in the exceptional set (axis outside W_2, annuli). Columns w in the liquid or frozen region give large entries E(s,w), but K_l^{-1} = R - R (1+E_ss)^{-1} E needs only that E_ss is small. For b, w in W: R(b,s) = 0 for s on the axis outside W_3, and E(s,w) is small. So Lemma 29 holds.
+ * Torsion: the creation probabilities repeat after 4 steps to 1e-15 for t = 0, .1, .23, and not earlier (tilt_check.out). After 4 steps the colours are restored; the label is shifted by the integer 1 with respect to the boundary, and not at all with respect to the limit shape.
+ * No error that changes the statement was found. I read it myself; a second reader is missing.
 ## Points for a referee
  1. Section 1 uses the proof of Theorem G, which is itself only checked inside the project (sec8*.py: full error matrix for n <= 14).
  2. Section 2: columns w near the edge of W_3 and near the axis; the change of gauge.
