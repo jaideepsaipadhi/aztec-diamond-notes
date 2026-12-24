@@ -151,3 +151,7 @@ N 16 1.33e-06 2.71e-06 2.71e-06
 N 20 2.08e-07 3.50e-07 3.50e-07
 N 24 1.85e-08 2.89e-08 2.89e-08
 PASS: decays exponentially (factor ~400 from N=12 to 24 in the real column, ~700 at complex twist); 2.9e-8 at N=24, already at the level predicted for N=40. Consistent with Lemma T and (A) at complex twist.
+
+## Registered test beyond tau <= 1 (hexC_tau15.py, tau = 1.5)  (23:20) -- FAILED
+Prediction (registered in the script before running): the local term stays local at tau = 1.5. Result: it does not, even at REAL twist. lam = .25: differences 7.6e-2 -> 2.7e-1 (growing) for N = 12..24; lam = .05: 5.6e-3 -> 1.5e-2 (growing, real), ~1e-1 (complex).
+Cause not established. Since the real column also fails, the likely reason is not the complex twist but the geometry at tau = 1.5 with these parameters: either the window m = N/4 is not inside the gas region, or lam exceeds lambda_0 (the critical tilt shrinks with tau), or the tau <= 1 restriction of Theorem H is genuine. Not resolved; the theorems stay stated for tau <= 1.
