@@ -246,3 +246,7 @@ On [0, tau/2] (F is even about both ends by symmetry), 3000-point grid, tau = 1,
  - eta lines (a -+ .25): F decreasing, increasing, or decreasing then increasing (one sign change, a valley), never a hump. So the max is at v = 0 or v = tau/2.
 Hence (C1) for s > 0 is equivalent to: [zeta value at tau/2] > max of [eta values at 0 and tau/2], with fixed explicit shifts, and these are closed-form theta_1 / theta_4 values at real points.
 To prove: (a) the shapes, by the periodization argument of (C2) (zeta: combined rho >= 0 and decreasing beyond s0; eta: valley criterion); the tail bounds there are uniform in tau because P = 2 pi tau >= 2 pi; (b) the endpoint inequality, by Jacobi products. Shapes look tau-uniform (same pattern from tau = 1 to 6), so a proof for all tau >= 1 at once is plausible.
+
+## Endpoint inequality with FIXED shifts (.12, .25): fails for s < .5  (00:33)
+gap/e^{-pi tau} at s = .05, .1, .25, .5: tau 1: -17 -14 -5.1 +5.2; tau 2: -409 -347 -160 +5.4; tau 5: -5e6 -4e6 -2e6 +5.47.
+At s = .5 the fixed shifts work uniformly (constant -> 5.47). For s < .5 the eta value at v = 0 on a line shifted by .25 is far too high (it does not decay with tau). So the shifts must depend on s, going to 0 as s -> 0 (the c1shift optima: zeta .085-.14, eta .175-.30 for s = .125-.5; straight at s = 0). A uniform proof needs an explicit delta(s) and the shape statements along that family. Not done.
