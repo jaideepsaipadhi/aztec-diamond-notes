@@ -239,3 +239,10 @@ Status of tau > 1: (C2) proved for all tau; (C1) proved at s = 0 for all tau; (C
 On the optimal shifted lines (zeta: a +- .12, eta: a -+ .25), tau = 1.6, 2, 3, s = .25, .5: the zeta minimum is always at v = tau/2; the eta maximum is at v = tau/2 (s = .5) or v = 0 (s = .25) (2000-point grid).
 Consequence: once the location is proved, (C1) for s > 0 is a finite list of closed-form inequalities between values of log theta_1 at REAL points (v = 0) and log theta_4 at real points (v = tau/2), i.e. Jacobi-product inequalities of exactly the type proved for (C2). The location itself is a periodization statement of the (C2) kind: F on a vertical line is a finite combination of log|theta_1(b + iv)|, each the periodization in t = 2 pi v of an even function.
 Difference from (C2): the combination is no longer a single ratio phi with a clean derivative; the sign pattern of the combined rho must be checked per line (two lines per loop type, explicit shifts). Not done.
+
+## Shape of F on the shifted lines  (00:28)
+On [0, tau/2] (F is even about both ends by symmetry), 3000-point grid, tau = 1, 1.6, 3, 6, s in [.02, .5] (25 values):
+ - zeta lines (a +- .12): F decreasing in every case, so min at v = tau/2.
+ - eta lines (a -+ .25): F decreasing, increasing, or decreasing then increasing (one sign change, a valley), never a hump. So the max is at v = 0 or v = tau/2.
+Hence (C1) for s > 0 is equivalent to: [zeta value at tau/2] > max of [eta values at 0 and tau/2], with fixed explicit shifts, and these are closed-form theta_1 / theta_4 values at real points.
+To prove: (a) the shapes, by the periodization argument of (C2) (zeta: combined rho >= 0 and decreasing beyond s0; eta: valley criterion); the tail bounds there are uniform in tau because P = 2 pi tau >= 2 pi; (b) the endpoint inequality, by Jacobi products. Shapes look tau-uniform (same pattern from tau = 1 to 6), so a proof for all tau >= 1 at once is plausible.
