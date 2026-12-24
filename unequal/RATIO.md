@@ -351,3 +351,8 @@ Not done: an explicit check that FF's construction (A2 weight, charts) tolerates
 Baseline-free quantity R_N = log|E e^{(l+2 pi i) S_F}| - log E e^{l S_F}, sides (1,.9,.9), tau .5, window m = 3 at face 0, l = 1:
  N 12: diff 7.9e-5 | 16: 5.2e-5 | 20: 1.8e-6 | 24: 6.8e-8 | 28: 4.4e-8 ; limit R = -.0675733.
 Local and convergent (exponential decay with a slowdown at the last step, likely the .9 N rounding). Supports Lemma T at complex twist for unequal sides. Does NOT test the large twist l ~ lambda N (needs the gas centre N x_1 and FF's m_N); that remains the unchecked step.
+
+## Unequal sides, LARGE twist (hexC_uneq3.py, registered 02:50)  -- PASS
+Sides (1,.9,.9), tau .5, l = .1 N, window m = N//6 at face 0, baseline-free R_N as before:
+ N 12 (l 1.2): diff 3.0e-5 | 18 (1.8): 9.0e-6 | 24 (2.4): 1.3e-7 | 30 (3.0): 3.5e-8.
+Exponential decay with the twist growing proportionally to N: FF's machinery tolerates l ~ lambda N here. R_N itself falls like the inverse window area (-.127, -.068, -.040, -.028 ~ 1/m^2): the bump width shrinking, as predicted (Re Delta B = O(1/|F|)). The unchecked step for unequal sides now has numerical support (one shape, one tau). Not a proof.
