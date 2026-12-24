@@ -402,3 +402,10 @@ Read steps 1-4 again as a referee, looking for what the earlier reads did not co
 3. Commutator rows [K, chi_1] P(., w) with w far away, possibly in the LIQUID: P(u,w) for u deep in the facet decays like e^{-c dist(u, facet boundary)} before reaching the liquid (where decay is only polynomial), so these rows are e^{-c' N} by 2. Fine.
 4. Step 4 (Schur complement) needs (1 + E_SS) invertible with norm bounded: E_SS = O(e^{-c_1 N}). Fine.
 No new flaw; two implicit conditions made explicit: lambda_0 << eps << (facet size). Both are compatible (choose eps first, then lambda_0).
+
+## Cold hostile read of the proof of (A) and of Theorem GF's trace step (11:35)
+1. Far part of the trace (step 3): uses K^{-1} = P_{l+l'} + O(e^{-cN}) on the cut edges outside W_3. The error is in Theorem H's WEIGHTED norm (weight e^{N phi(s)}); on a single edge (b,w) the weights of b and w differ by e^{O(1)}, so entrywise the error on the cut is still O(e^{-cN}). OK.
+2. The cut runs through liquid and frozen parts on its way to the boundary. Theorem H's steps 6-7 are exact there (Fay's identity telescopes the sum along the straight cut; no asymptotics on the way), and only E^dbl corrections enter, bounded by the level estimate. Liquid parts cost nothing. OK.
+3. Step 6 (from h(f0) to the label) uses (B) only for a finite set of edges near f0, and Fourier inversion in l' on a small circle. Theorem GF does not use step 6 at all (it works with S_F), so GF is independent of this step. OK.
+4. "integer * l'" and the sign of the orientation: these are gauge choices fixed once for all N (checked numerically as constant mod 1 in N, steps2.out). OK.
+No new flaw. Side remark: PROOF.md line 121 already proves log-concavity of a single height at every finite N (Ahlswede-Daykin on the lattice of height functions). It does not rescue the killed squeeze of GENUS2_PARAMETRIX.md section 15 (that failed for a different reason: linear bounds against a quadratic leading term).
