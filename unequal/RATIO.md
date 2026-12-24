@@ -143,3 +143,11 @@ Failure: this reads E e^{z S_F} = Theta(z) e^{B(z)} as the Laplace transform of 
 Third derivative route also fails: d^2 a_N = O(1/N^4) gives a cumulant remainder O(m^3/N^4), not small for m ~ eps N^2.
 Conclusion: e^{-c sqrt N} is what the Fourier route gives; e^{-cN} is equivalent to window-size (B), which stays open. The pointwise law itself does not need it.
 Numerical check at complex twist (prediction registered at 23:06) not run: the determinant code /tmp/mdet is real-only.
+
+## Numerical check at complex twist (hexC.py, cdet.c in quad precision)  (23:25)
+First run reported 1.0 everywhere: a bug (heights measured from N/2, the term z N/2 was not subtracted). Fixed as in hexA. Output (|exp(c_N - c_{3N/2}) - 1|, columns z = l, l + 2 pi i, l - 2 pi i, l = N/4):
+N 12 7.01e-06 2.03e-05 2.03e-05
+N 16 1.33e-06 2.71e-06 2.71e-06
+N 20 2.08e-07 3.50e-07 3.50e-07
+N 24 1.85e-08 2.89e-08 2.89e-08
+PASS: decays exponentially (factor ~400 from N=12 to 24 in the real column, ~700 at complex twist); 2.9e-8 at N=24, already at the level predicted for N=40. Consistent with Lemma T and (A) at complex twist.
