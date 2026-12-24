@@ -1,6 +1,6 @@
 # Theorem KK: the energy is exactly quadratic also when the gas heights are prescribed only on small windows
 Candidate proof, read only inside the project. It proves condition R of QUADRATIC.md for small tilts. Aztec diamond, any genus; notation of QUADRATIC.md. (Hexagon: not covered, there V has three maxima; compare ONEGAS_ALL.md, Lemma 14.)
-**Theorem KK.** Let W_i in G_i(0), i=1..g, be compact and connected, with more than one point. There is eps > 0 such that for |delta| < eps the height function h_lam of Theorem JJ maximises E among all admissible h that agree with it **on W_1,...,W_g only**. So
+**Theorem KK.** (Averages over windows: see step 4.) Let W_i in G_i(0), i=1..g, be compact and connected, with more than one point. There is eps > 0 such that for |delta| < eps the height function h_lam of Theorem JJ maximises E among all admissible h that agree with it **on W_1,...,W_g only**. So
    F_2(delta; W) = F_2(0) - pi delta^T (Im B)^{-1} delta   for |delta| < eps.
 Necessary: |lam_i| <= Per(W_i), Per = perimeter of the convex hull in the gauge H_i below. So eps depends on W.
 
@@ -26,6 +26,14 @@ Let h be admissible, h=h_lam on the W_i, phi = h-h_lam. Outside the gas regions 
  (ii) At a cusp three critical points are close, max-min-max or min-max-min. If x and y are on different branches, the middle one merges at x with one neighbour and at y with the other. Follow the middle one: the same conclusion.
  No periodicity of V_z is used, only a neighbourhood of the critical points. The region cut off by a near chord is the small one, which does not contain W_i.
 So (*1) holds for small lam, (*2) for |lam_i| <= Per(W_i) > 0. QED
+
+## Step 4: prescribed averages
+**Corollary.** Let the W_i be closed boxes in G_i(0) and prescribe only the averages of h over the W_i, equal to those of h_lam. For small delta h_lam is again the maximiser, with the same energy.
+*Proof.* Now phi has average 0 on W_i instead of phi=0. Add the term lam_i * average(phi) = 0 with the right sign: instead of the flux 0 one has the uniform source lam_i 1_W/|W|. By coarea it suffices that for every A in G_i
+  |flux through (boundary of A) cap (boundary of G_i) - lam_i |A cap W_i|/|W_i| | <= H-perimeter of A inside G_i.
+ *Closed curves* (components of A or of its complement, compactly inside, meeting W_i in area a): left side <= |lam_i| a/|W_i| and the perimeter is >= c sqrt(a) >= c a/|W_i|^{1/2}: true for |lam_i| <= c |W_i|^{1/2}. Closed curves whose exterior part counts (A = G_i minus a set B): left side |lam_i| |B cap W_i|/|W_i|, same bound.
+ *Near chords* do not meet W_i and cut off a region without W_i: step 3. *Far chords* have slack s(r) at lam=0, and the new term is at most |lam_i|. QED
+ This is the situation of macro.md and aztec_macro.md (tilt by l * average over a box); lam_r there is the bound from A containing the whole box.
 
 ## Numerical check (windowR.py, genus 1, b=.3 and .5)
 Slack of (*1) for all straight chords inside the gas region between 200 boundary points, window = box of half side rho: positive in all cases below the bound Per(W); smallest values 1e-7 to 1e-4, for neighbouring points. Negative (-.38, -.50) for b=.5, rho=.05 at delta=.03, .04, above the bound .0193.
