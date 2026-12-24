@@ -17,7 +17,7 @@ def law(n,t,b):
                 if q[0]==p[0] and p[1]==0 and p[0]<=0: cut.append((W[wh],Bk[bl],v,-(1 if p[0]%2==0 else -1)))
     m=len(cut); R=arb_mat(N,m)
     for j,e in enumerate(cut): R[e[0],j]=1
-    X=K.solve(R,algorithm='approx') if False else K.solve(R); M=40; vals=[]
+    X=K.solve(R,algorithm='approx') if False else K.solve(R); M=48; vals=[]
     for r in range(M//2+1):
         z=acb(0,2*arb.pi()*r/M); A=acb_mat(m,m)
         for i,e in enumerate(cut):      # det(I + D K^{-1}) on the cut
@@ -25,10 +25,11 @@ def law(n,t,b):
             for j in range(m): A[i,j]=f*X[e[1],j]+(1 if i==j else 0)
         vals.append(A.det())
     P={}
-    for k in range(-12,13):
+    for k0_ in range(-9,10):
+        k=k0_+n//4
         s=vals[0].real+(vals[M//2]*(-1)**k).real
         for r in range(1,M//2): s+=2*(vals[r]*acb(0,-2*arb.pi()*r*k/M).exp()).real
-        P[k]=s/M
+        P[k0_]=s/M
     return P
 if __name__=='__main__':
     for b in ((3,10),(1,2)):
