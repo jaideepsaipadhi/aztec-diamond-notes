@@ -102,3 +102,13 @@ PREDICTION before any test: hexA-type check at z = l + 2 pi i, local term agrees
 2. Nonvanishing of det K_z (needed for Lemma T at complex twist; not a probability measure any more). E e^{z S_F} = sum_k P(k) e^{z(k+c)} E[e^{z noise} | k]. Since k is an integer, e^{2 pi i m (k+c)} = e^{2 pi i m c} is the same for all k, and E[e^{2 pi i m noise}|k] = 1 + O(m^2/N^2)·(tilt factor). So |E e^{z S_F}| = E e^{l S_F} (1 + O(M^2/N^2)) > 0. Lemma T's proof (parametrix + level estimates + gap) never uses positivity, only invertibility and the decay of the parametrix, which by 1. is that of real twist l. Lemma T at complex twist: OK, candidate.
 3. Remark: point 1 is the exact counterpart of the integrality of the label: frequency 2 pi m only sees the phase e^{2 pi i m c}. This is a consistency check of c(t).
 Remaining for the pointwise law: (b) noise tails. Candidate: Chernoff with GF at real l of order N gives P(|S_F - label - c| > 1/4) <= e^{-c' N}? Needs A_N(l) local bound for |l| ~ lambda_0 N applied to S_F - label - c, which is not one window functional. Open.
+
+## Noise tails without a separate concentration step  (23:10)
+Correction of scale: e^{z S_F} puts the coefficient z/|F| ~ z/N^2 on each face. For z = l + 2 pi i m with |l| <= lambda_0 N and |m| <= eps N^2 the per-face field is <= lambda_0/N + 2 pi eps: small. (The "O(1) fields" obstacle of 12.156 was for the label route, not this one.) The imaginary part has no gauge cost. So Lemma T and Lemma 'means' apply for |m| <= eps N^2, and
+   B_N(l + 2 pi i m) - B_N(l) = integral_0^{2 pi m} O(s/N^2) ds = O(m^2/N^2).
+The theta part is a theta series, i.e. an exact sum over integers k: sum_k DG(k) e^{z(k+c)}. So
+   E e^{z S_F} = [sum_k DG(k) e^{z(k+c)}] * e^{B_N(z)} (1 + O(N e^{-cN})),
+and e^{B_N(l+2 pi i m) - B_N(l)} = 1 + O(m^2/N^2) is the characteristic function of a bump of width O(1/N). Fourier inversion with g smooth (Gevrey, coefficients e^{-c sqrt|m|}), truncated at M = eps N:
+   mass of S_F outside the bumps <= e^{-c sqrt N} (relative), and P(k) := mass of bump k = DG(k) (1 + O(e^{-c sqrt N})).
+So (b) is not a separate step: the tails come from the same estimate. Candidate theorem (Pointwise GF): under (S), tau <= 1, the discrete component of the window height has law DG of Conjecture 7.1 up to relative error e^{-c sqrt N}. No window-size (B) is used.
+Weak point for the hostile read: Lemma 'means' at complex twist with |m| up to eps N (O(s/N^2) bound on d a_N along the imaginary direction).
