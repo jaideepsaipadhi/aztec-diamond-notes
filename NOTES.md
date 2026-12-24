@@ -3007,3 +3007,6 @@ unequal/TILT.md. On the loops of Theorem G the real part is constant, so a pull 
 
 ### 12.139 Hostile read of TILT.md; translation of the weights derived
 TILT.md: signs of the action along the axis and torsion checked (tilt_check.out), two imprecise places corrected, statement unchanged. TRANSLATION.md: the shift moves by the discrete Abel map, short derivation.
+
+### 12.140 Two manuscripts written (paper2/, untracked)
+paper2/gasfree.tex (9 pages): Theorems JJ, KK and the hexagon version, with the numerics. paper2/shuffling.tex (7 pages): Theorem LL/MM for the two-periodic weights, inputs (D), (L) and Theorem G quoted. Numbers in both checked against the output files; four overstatements corrected (delta_c against 2b/sinh, the negative slack, the odd part, the genus 2 factor). NOT to be sent out while the AI statement's last sentence is untrue.
