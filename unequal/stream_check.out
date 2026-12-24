@@ -1,0 +1,2 @@
+b 0.3 gas points 9661 segments inside 39783 | smallest M-m 1.8e-06 | max of (E0(z')-E0(z))/H(z'-z): 0.9929 | same for m alone: 1.0000
+b 0.5 gas points 4253 segments inside 39236 | smallest M-m 3.7e-07 | max of (E0(z')-E0(z))/H(z'-z): 0.9967 | same for m alone: 1.0000
