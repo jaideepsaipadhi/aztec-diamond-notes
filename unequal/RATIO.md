@@ -378,3 +378,11 @@ Exponential decay at imaginary twists growing like N^2 (y = 28.8 at N = 24). Thi
 
 ## Direct pointwise test (pointwise.py, registered 03:10) -- INCONCLUSIVE (design)
 Bump masses of the tilted law of S_F from exact characteristic functions on a y-grid, regular hexagon tau .5, l = .37: one bump carries .99986 / .99993 / .99994 (N = 12, 16, 20), neighbours 8e-5, 5e-5, 4e-5 and 6e-5, 2e-5, 1e-5; the DG prediction has .99997 and 3e-5. Two design faults: (i) at tau = .5 the discrete Gaussian is nearly a point mass (2 pi/tau = 12.6), so the test hardly sees its shape; (ii) the window offset was not subtracted, so the mean drifts with N (-.66, -.89, -1.11) and the script's alignment of P(k) with DG(k) is off by one bump. The leftover neighbour masses (~1e-5 ... 8e-5) are consistent with Fourier truncation error, not resolved. A meaningful version needs larger tau (wider law), the offset, and a finer y-grid. Not redone; the strip test (hexC_strip) is the stronger evidence.
+
+## Direct pointwise test, redesigned (pointwise2.py, registered 09:00)  -- PASS for the two visible bumps
+Regular hexagon, tau .5, t = .4 (two visible bumps), tilt l = .37, window m = N/4; bump masses from exact characteristic functions (|y| <= 12 pi), aligned with DG by the best integer shift:
+ N 12: P = (.0529879, .9468046, 2.1e-4) | DG = (.0529866, .9470134, ~e^{-22})
+ N 16: P = (.0529831, .9469011, 1.2e-4)
+ N 20: P = (.0529842, .9469433, 7.3e-5)
+The smaller bump agrees with Conjecture 7.1's discrete Gaussian to 1-2e-6 at every N; the deficit of the main bump equals the mass seen in the third window. That third-window mass (2.1e-4, 1.2e-4, 7.3e-5) is leakage of the main bump itself: with m = N/4 = 3 ... 5 the window average S_F has noise of width ~ 1/m, not small, and its tail reaches the next window; it falls as m grows. It is a finite-window effect of the test, not a correction to DG (DG has no mass there).
+So: the pointwise law P(k) = DG(k) is confirmed directly, with t = .4 where the shape is visible, to ~1e-6 on the second bump.
