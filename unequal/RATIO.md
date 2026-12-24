@@ -80,3 +80,8 @@ Numerical support: hexfix/hexfix2 (R_N = A_N converges exponentially in N for fi
 
 ## Hostile read, point (ii) of Lemma T (two cuts)
 Theorem GF does not need the theta-cut at all: it uses Lemma T with theta = 0 (one cut, the ray along which the window tilt is gauge equivalent to Theorem H's twist e^{l}), and E^{(l)} h(f0) is the sum of edge probabilities along that SAME ray, which is exactly the sum that Theorem H, step 6, telescopes. So the two-cut issue concerns only (B), i.e. only the pointwise law P(k), not the (100) statement. For GF the remaining points to check are (i) the gauge cost e^{C|l|} and (iii) straight loops (tau <= 1).
+
+## Hostile read, point (i): gauge cost
+The window tilt e^{l S_F} is a face field; write it as a gauge phi on faces. phi varies across F by at most l, and is Lipschitz with constant |l|/N = lambda per lattice step (F has side of order N). Hence a kernel entry K^{-1}(b,w) at distance d changes by a factor at most e^{lambda d}. Lemma T's errors decay like e^{-c d} (gap, Lemma Gdecay), so they survive with rate c - C lambda > 0 provided lambda_0 < c/C. This is the origin of the restriction |l| <= lambda_0 N, not an extra loss. Entries at distance O(1) (the near part of the trace) change only by e^{O(lambda)}, which is exactly the field dependence already in Q_N. Point (i): OK.
+Point (iii): tau <= 1 is a hypothesis inherited from Theorem H; GF is stated under it.
+Status: Theorem GF has a candidate proof with all three referee points addressed, resting on Lemma T (theta = 0) and the telescoping of (A).
