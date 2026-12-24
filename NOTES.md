@@ -2989,3 +2989,6 @@ QUADRATIC.md: error corrected (quasi-frozen regions: middle zero); method credit
 
 ### 12.133 Theorem KK: windows
 unequal/WINDOW.md. F_2 is exactly quadratic also if the gas heights are prescribed only on windows W_i in the gas regions (small delta). Key: the smaller of the two maxima of the action on the oval is a strict H-Lipschitz extension of the dual potential. Candidate proof, Aztec diamond, any genus.
+
+### 12.134 Theorem KK for the hexagon
+unequal/WINDOW.md, sections 5, 6: hexagons with one gas region, all shapes under (S), windows and averages. Uses Lemma 14 and A1. Check: windowH.py.

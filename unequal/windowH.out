@@ -1,0 +1,4 @@
+tau 0.3 rho 0.1 perimeter bound for delta 0.0242 pairs 5574 | slack at delta=0,.01,.02,.04,.06: 1.3e-05/1.3e-05 3.3e-05/8.1e-05 2.2e-05/3.8e-06 1.1e-05/1.3e-05 6.5e-05/2.6e-07
+tau 0.3 rho 0.25 perimeter bound for delta 0.0606 pairs 5004 | slack at delta=0,.01,.02,.04,.06: 1.3e-05/1.3e-05 3.3e-05/8.1e-05 2.2e-05/3.8e-06 1.1e-05/1.3e-05 6.5e-05/2.6e-07
+tau 0.5 rho 0.1 perimeter bound for delta 0.0183 pairs 4404 | slack at delta=0,.01,.02,.04,.06: 2.1e-05/2.1e-05 4.8e-05/6.4e-06 6.8e-05/2.1e-05 -1.0e+00/1.1e-04 -1.5e+00/3.2e-05
+tau 0.5 rho 0.25 perimeter bound for delta 0.0458 pairs 3492 | slack at delta=0,.01,.02,.04,.06: 2.1e-05/2.1e-05 4.8e-05/6.4e-06 6.8e-05/2.1e-05 1.9e-04/1.1e-04 3.3e-04/3.2e-05

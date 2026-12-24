@@ -1,5 +1,5 @@
 # Theorem KK: the energy is exactly quadratic also when the gas heights are prescribed only on small windows
-Candidate proof, read only inside the project. It proves condition R of QUADRATIC.md for small tilts. Aztec diamond, any genus; notation of QUADRATIC.md. (Hexagon: not covered, there V has three maxima; compare ONEGAS_ALL.md, Lemma 14.)
+Candidate proof, read only inside the project. It proves condition R of QUADRATIC.md for small tilts. Aztec diamond, any genus; notation of QUADRATIC.md. (Hexagon: section 5.)
 **Theorem KK.** (Averages over windows: see step 4.) Let W_i in G_i(0), i=1..g, be compact and connected, with more than one point. There is eps > 0 such that for |delta| < eps the height function h_lam of Theorem JJ maximises E among all admissible h that agree with it **on W_1,...,W_g only**. So
    F_2(delta; W) = F_2(0) - pi delta^T (Im B)^{-1} delta   for |delta| < eps.
 Necessary: |lam_i| <= Per(W_i), Per = perimeter of the convex hull in the gauge H_i below. So eps depends on W.
@@ -35,8 +35,20 @@ So (*1) holds for small lam, (*2) for |lam_i| <= Per(W_i) > 0. QED
  *Near chords* do not meet W_i and cut off a region without W_i: step 3. *Far chords* have slack s(r) at lam=0, and the new term is at most |lam_i|. QED
  This is the situation of macro.md and aztec_macro.md (tilt by l * average over a box); lam_r there is the bound from A containing the whole box.
 
+## 5. The hexagon
+**Theorem KK'.** Hexagon with half-widths N a, three different sides allowed, one angle per family, one gas region (condition (S) of ONEGAS_PROOF.md). Then the same holds for windows W in G(0), prescribed heights or averages: F_2(delta;W) = F_2(0) - (2 pi/tau) delta^2 for small |delta|.
+*Proof.* Theorem JJ for the double cover, then steps 1-4 with these changes. The inner oval of the double cover has length 2 and V_z has three maxima and three minima in G; on the boundary one pair has merged. The action has no period for lam=0.
+ Lemma 24 is replaced by Lemma 14 of ONEGAS_ALL.md (|g(y)-g(x)| <= H-length for paths in G) and A1 of ONEGAS_PROOF.md (strict for every path if x != y); both use (S). Near chords: the other four critical points stay apart from the merging pair, or from the three at a cusp; the argument did not use their number. QED
+ (S) is needed: past the threshold there are two gas regions.
+ Check (windowH.out, regular hexagon, tau=.3, .5, 3500 to 5600 chords): slack positive in all cases below the perimeter bound, smallest 2.6e-7 for neighbouring points; negative for tau=.5, rho=.1, delta=.04 and .06, above the bound .0183.
+## 6. Hostile read
+ * Both signs in (*1): the one with M (smaller maximum) for the path x to y, the other one with M for the reversed path; the larger minimum is not needed.
+ * Cusps on the boundary at lam=0: at a max-min-max cusp both maxima have the value g; at a min-max-min cusp the middle maximum has it and is the smaller one. So M=g also there.
+ * Far chords in step 3 need the *closed* gas region for the limit; Lemma 24 allows curves that touch the boundary, because M is defined and Lipschitz up to the boundary. For the hexagon A1 is stated for paths with interior in G; a limit path that touches the boundary is divided there into finitely or countably many such paths and pieces of the boundary. On pieces of the boundary the inequality holds with equality or better, so strictness needs one interior piece. A path that runs only along the boundary cuts off an empty region and is no chord. This point deserves a referee's attention.
+ * What is proved is a statement about the functional E. The step to probabilities is the large deviation principle, quoted.
+
 ## Numerical check (windowR.py, genus 1, b=.3 and .5)
 Slack of (*1) for all straight chords inside the gas region between 200 boundary points, window = box of half side rho: positive in all cases below the bound Per(W); smallest values 1e-7 to 1e-4, for neighbouring points. Negative (-.38, -.50) for b=.5, rho=.05 at delta=.03, .04, above the bound .0193.
  A first version of the check gave slack -.03 for delta=0: it had included chords that leave the gas region.
 **For a referee.** Compactness of far chords when G_i has cusps; coarea formula with the boundary term; the identification of H with the subdifferential of sigma (Kenyon-Okounkov-Sheffield).
-**Still open.** The order N (F_1) for heights proportional to N; an explicit eps; the hexagon.
+**Still open.** The order N (F_1) for heights proportional to N; an explicit eps.
